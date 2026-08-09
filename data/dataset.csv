@@ -1,0 +1,3601 @@
+Age,Gender_Female,Gender_Male,Gender_Other,Fever,Cough,Chest Pain,Headache,Fatigue,Disease
+52,1,0,0,0,1,1,0,1,Bronchitis
+27,1,0,0,0,0,0,1,0,Migraine
+14,1,0,0,0,1,1,0,0,Asthma
+18,0,0,1,0,1,1,0,0,Asthma
+17,1,0,0,0,1,0,0,1,Common Cold
+19,1,0,0,0,1,1,0,0,Asthma
+48,0,1,0,0,1,1,0,1,Bronchitis
+25,1,0,0,0,1,0,0,1,Common Cold
+74,1,0,0,0,0,1,0,1,Angina
+25,1,0,0,0,0,0,1,1,Migraine
+54,0,1,0,0,0,1,0,0,GERD (Reflux)
+17,1,0,0,0,1,0,0,0,Common Cold
+66,1,0,0,1,0,1,0,1,Pneumonia
+35,1,0,0,1,1,0,0,0,Common Cold
+33,1,0,0,1,1,1,1,1,Influenza (Flu)
+18,1,0,0,1,0,0,0,1,Food Poisoning
+21,1,0,0,1,0,0,0,1,Food Poisoning
+33,1,0,0,0,0,0,1,1,Migraine
+28,0,1,0,0,1,0,0,0,Common Cold
+35,0,1,0,0,0,0,1,0,Tension Headache
+74,1,0,0,1,1,1,0,1,COVID-19
+45,0,0,1,0,0,0,1,0,Tension Headache
+69,1,0,0,1,1,1,0,1,Pneumonia
+43,0,1,0,0,0,1,0,0,GERD (Reflux)
+50,1,0,0,0,1,1,0,0,Bronchitis
+49,0,1,0,1,1,0,1,1,Influenza (Flu)
+31,0,1,0,1,1,0,1,1,Influenza (Flu)
+62,1,0,0,1,1,0,0,1,COVID-19
+9,1,0,0,1,0,0,0,1,Food Poisoning
+39,1,0,0,0,0,0,1,1,Chronic Fatigue Syndrome
+55,1,0,0,1,1,0,0,1,COVID-19
+56,1,0,0,0,0,1,0,0,GERD (Reflux)
+37,0,1,0,0,1,0,1,0,Common Cold
+27,0,1,0,1,0,0,1,1,Food Poisoning
+24,1,0,0,1,0,0,1,1,Food Poisoning
+73,0,1,0,0,0,1,0,1,Angina
+44,0,1,0,0,1,0,0,1,Bronchitis
+67,1,0,0,1,1,1,0,1,Pneumonia
+50,1,0,0,1,1,0,0,1,COVID-19
+70,0,1,0,1,1,1,0,1,Pneumonia
+73,0,1,0,0,0,1,0,1,Angina
+28,0,1,0,0,0,0,0,1,Chronic Fatigue Syndrome
+26,0,1,0,1,0,0,1,1,Food Poisoning
+21,1,0,0,0,1,0,1,1,Common Cold
+25,1,0,0,0,0,0,1,1,Migraine
+48,0,1,0,0,1,0,0,1,Bronchitis
+39,0,1,0,1,0,0,1,0,Influenza (Flu)
+35,1,0,0,0,0,0,1,0,Migraine
+49,1,0,0,0,0,1,0,0,GERD (Reflux)
+23,0,1,0,1,0,0,1,1,Food Poisoning
+37,0,1,0,0,0,0,1,0,Tension Headache
+53,1,0,0,1,1,0,1,1,COVID-19
+27,0,1,0,0,1,0,0,0,Common Cold
+20,1,0,0,1,1,0,1,1,Influenza (Flu)
+61,0,1,0,0,0,1,0,0,GERD (Reflux)
+45,1,0,0,0,0,0,1,1,Chronic Fatigue Syndrome
+79,0,1,0,1,1,0,0,1,Pneumonia
+26,0,1,0,1,1,0,1,1,Influenza (Flu)
+23,0,1,0,0,1,0,0,0,Common Cold
+26,1,0,0,0,0,0,1,0,Migraine
+23,1,0,0,0,1,0,0,0,Common Cold
+71,0,1,0,0,0,1,0,1,Angina
+25,1,0,0,0,0,0,1,1,Migraine
+43,1,0,0,1,1,0,0,1,COVID-19
+26,1,0,0,0,1,0,0,0,Common Cold
+68,1,0,0,1,1,1,0,1,Pneumonia
+26,1,0,0,0,0,0,1,0,Migraine
+61,1,0,0,0,1,1,1,1,Pneumonia
+73,1,0,0,0,0,1,0,1,Angina
+36,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+38,1,0,0,1,1,1,0,1,COVID-19
+51,1,0,0,0,1,1,0,1,Bronchitis
+51,0,1,0,1,1,0,1,1,COVID-19
+50,1,0,0,0,0,0,1,1,Tension Headache
+23,1,0,0,1,0,0,0,1,Food Poisoning
+56,0,1,0,1,1,1,0,1,Bronchitis
+60,1,0,0,1,1,0,0,1,Pneumonia
+36,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+52,0,1,0,1,1,1,0,1,COVID-19
+28,1,0,0,0,0,0,1,1,Migraine
+19,0,1,0,0,1,0,0,0,Common Cold
+26,0,1,0,1,1,0,1,1,Influenza (Flu)
+69,0,1,0,0,0,1,0,0,GERD (Reflux)
+73,0,1,0,0,0,1,0,1,Angina
+62,0,1,0,1,1,1,0,1,Pneumonia
+70,0,1,0,0,0,1,0,0,Angina
+27,1,0,0,1,0,0,0,1,Food Poisoning
+48,1,0,0,0,0,1,0,1,GERD (Reflux)
+50,0,1,0,0,0,1,0,0,GERD (Reflux)
+33,1,0,0,0,1,0,0,0,Bronchitis
+74,0,1,0,1,1,1,0,1,COVID-19
+36,1,0,0,0,1,0,0,0,Common Cold
+48,1,0,0,1,1,0,1,1,Influenza (Flu)
+80,0,1,0,0,0,1,0,0,Angina
+13,1,0,0,0,1,1,0,0,Asthma
+60,0,1,0,1,1,1,0,1,Pneumonia
+51,0,1,0,0,0,1,0,0,GERD (Reflux)
+13,0,1,0,1,1,0,1,1,Influenza (Flu)
+45,1,0,0,0,1,0,0,0,Bronchitis
+27,1,0,0,0,0,0,1,1,Migraine
+29,1,0,0,0,0,0,1,1,Tension Headache
+47,1,0,0,0,1,1,0,0,Bronchitis
+37,1,0,0,0,1,0,0,1,Common Cold
+57,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+62,1,0,0,1,1,1,0,1,Pneumonia
+31,0,1,0,1,1,1,1,1,COVID-19
+15,0,1,0,0,0,0,1,1,Food Poisoning
+35,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+31,0,1,0,1,1,0,1,1,Influenza (Flu)
+28,0,1,0,0,1,0,0,1,Common Cold
+68,0,1,0,1,1,0,0,1,Pneumonia
+49,0,1,0,0,0,1,0,0,GERD (Reflux)
+56,0,1,0,1,1,0,1,1,Influenza (Flu)
+73,0,1,0,0,0,1,0,1,Angina
+42,1,0,0,0,0,1,0,0,GERD (Reflux)
+37,1,0,0,0,0,0,1,0,Tension Headache
+36,1,0,0,0,0,0,1,0,Tension Headache
+41,0,1,0,0,1,1,0,1,Bronchitis
+40,1,0,0,0,0,1,0,0,GERD (Reflux)
+18,0,1,0,0,1,0,0,0,Asthma
+52,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+15,1,0,0,0,1,1,0,0,Asthma
+22,1,0,0,0,1,0,0,0,Common Cold
+77,0,1,0,1,1,1,0,1,Pneumonia
+28,1,0,0,0,0,0,1,1,Migraine
+51,0,1,0,1,1,1,1,1,COVID-19
+25,0,1,0,1,0,0,1,1,Food Poisoning
+25,0,0,1,0,1,0,1,1,Common Cold
+12,0,1,0,0,1,1,0,0,Asthma
+68,1,0,0,1,1,1,0,1,Pneumonia
+45,0,1,0,0,1,1,0,0,GERD (Reflux)
+65,0,0,1,1,1,1,1,1,COVID-19
+26,0,1,0,1,0,0,0,1,Food Poisoning
+22,0,1,0,1,0,0,1,0,Food Poisoning
+67,1,0,0,0,1,1,0,1,Bronchitis
+70,1,0,0,1,1,0,0,1,Pneumonia
+14,0,1,0,0,1,0,0,0,Asthma
+34,1,0,0,0,1,0,0,1,Common Cold
+40,0,1,0,1,1,0,1,1,Influenza (Flu)
+48,1,0,0,0,0,0,1,0,Tension Headache
+69,0,1,0,1,1,0,0,1,COVID-19
+21,1,0,0,1,1,0,1,1,Influenza (Flu)
+15,0,1,0,1,0,0,0,1,Food Poisoning
+27,0,0,1,1,0,0,0,0,Food Poisoning
+24,0,1,0,1,0,0,0,1,Food Poisoning
+72,0,1,0,1,1,1,0,1,Pneumonia
+18,1,0,0,0,1,1,0,1,Asthma
+32,0,1,0,0,1,0,0,1,Common Cold
+38,0,1,0,1,1,0,0,0,Common Cold
+54,1,0,0,0,1,0,0,1,Bronchitis
+53,1,0,0,0,0,1,0,0,GERD (Reflux)
+21,0,1,0,0,1,0,0,0,Asthma
+27,1,0,0,0,1,0,0,0,Common Cold
+39,1,0,0,0,0,0,1,0,Tension Headache
+29,1,0,0,1,0,0,0,1,Food Poisoning
+60,0,1,0,0,0,1,0,0,GERD (Reflux)
+64,0,0,1,1,1,1,0,1,Pneumonia
+54,0,1,0,1,1,0,1,1,Influenza (Flu)
+38,1,0,0,0,1,0,0,0,Bronchitis
+27,0,1,0,1,0,0,1,1,Food Poisoning
+40,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+33,1,0,0,0,0,0,1,0,Migraine
+17,0,1,0,1,0,0,1,0,Food Poisoning
+72,0,1,0,1,1,1,0,1,Pneumonia
+40,0,1,0,0,0,0,1,0,Tension Headache
+37,0,1,0,0,0,1,0,1,Bronchitis
+50,1,0,0,0,0,1,0,0,GERD (Reflux)
+54,0,1,0,0,0,1,0,0,GERD (Reflux)
+16,1,0,0,0,1,1,0,0,Asthma
+51,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+56,1,0,0,0,0,0,1,1,Chronic Fatigue Syndrome
+59,0,1,0,0,0,1,0,0,GERD (Reflux)
+45,0,1,0,0,1,1,0,1,Bronchitis
+9,1,0,0,0,0,0,0,1,Food Poisoning
+17,1,0,0,1,0,0,0,1,Food Poisoning
+38,1,0,0,0,0,0,1,1,Migraine
+64,0,1,0,1,1,1,0,1,Pneumonia
+43,1,0,0,0,0,0,1,0,Tension Headache
+31,0,1,0,0,0,0,0,1,Chronic Fatigue Syndrome
+24,0,1,0,1,0,0,0,1,Food Poisoning
+71,0,1,0,0,0,1,0,1,Angina
+30,1,0,0,0,0,0,1,0,Migraine
+30,0,1,0,1,1,0,1,1,Influenza (Flu)
+70,0,1,0,0,0,0,0,0,Angina
+42,1,0,0,1,1,1,0,0,COVID-19
+28,0,1,0,1,0,0,0,1,Food Poisoning
+40,1,0,0,0,1,0,0,1,Bronchitis
+10,1,0,0,0,1,1,0,0,Asthma
+48,1,0,0,0,0,0,1,1,Tension Headache
+23,0,1,0,1,0,0,0,1,Food Poisoning
+53,0,1,0,0,0,1,0,0,GERD (Reflux)
+28,1,0,0,0,0,0,1,0,Tension Headache
+28,1,0,0,0,0,0,1,1,Migraine
+41,1,0,0,1,1,0,1,0,Influenza (Flu)
+11,1,0,0,0,1,1,0,1,Asthma
+25,1,0,0,0,1,0,0,0,Common Cold
+73,0,1,0,1,1,1,0,1,Pneumonia
+33,0,1,0,0,0,0,1,0,Tension Headache
+25,1,0,0,1,0,0,1,1,Food Poisoning
+48,0,1,0,1,1,0,1,1,Influenza (Flu)
+53,0,1,0,1,1,1,1,0,COVID-19
+27,1,0,0,0,0,0,1,0,Migraine
+40,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+48,0,1,0,0,1,1,0,1,Bronchitis
+46,1,0,0,1,1,1,0,0,Bronchitis
+27,1,0,0,0,0,0,0,1,Migraine
+30,0,1,0,0,0,0,0,0,Common Cold
+66,1,0,0,0,0,1,0,1,Pneumonia
+23,0,1,0,0,1,0,0,0,Asthma
+75,0,1,0,0,0,1,0,1,Angina
+46,0,1,0,0,1,0,0,0,Common Cold
+69,0,1,0,1,1,0,0,0,Pneumonia
+23,0,1,0,0,1,0,0,1,Common Cold
+50,1,0,0,0,0,1,0,0,GERD (Reflux)
+34,1,0,0,0,1,0,1,0,Common Cold
+26,1,0,0,0,1,0,0,0,Common Cold
+53,1,0,0,0,0,1,0,0,GERD (Reflux)
+28,0,1,0,1,0,0,1,1,Food Poisoning
+26,1,0,0,0,0,0,1,1,Migraine
+29,1,0,0,0,0,0,1,1,Migraine
+40,0,1,0,1,1,0,1,0,Influenza (Flu)
+41,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+48,0,1,0,0,0,1,0,0,GERD (Reflux)
+38,0,1,0,0,1,0,1,0,Tension Headache
+50,0,1,0,0,0,1,0,0,GERD (Reflux)
+48,0,1,0,0,0,1,0,0,GERD (Reflux)
+54,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+51,1,0,0,1,1,0,1,1,Influenza (Flu)
+42,1,0,0,1,1,1,0,1,Bronchitis
+39,1,0,0,0,0,0,1,0,Tension Headache
+16,0,1,0,0,0,0,0,0,Asthma
+72,0,1,0,0,0,1,0,1,Angina
+35,1,0,0,0,0,0,1,1,Migraine
+68,0,0,1,1,1,1,0,1,Pneumonia
+68,1,0,0,1,1,1,0,1,Pneumonia
+75,0,1,0,1,1,1,0,1,Pneumonia
+30,1,0,0,0,0,0,1,1,Migraine
+55,0,1,0,0,0,0,0,0,GERD (Reflux)
+29,1,0,0,0,0,0,1,1,Migraine
+76,0,1,0,0,1,1,0,1,Pneumonia
+72,0,0,1,0,0,1,0,1,Angina
+15,0,1,0,0,1,1,0,0,Asthma
+59,1,0,0,1,1,0,0,1,COVID-19
+26,1,0,0,1,1,0,1,1,Influenza (Flu)
+49,0,1,0,0,0,1,0,0,GERD (Reflux)
+16,1,0,0,0,1,1,0,0,Asthma
+35,1,0,0,0,0,0,0,0,Tension Headache
+64,1,0,0,0,0,1,0,0,GERD (Reflux)
+18,0,1,0,0,0,0,1,1,Food Poisoning
+14,0,1,0,1,0,0,0,1,Food Poisoning
+45,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+49,0,1,0,1,0,0,1,1,Influenza (Flu)
+29,0,1,0,1,1,0,0,1,Influenza (Flu)
+36,1,0,0,0,1,0,0,0,Common Cold
+30,1,0,0,1,1,0,1,1,Influenza (Flu)
+49,1,0,0,0,1,0,0,0,Common Cold
+33,0,1,0,0,1,0,0,1,Common Cold
+70,1,0,0,0,0,1,0,1,Angina
+43,0,1,0,1,1,1,0,1,COVID-19
+40,0,1,0,0,1,1,0,0,Bronchitis
+48,1,0,0,0,0,1,0,0,GERD (Reflux)
+27,1,0,0,0,0,0,1,1,Migraine
+59,0,1,0,1,1,1,0,0,COVID-19
+13,1,0,0,1,0,0,1,1,Food Poisoning
+42,1,0,0,0,0,0,1,0,Tension Headache
+42,1,0,0,0,1,0,0,0,Common Cold
+74,1,0,0,0,0,1,0,0,Angina
+24,1,0,0,0,0,0,1,0,Migraine
+19,0,1,0,0,0,1,0,0,Asthma
+45,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+33,0,1,0,0,1,0,0,1,Common Cold
+28,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+16,1,0,0,0,0,0,1,0,Migraine
+20,1,0,0,1,0,0,1,1,Food Poisoning
+61,1,0,0,0,0,1,0,1,Angina
+36,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+71,1,0,0,1,1,1,0,1,Pneumonia
+22,1,0,0,0,0,0,1,0,Migraine
+19,0,1,0,1,1,1,1,1,Influenza (Flu)
+33,1,0,0,0,0,0,1,1,Migraine
+27,1,0,0,0,1,1,0,0,Asthma
+29,0,1,0,0,1,0,0,0,Common Cold
+43,1,0,0,0,1,0,0,1,Bronchitis
+40,0,0,1,0,0,0,0,1,Chronic Fatigue Syndrome
+45,0,1,0,0,0,0,0,1,Chronic Fatigue Syndrome
+72,1,0,0,1,1,1,0,1,Pneumonia
+15,0,0,1,0,1,1,0,1,Asthma
+41,0,1,0,1,1,0,1,1,Influenza (Flu)
+72,1,0,0,0,0,1,0,1,Angina
+16,1,0,0,0,1,1,0,0,Asthma
+31,0,1,0,0,0,0,1,0,Tension Headache
+14,0,1,0,0,0,0,1,1,Tension Headache
+24,1,0,0,1,0,0,1,1,Migraine
+21,1,0,0,0,1,1,0,0,Asthma
+25,0,1,0,0,1,1,0,1,Asthma
+23,0,1,0,0,1,1,0,0,Asthma
+49,1,0,0,0,1,0,0,1,Bronchitis
+68,1,0,0,1,1,1,0,1,Pneumonia
+80,1,0,0,1,1,0,0,1,Pneumonia
+33,1,0,0,0,1,0,1,1,Common Cold
+30,1,0,0,0,0,0,1,0,Migraine
+37,1,0,0,0,1,0,0,0,Common Cold
+48,0,1,0,0,1,1,0,0,GERD (Reflux)
+25,0,1,0,0,0,0,1,1,Migraine
+30,0,1,0,0,0,0,1,0,Migraine
+13,0,1,0,0,1,0,0,0,Asthma
+38,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+16,1,0,0,0,1,1,0,1,Asthma
+73,1,0,0,0,0,1,0,1,Angina
+44,0,0,1,0,0,0,1,0,Tension Headache
+56,0,0,1,1,1,1,1,1,COVID-19
+38,1,0,0,1,0,0,1,1,Influenza (Flu)
+46,0,1,0,1,1,1,0,1,COVID-19
+25,1,0,0,0,0,0,1,1,Migraine
+57,1,0,0,1,1,1,0,1,Pneumonia
+51,1,0,0,0,1,0,0,0,Bronchitis
+50,1,0,0,0,0,1,0,0,GERD (Reflux)
+4,1,0,0,0,1,1,0,0,Asthma
+69,1,0,0,1,1,1,0,0,Pneumonia
+72,1,0,0,0,0,1,0,0,Angina
+39,1,0,0,0,1,0,0,0,Common Cold
+44,1,0,0,1,1,1,0,0,Bronchitis
+33,1,0,0,0,0,0,1,1,Migraine
+18,0,1,0,0,1,1,0,1,Asthma
+50,1,0,0,0,0,0,1,0,Tension Headache
+76,1,0,0,0,0,1,0,1,Angina
+21,1,0,0,0,1,1,0,0,Asthma
+37,0,1,0,0,1,0,0,1,Common Cold
+37,1,0,0,1,1,0,1,1,Influenza (Flu)
+72,0,1,0,0,1,1,0,1,COVID-19
+11,1,0,0,0,0,1,0,0,Asthma
+42,0,1,0,1,1,0,0,1,Influenza (Flu)
+24,0,1,0,0,1,1,0,0,Asthma
+24,0,1,0,1,0,0,0,1,Food Poisoning
+17,0,1,0,0,1,0,0,1,Common Cold
+48,1,0,0,1,1,0,1,1,COVID-19
+20,0,1,0,0,1,0,0,1,Common Cold
+51,1,0,0,1,1,0,1,1,Influenza (Flu)
+27,0,1,0,1,0,0,0,1,Food Poisoning
+41,0,1,0,1,1,0,1,1,Influenza (Flu)
+51,1,0,0,0,0,1,0,0,GERD (Reflux)
+31,1,0,0,1,1,0,1,1,COVID-19
+39,1,0,0,0,1,0,0,0,Common Cold
+29,1,0,0,1,0,0,0,1,Food Poisoning
+27,1,0,0,0,0,0,1,1,Migraine
+18,1,0,0,0,1,0,0,1,Common Cold
+24,0,1,0,1,1,1,1,1,Influenza (Flu)
+41,0,1,0,1,1,0,1,1,Influenza (Flu)
+27,1,0,0,0,0,0,1,1,Migraine
+59,1,0,0,0,0,0,0,0,GERD (Reflux)
+37,1,0,0,0,0,0,1,1,Migraine
+36,0,1,0,0,0,0,1,0,Tension Headache
+72,1,0,0,0,0,1,0,1,Angina
+30,0,1,0,0,0,0,0,0,GERD (Reflux)
+44,0,1,0,0,0,0,0,0,Common Cold
+33,1,0,0,0,1,0,1,1,Common Cold
+72,0,1,0,1,1,0,0,1,Pneumonia
+18,0,1,0,1,1,0,0,1,Influenza (Flu)
+71,0,1,0,1,1,1,1,1,Pneumonia
+30,1,0,0,0,0,0,1,0,Tension Headache
+14,1,0,0,0,0,0,1,1,Migraine
+68,1,0,0,1,1,1,0,1,Pneumonia
+70,1,0,0,1,0,1,0,1,Pneumonia
+69,1,0,0,1,1,1,1,1,COVID-19
+30,1,0,0,0,1,0,0,0,Common Cold
+25,1,0,0,0,1,1,0,1,Asthma
+75,1,0,0,1,1,1,0,1,Pneumonia
+31,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+30,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+34,1,0,0,0,0,0,1,1,Migraine
+74,0,1,0,0,0,1,0,0,Angina
+24,0,1,0,0,0,0,1,0,Tension Headache
+50,1,0,0,0,0,0,1,0,GERD (Reflux)
+54,0,0,1,0,1,1,0,1,Bronchitis
+77,0,1,0,0,0,1,0,1,Angina
+24,0,1,0,1,1,0,1,1,Influenza (Flu)
+51,1,0,0,0,0,0,1,0,Tension Headache
+50,1,0,0,0,1,1,0,0,Bronchitis
+32,1,0,0,0,0,0,1,1,Migraine
+67,1,0,0,1,1,1,0,1,Pneumonia
+47,1,0,0,0,0,1,0,0,GERD (Reflux)
+26,0,1,0,0,0,0,1,1,Food Poisoning
+28,0,1,0,1,1,1,0,1,COVID-19
+40,1,0,0,0,1,0,0,1,Bronchitis
+41,1,0,0,0,1,1,0,0,Bronchitis
+57,0,1,0,0,1,0,0,0,Bronchitis
+57,1,0,0,1,1,1,0,1,COVID-19
+27,0,1,0,1,1,0,1,1,Influenza (Flu)
+35,1,0,0,0,1,0,0,0,Bronchitis
+41,0,1,0,0,1,1,0,1,Bronchitis
+55,0,1,0,1,1,0,1,1,COVID-19
+75,1,0,0,0,0,1,0,1,Angina
+25,0,0,1,0,1,0,0,0,Common Cold
+28,1,0,0,0,0,1,1,1,Migraine
+30,0,1,0,0,0,0,0,1,Food Poisoning
+15,0,1,0,0,1,1,0,1,Asthma
+62,0,1,0,0,0,0,0,0,GERD (Reflux)
+70,0,1,0,0,0,1,0,1,Angina
+22,0,1,0,0,1,1,0,0,Asthma
+16,1,0,0,0,0,0,0,1,Food Poisoning
+35,0,1,0,1,1,0,1,1,Influenza (Flu)
+25,1,0,0,0,1,0,0,1,Common Cold
+44,0,1,0,1,1,0,0,1,COVID-19
+43,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+63,1,0,0,1,1,1,0,1,Pneumonia
+17,1,0,0,0,1,1,0,0,Asthma
+44,1,0,0,0,0,1,0,0,GERD (Reflux)
+73,1,0,0,1,1,0,0,1,Pneumonia
+37,0,1,0,1,1,0,1,1,Influenza (Flu)
+31,1,0,0,1,1,0,1,1,Influenza (Flu)
+47,1,0,0,1,1,0,1,1,Influenza (Flu)
+8,1,0,0,0,1,1,0,0,Asthma
+30,1,0,0,0,0,0,1,0,Migraine
+70,1,0,0,0,0,1,0,0,Angina
+25,1,0,0,0,1,0,1,0,Common Cold
+25,1,0,0,1,0,0,0,1,Food Poisoning
+41,1,0,0,0,0,1,0,0,GERD (Reflux)
+23,1,0,0,1,0,0,0,1,Food Poisoning
+16,0,1,0,0,0,0,1,1,Tension Headache
+35,1,0,0,0,0,0,1,1,Common Cold
+15,0,1,0,0,0,0,1,0,Tension Headache
+40,0,1,0,1,1,0,1,1,Influenza (Flu)
+17,1,0,0,0,0,0,1,1,Migraine
+29,0,1,0,0,0,0,1,1,Tension Headache
+39,0,1,0,1,1,1,1,1,COVID-19
+77,0,1,0,0,0,1,0,1,Angina
+70,0,1,0,0,0,1,0,1,Angina
+75,0,1,0,1,1,1,0,1,Pneumonia
+32,1,0,0,0,0,0,1,1,Migraine
+26,1,0,0,1,0,0,1,1,Food Poisoning
+37,0,1,0,0,1,1,0,1,Bronchitis
+77,0,1,0,0,0,1,0,1,Angina
+37,0,1,0,0,1,1,0,0,Bronchitis
+41,1,0,0,0,1,0,0,0,Common Cold
+19,0,1,0,1,0,0,0,1,Food Poisoning
+43,1,0,0,0,0,0,1,0,Tension Headache
+81,1,0,0,1,1,1,0,1,Pneumonia
+41,0,1,0,1,1,1,1,1,Influenza (Flu)
+29,1,0,0,0,1,0,0,1,Bronchitis
+71,1,0,0,1,1,0,0,1,Pneumonia
+21,0,1,0,1,0,0,0,0,Food Poisoning
+22,1,0,0,0,0,0,1,1,Migraine
+46,0,1,0,1,1,1,0,1,Bronchitis
+67,0,1,0,1,0,1,0,1,Pneumonia
+45,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+59,1,0,0,1,1,1,0,1,COVID-19
+30,0,1,0,0,1,0,0,1,Common Cold
+72,1,0,0,1,1,1,0,1,Pneumonia
+44,1,0,0,0,1,0,0,0,Common Cold
+16,0,1,0,0,1,1,0,0,Asthma
+16,0,1,0,1,0,0,1,1,Food Poisoning
+46,1,0,0,1,1,0,1,1,Influenza (Flu)
+39,0,1,0,1,1,1,0,1,COVID-19
+29,1,0,0,1,1,1,1,1,Influenza (Flu)
+66,0,1,0,0,0,1,0,0,Angina
+18,1,0,0,0,1,1,0,0,Asthma
+20,1,0,0,0,1,1,0,0,Asthma
+16,1,0,0,0,0,0,0,1,Food Poisoning
+31,1,0,0,0,0,0,1,1,Tension Headache
+26,1,0,0,0,0,0,1,0,Migraine
+38,1,0,0,0,1,0,0,1,Bronchitis
+39,1,0,0,1,1,0,1,1,Influenza (Flu)
+71,0,1,0,1,1,0,0,1,Pneumonia
+48,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+50,1,0,0,0,1,0,0,1,Bronchitis
+43,0,1,0,0,0,1,0,0,GERD (Reflux)
+26,0,1,0,1,1,0,1,1,Influenza (Flu)
+29,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+24,1,0,0,0,0,0,1,1,Migraine
+72,0,1,0,0,0,1,0,1,Angina
+24,0,1,0,1,1,0,1,1,Influenza (Flu)
+65,1,0,0,1,1,1,0,1,Pneumonia
+33,1,0,0,1,1,0,0,1,Influenza (Flu)
+81,1,0,0,1,1,1,0,1,Pneumonia
+60,1,0,0,1,1,0,0,1,COVID-19
+28,1,0,0,0,1,0,0,0,Common Cold
+46,0,1,0,0,1,0,0,1,Common Cold
+25,1,0,0,0,0,0,1,1,Migraine
+75,0,1,0,1,1,1,0,1,Pneumonia
+25,0,1,0,0,1,0,0,0,Common Cold
+69,1,0,0,1,1,1,0,1,COVID-19
+38,1,0,0,1,1,0,1,1,Influenza (Flu)
+31,0,0,1,0,1,0,0,0,Common Cold
+15,0,1,0,1,0,0,0,1,Food Poisoning
+75,1,0,0,0,0,1,0,0,Angina
+35,1,0,0,0,0,0,1,1,Chronic Fatigue Syndrome
+28,0,1,0,0,1,0,0,0,Common Cold
+71,0,1,0,0,0,1,0,1,Angina
+24,0,1,0,1,0,0,1,1,Food Poisoning
+82,1,0,0,0,0,1,0,1,Angina
+52,1,0,0,0,0,1,0,0,GERD (Reflux)
+45,1,0,0,0,1,0,0,0,Common Cold
+32,1,0,0,0,1,0,0,0,Common Cold
+54,0,1,0,0,1,1,0,1,Bronchitis
+87,0,1,0,0,0,1,0,1,Angina
+35,0,0,1,0,1,0,0,0,Common Cold
+43,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+18,1,0,0,1,0,0,1,1,Food Poisoning
+26,1,0,0,1,1,0,1,1,Influenza (Flu)
+28,1,0,0,0,0,0,1,1,Migraine
+20,0,1,0,0,1,0,0,0,Common Cold
+24,1,0,0,0,0,0,1,1,Migraine
+42,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+38,1,0,0,0,0,1,0,1,GERD (Reflux)
+30,0,0,1,1,1,0,1,1,Influenza (Flu)
+25,1,0,0,0,0,1,1,1,Migraine
+24,1,0,0,0,0,0,1,1,Migraine
+73,0,1,0,0,0,1,0,1,Angina
+17,1,0,0,0,1,0,0,0,Common Cold
+16,1,0,0,1,0,0,1,1,Food Poisoning
+35,1,0,0,0,0,0,1,1,Chronic Fatigue Syndrome
+52,1,0,0,0,0,1,0,0,GERD (Reflux)
+67,0,1,0,0,0,1,0,1,Angina
+40,0,1,0,1,1,0,1,1,Influenza (Flu)
+50,0,1,0,0,0,1,0,0,GERD (Reflux)
+7,0,1,0,0,1,1,0,0,Asthma
+33,0,1,0,0,0,0,1,0,Tension Headache
+47,1,0,0,0,0,0,1,1,Chronic Fatigue Syndrome
+51,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+29,1,0,0,0,0,0,1,0,Tension Headache
+30,1,0,0,0,0,0,1,1,Migraine
+37,0,1,0,0,1,0,0,0,Bronchitis
+73,1,0,0,0,0,1,0,0,Angina
+71,1,0,0,1,0,1,0,0,COVID-19
+39,0,1,0,0,0,0,0,1,Chronic Fatigue Syndrome
+35,1,0,0,0,1,0,0,0,Common Cold
+43,0,1,0,0,1,0,0,0,Common Cold
+59,0,0,1,1,1,1,0,1,COVID-19
+42,0,1,0,0,0,1,0,0,GERD (Reflux)
+33,0,1,0,0,0,0,0,1,Chronic Fatigue Syndrome
+25,1,0,0,1,0,0,0,1,Food Poisoning
+36,0,1,0,1,1,0,1,1,Influenza (Flu)
+22,1,0,0,0,0,0,1,1,Migraine
+14,0,1,0,1,1,0,1,1,Influenza (Flu)
+23,1,0,0,0,0,0,1,0,Tension Headache
+20,0,1,0,1,0,0,1,1,Food Poisoning
+74,1,0,0,1,1,1,0,1,Pneumonia
+32,0,1,0,1,1,0,1,1,Influenza (Flu)
+70,0,1,0,1,1,1,0,1,Pneumonia
+43,0,1,0,0,1,0,0,0,Common Cold
+29,1,0,0,0,0,0,1,0,Migraine
+8,0,1,0,0,0,0,0,0,Food Poisoning
+22,1,0,0,0,1,1,0,0,Asthma
+16,1,0,0,0,0,1,0,1,Asthma
+19,0,1,0,1,0,0,1,0,Food Poisoning
+27,1,0,0,0,0,0,1,0,Migraine
+34,1,0,0,0,0,0,1,1,Migraine
+55,0,1,0,1,1,0,1,1,COVID-19
+67,0,1,0,1,1,1,0,1,Pneumonia
+53,0,1,0,1,1,0,0,1,COVID-19
+33,1,0,0,0,0,0,1,1,Migraine
+41,1,0,0,1,1,1,1,1,COVID-19
+43,0,1,0,0,1,1,0,1,Bronchitis
+66,1,0,0,1,1,1,0,1,Pneumonia
+73,0,1,0,1,1,1,0,1,Pneumonia
+39,0,1,0,0,0,0,1,1,Tension Headache
+33,0,1,0,0,1,0,1,0,Common Cold
+18,1,0,0,0,1,0,0,1,Asthma
+14,0,0,1,0,1,1,0,0,Asthma
+18,0,1,0,1,0,0,0,1,Food Poisoning
+36,1,0,0,1,1,0,0,0,Bronchitis
+28,1,0,0,0,0,0,1,1,Tension Headache
+23,0,1,0,0,1,0,0,0,Common Cold
+30,1,0,0,0,0,0,1,0,Tension Headache
+25,0,1,0,1,0,0,0,1,Food Poisoning
+47,0,1,0,0,0,1,0,0,GERD (Reflux)
+23,1,0,0,0,0,0,1,1,Migraine
+32,1,0,0,0,0,0,1,1,Migraine
+36,1,0,0,0,1,0,0,0,Common Cold
+35,1,0,0,0,0,0,0,1,Common Cold
+46,1,0,0,0,0,1,0,0,GERD (Reflux)
+51,0,1,0,0,0,1,0,1,GERD (Reflux)
+35,1,0,0,0,0,0,1,1,Chronic Fatigue Syndrome
+23,1,0,0,1,0,0,1,1,Food Poisoning
+53,1,0,0,0,0,1,0,0,GERD (Reflux)
+40,0,1,0,0,0,0,1,0,Tension Headache
+24,0,1,0,1,1,0,1,1,Influenza (Flu)
+35,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+28,0,1,0,0,0,0,0,0,Common Cold
+21,1,0,0,0,0,0,1,0,Migraine
+52,1,0,0,1,0,1,0,1,COVID-19
+57,0,1,0,1,1,0,0,1,COVID-19
+59,0,0,1,1,1,0,0,0,COVID-19
+48,1,0,0,0,0,1,0,0,GERD (Reflux)
+41,1,0,0,0,1,1,0,1,Bronchitis
+33,0,1,0,1,1,0,0,0,COVID-19
+16,0,1,0,1,1,0,1,1,Influenza (Flu)
+67,1,0,0,1,1,1,0,1,Pneumonia
+43,1,0,0,0,0,0,1,1,Chronic Fatigue Syndrome
+35,0,1,0,0,0,0,1,0,Tension Headache
+47,0,1,0,1,1,1,0,1,COVID-19
+37,1,0,0,1,1,0,1,1,Influenza (Flu)
+48,1,0,0,1,1,0,0,1,COVID-19
+51,1,0,0,1,1,0,1,1,Influenza (Flu)
+17,0,1,0,1,0,0,0,1,Food Poisoning
+48,0,1,0,0,0,1,0,0,GERD (Reflux)
+37,1,0,0,0,1,0,0,1,Bronchitis
+29,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+43,1,0,0,0,1,0,0,1,Bronchitis
+63,1,0,0,1,1,0,0,1,COVID-19
+20,1,0,0,0,1,0,0,0,Asthma
+31,1,0,0,0,0,0,1,0,Tension Headache
+34,1,0,0,0,0,0,1,1,Migraine
+30,1,0,0,0,1,0,1,1,Common Cold
+42,1,0,0,0,1,1,0,1,Bronchitis
+48,0,1,0,1,1,0,1,1,Influenza (Flu)
+36,1,0,0,0,0,1,0,1,Bronchitis
+53,0,0,1,0,1,0,0,1,Bronchitis
+18,1,0,0,0,1,1,0,1,Asthma
+49,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+50,1,0,0,0,0,1,0,0,GERD (Reflux)
+68,0,1,0,1,1,0,1,0,COVID-19
+33,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+74,0,1,0,0,0,1,0,1,Angina
+48,1,0,0,0,0,1,0,0,GERD (Reflux)
+76,0,1,0,0,0,1,0,1,Angina
+40,0,1,0,1,0,0,1,1,Influenza (Flu)
+18,1,0,0,0,1,0,0,0,Asthma
+13,1,0,0,1,0,0,0,1,Food Poisoning
+53,0,1,0,1,1,1,0,1,COVID-19
+58,0,1,0,1,1,1,0,1,COVID-19
+64,0,0,1,1,1,0,1,1,COVID-19
+65,0,1,0,1,1,1,0,1,Pneumonia
+73,1,0,0,0,0,1,0,1,Angina
+60,1,0,0,0,0,1,0,0,GERD (Reflux)
+43,0,0,1,1,1,0,1,1,Influenza (Flu)
+34,1,0,0,0,0,0,1,0,Tension Headache
+18,0,1,0,0,1,1,0,0,Asthma
+70,0,1,0,1,1,0,0,1,Pneumonia
+32,0,1,0,0,1,0,0,0,Common Cold
+73,0,1,0,0,0,1,0,0,Angina
+14,1,0,0,0,1,0,0,0,Asthma
+59,1,0,0,1,1,1,1,1,COVID-19
+50,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+72,0,1,0,0,0,1,0,0,Angina
+25,1,0,0,0,1,1,0,1,Asthma
+25,0,1,0,1,0,0,1,1,Food Poisoning
+75,1,0,0,1,1,1,0,1,Pneumonia
+35,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+55,0,1,0,1,1,0,0,1,COVID-19
+62,0,1,0,0,0,1,0,1,Angina
+42,0,1,0,0,0,0,0,1,Chronic Fatigue Syndrome
+39,0,1,0,1,1,0,1,0,Influenza (Flu)
+54,1,0,0,0,0,1,0,0,GERD (Reflux)
+38,0,1,0,0,0,0,1,0,Tension Headache
+21,1,0,0,0,1,0,0,0,Common Cold
+35,1,0,0,0,0,0,1,1,Migraine
+52,0,1,0,1,1,0,1,1,Influenza (Flu)
+20,0,1,0,0,1,0,1,1,Common Cold
+50,1,0,0,0,0,0,1,0,Tension Headache
+17,1,0,0,1,0,0,1,1,Food Poisoning
+20,1,0,0,0,0,0,1,1,Migraine
+44,0,1,0,0,0,0,1,0,Tension Headache
+54,0,1,0,0,1,0,0,0,Bronchitis
+71,0,1,0,0,0,1,0,0,Angina
+16,0,1,0,0,1,1,0,0,Asthma
+69,1,0,0,0,0,1,0,1,Angina
+18,0,1,0,0,1,0,0,0,Asthma
+52,0,1,0,0,0,1,0,0,GERD (Reflux)
+76,0,1,0,0,0,1,0,0,Angina
+32,1,0,0,0,1,0,0,1,Common Cold
+36,0,1,0,0,0,0,1,1,Tension Headache
+16,1,0,0,0,1,1,0,0,Asthma
+49,0,1,0,0,0,0,0,0,GERD (Reflux)
+45,0,0,1,0,0,1,0,0,GERD (Reflux)
+33,0,1,0,0,1,0,0,0,Common Cold
+48,0,1,0,0,1,1,0,1,Bronchitis
+40,1,0,0,0,0,1,0,0,GERD (Reflux)
+74,1,0,0,0,0,1,0,1,Angina
+51,1,0,0,1,1,0,0,1,COVID-19
+72,1,0,0,0,0,1,0,1,Angina
+63,1,0,0,1,1,1,0,0,Pneumonia
+38,0,1,0,0,0,0,0,1,Chronic Fatigue Syndrome
+25,1,0,0,1,0,1,0,1,COVID-19
+26,0,1,0,0,0,0,1,1,Tension Headache
+37,0,1,0,0,1,0,0,1,Common Cold
+38,1,0,0,0,0,0,1,0,Migraine
+78,1,0,0,1,1,1,0,1,Pneumonia
+14,0,1,0,0,0,0,1,0,Tension Headache
+26,0,1,0,1,0,0,0,0,Food Poisoning
+39,0,1,0,0,0,0,0,1,Chronic Fatigue Syndrome
+45,0,1,0,0,1,0,0,0,Common Cold
+43,1,0,0,0,0,0,1,0,Tension Headache
+73,1,0,0,0,0,1,0,1,Angina
+68,1,0,0,1,1,1,1,1,COVID-19
+38,1,0,0,1,0,0,1,1,Tension Headache
+26,0,1,0,1,1,1,1,1,Influenza (Flu)
+17,1,0,0,0,1,1,0,0,Asthma
+39,1,0,0,1,0,0,1,0,Influenza (Flu)
+47,1,0,0,0,0,1,0,0,GERD (Reflux)
+23,1,0,0,0,0,0,1,1,Migraine
+61,1,0,0,1,1,1,0,0,COVID-19
+42,0,1,0,0,1,0,0,0,Bronchitis
+15,0,1,0,1,0,0,0,1,Food Poisoning
+27,1,0,0,1,0,0,1,1,Food Poisoning
+13,1,0,0,0,1,1,0,0,Asthma
+70,1,0,0,1,1,1,0,1,Pneumonia
+52,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+44,0,1,0,0,0,1,0,0,GERD (Reflux)
+18,1,0,0,0,0,0,1,1,Migraine
+41,0,1,0,0,0,0,0,0,GERD (Reflux)
+28,1,0,0,0,0,0,1,0,Migraine
+49,0,1,0,0,1,0,1,1,Influenza (Flu)
+69,1,0,0,0,0,1,0,1,Angina
+15,1,0,0,0,1,0,0,0,Asthma
+35,1,0,0,1,0,0,0,1,Food Poisoning
+36,1,0,0,0,0,1,0,0,GERD (Reflux)
+22,0,1,0,1,1,0,1,1,Influenza (Flu)
+28,1,0,0,0,1,0,1,1,Common Cold
+73,0,1,0,0,0,1,0,0,Angina
+27,1,0,0,1,1,0,1,1,Influenza (Flu)
+51,0,1,0,1,1,1,0,1,COVID-19
+23,0,1,0,0,1,1,0,0,Asthma
+27,1,0,0,0,0,0,1,0,Migraine
+16,1,0,0,0,1,0,0,0,Asthma
+32,1,0,0,1,0,0,0,0,Food Poisoning
+75,1,0,0,0,0,1,0,1,Angina
+76,0,1,0,1,1,1,0,1,Pneumonia
+51,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+32,0,1,0,0,1,0,0,0,Common Cold
+39,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+46,1,0,0,0,0,1,0,0,GERD (Reflux)
+33,0,0,1,0,0,0,1,0,Tension Headache
+56,1,0,0,0,0,1,0,0,GERD (Reflux)
+63,1,0,0,1,1,1,0,1,Pneumonia
+30,1,0,0,0,1,0,0,1,Common Cold
+48,1,0,0,1,1,1,0,1,COVID-19
+71,0,1,0,1,1,1,0,1,Pneumonia
+37,1,0,0,0,0,0,1,0,Tension Headache
+36,0,1,0,0,1,1,0,0,GERD (Reflux)
+23,0,1,0,1,1,0,1,1,Influenza (Flu)
+45,1,0,0,0,1,0,0,1,Bronchitis
+43,1,0,0,1,1,1,0,1,COVID-19
+54,1,0,0,1,1,0,1,1,Influenza (Flu)
+57,1,0,0,0,0,1,0,0,GERD (Reflux)
+53,1,0,0,1,1,0,0,1,Bronchitis
+37,1,0,0,0,0,1,0,0,GERD (Reflux)
+54,1,0,0,0,0,1,0,0,GERD (Reflux)
+30,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+21,1,0,0,1,0,0,1,1,Food Poisoning
+35,1,0,0,0,0,0,1,0,Migraine
+38,1,0,0,0,1,0,0,1,Common Cold
+18,0,1,0,1,0,0,0,1,Food Poisoning
+30,0,1,0,1,1,1,0,1,COVID-19
+46,0,1,0,1,1,1,1,1,COVID-19
+81,0,1,0,0,0,1,0,1,Angina
+65,1,0,0,1,1,1,0,0,COVID-19
+41,1,0,0,1,1,0,1,1,Influenza (Flu)
+31,1,0,0,0,0,0,1,1,Migraine
+84,1,0,0,1,1,1,0,1,Pneumonia
+77,1,0,0,1,1,1,0,1,Pneumonia
+70,0,1,0,1,1,1,0,1,Pneumonia
+73,0,1,0,0,0,1,0,1,Angina
+48,0,1,0,0,1,1,0,1,Bronchitis
+61,0,0,1,1,1,1,0,1,Pneumonia
+37,0,1,0,0,1,0,0,1,Bronchitis
+29,1,0,0,0,1,0,0,0,Common Cold
+31,1,0,0,1,1,0,1,1,Influenza (Flu)
+37,1,0,0,0,1,0,0,1,Bronchitis
+30,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+50,0,1,0,0,1,1,0,1,Bronchitis
+33,0,1,0,1,1,0,0,1,COVID-19
+34,0,0,1,0,0,0,1,1,Chronic Fatigue Syndrome
+28,1,0,0,0,1,0,0,0,Common Cold
+36,0,1,0,1,1,0,1,1,Influenza (Flu)
+30,1,0,0,0,0,0,1,1,Migraine
+20,1,0,0,1,0,0,1,1,Food Poisoning
+30,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+72,0,1,0,0,0,0,0,1,Angina
+47,0,1,0,0,0,0,1,0,Tension Headache
+69,0,1,0,0,0,1,0,0,Angina
+50,0,0,1,1,1,1,0,1,COVID-19
+12,1,0,0,0,1,1,0,0,Asthma
+39,1,0,0,0,1,1,0,1,Bronchitis
+29,0,1,0,0,1,0,0,1,Common Cold
+25,1,0,0,0,1,0,0,0,Common Cold
+49,0,0,1,0,0,0,1,0,Tension Headache
+72,1,0,0,1,1,1,0,1,Pneumonia
+60,1,0,0,0,0,1,0,0,GERD (Reflux)
+46,0,1,0,0,0,1,0,0,GERD (Reflux)
+19,1,0,0,0,0,0,1,1,Migraine
+28,0,1,0,1,1,1,1,1,Influenza (Flu)
+18,0,1,0,1,0,0,0,1,Food Poisoning
+22,1,0,0,1,0,0,0,1,Food Poisoning
+30,0,1,0,0,0,0,1,0,Tension Headache
+18,0,1,0,1,1,0,1,1,Influenza (Flu)
+63,1,0,0,1,1,0,0,1,COVID-19
+79,0,1,0,0,0,1,0,1,Angina
+83,0,1,0,1,1,1,0,1,Pneumonia
+72,0,1,0,0,0,1,0,0,Angina
+57,0,1,0,1,1,0,1,1,COVID-19
+74,0,1,0,0,0,1,0,1,Angina
+24,1,0,0,0,0,0,1,0,Tension Headache
+33,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+11,1,0,0,0,0,1,0,1,Asthma
+52,0,1,0,1,1,1,1,1,COVID-19
+46,0,1,0,0,0,0,0,1,Chronic Fatigue Syndrome
+19,0,1,0,0,1,1,0,1,Asthma
+35,1,0,0,0,0,0,1,0,Tension Headache
+39,1,0,0,1,1,0,1,1,Influenza (Flu)
+52,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+33,0,1,0,0,0,0,1,1,Tension Headache
+70,1,0,0,1,1,1,0,1,Pneumonia
+39,0,0,1,0,1,0,0,1,Common Cold
+39,0,1,0,0,1,0,1,0,Common Cold
+31,0,1,0,0,0,0,1,1,Tension Headache
+67,1,0,0,1,1,1,0,1,Pneumonia
+30,1,0,0,0,0,0,1,1,Migraine
+57,1,0,0,0,0,0,1,1,Chronic Fatigue Syndrome
+54,0,1,0,0,0,0,0,1,Chronic Fatigue Syndrome
+59,1,0,0,1,1,1,0,1,COVID-19
+73,0,1,0,1,1,1,0,1,Pneumonia
+74,0,1,0,0,0,1,0,1,Angina
+79,1,0,0,1,1,1,0,1,Pneumonia
+14,1,0,0,0,1,0,0,1,Asthma
+68,1,0,0,0,0,1,0,1,Angina
+66,0,1,0,0,1,1,0,1,Bronchitis
+25,0,1,0,0,0,0,1,1,Food Poisoning
+60,1,0,0,0,1,1,1,0,Bronchitis
+52,0,1,0,0,0,1,0,0,GERD (Reflux)
+37,1,0,0,1,1,0,1,1,Influenza (Flu)
+40,1,0,0,0,0,0,1,0,Tension Headache
+13,1,0,0,0,1,0,0,0,Asthma
+22,1,0,0,1,0,0,0,1,Food Poisoning
+71,1,0,0,0,0,1,0,1,Angina
+41,1,0,0,0,0,1,0,0,GERD (Reflux)
+38,1,0,0,0,0,1,0,0,GERD (Reflux)
+40,0,1,0,0,1,1,0,1,Bronchitis
+38,1,0,0,0,0,0,1,1,Chronic Fatigue Syndrome
+42,1,0,0,0,1,1,0,0,Bronchitis
+65,0,1,0,0,0,1,0,0,GERD (Reflux)
+21,0,1,0,0,0,0,0,1,Food Poisoning
+49,1,0,0,0,0,1,0,0,GERD (Reflux)
+15,0,1,0,0,1,0,0,0,Asthma
+15,1,0,0,0,1,1,0,0,Asthma
+43,0,1,0,0,1,0,1,1,Common Cold
+32,1,0,0,0,0,0,1,1,Migraine
+38,0,1,0,1,0,0,0,0,Tension Headache
+42,0,1,0,0,0,0,0,1,Chronic Fatigue Syndrome
+59,0,1,0,1,1,1,0,1,COVID-19
+75,0,1,0,0,0,1,0,1,Angina
+42,0,1,0,0,1,1,0,0,GERD (Reflux)
+35,1,0,0,0,0,0,1,1,Migraine
+28,1,0,0,0,0,0,1,1,Migraine
+18,0,1,0,0,1,1,0,0,Asthma
+56,1,0,0,0,0,0,1,0,Tension Headache
+19,0,1,0,1,0,0,1,1,Food Poisoning
+36,0,1,0,0,0,0,0,1,Chronic Fatigue Syndrome
+73,0,1,0,0,0,1,0,1,Angina
+55,0,1,0,0,1,0,0,0,Bronchitis
+16,1,0,0,0,1,1,0,0,Asthma
+42,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+44,1,0,0,0,1,1,0,0,Bronchitis
+17,1,0,0,0,1,0,0,0,Asthma
+74,1,0,0,1,1,1,0,1,Pneumonia
+20,0,1,0,0,0,0,0,1,Food Poisoning
+20,1,0,0,0,0,0,1,1,Migraine
+52,0,1,0,0,0,1,0,0,GERD (Reflux)
+18,0,1,0,0,1,1,0,0,Asthma
+37,1,0,0,0,0,0,1,0,Tension Headache
+40,1,0,0,0,0,0,1,0,Tension Headache
+21,1,0,0,0,0,0,1,1,Migraine
+17,1,0,0,0,0,1,0,0,Asthma
+18,1,0,0,1,0,0,1,1,Food Poisoning
+33,1,0,0,0,1,0,0,0,Common Cold
+61,1,0,0,1,1,1,0,1,Pneumonia
+23,1,0,0,0,0,0,1,1,Migraine
+37,1,0,0,0,1,1,0,1,Bronchitis
+16,0,1,0,1,1,0,1,1,Influenza (Flu)
+39,0,0,1,1,1,1,1,0,COVID-19
+24,0,1,0,0,1,0,1,0,Common Cold
+45,0,1,0,1,1,0,0,1,COVID-19
+29,1,0,0,0,1,1,0,0,Bronchitis
+50,1,0,0,0,1,1,0,0,Bronchitis
+49,0,1,0,0,1,1,0,1,Bronchitis
+23,1,0,0,0,1,1,0,1,Asthma
+32,1,0,0,0,0,0,1,0,Tension Headache
+52,0,1,0,1,1,0,1,1,COVID-19
+72,0,1,0,0,0,1,0,0,Angina
+30,0,1,0,0,0,0,1,0,Tension Headache
+78,0,1,0,1,1,1,0,1,Pneumonia
+53,1,0,0,0,1,0,0,0,Bronchitis
+48,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+41,0,0,1,1,1,0,0,1,COVID-19
+29,1,0,0,0,0,0,1,0,Migraine
+78,0,1,0,0,0,1,0,1,Angina
+24,1,0,0,0,1,0,0,0,Common Cold
+71,1,0,0,0,0,1,0,1,Angina
+46,1,0,0,1,1,0,1,1,Influenza (Flu)
+74,1,0,0,1,1,1,0,1,Pneumonia
+70,0,1,0,1,1,1,0,1,Pneumonia
+65,1,0,0,1,1,1,0,1,Pneumonia
+32,0,1,0,0,1,0,0,0,Common Cold
+29,0,1,0,0,1,0,0,0,Common Cold
+58,1,0,0,0,0,1,0,0,GERD (Reflux)
+15,0,1,0,0,0,0,1,1,Tension Headache
+74,1,0,0,0,0,1,0,1,Angina
+16,0,1,0,0,1,0,0,0,Asthma
+17,1,0,0,0,0,0,1,0,Tension Headache
+28,1,0,0,0,1,1,0,0,Bronchitis
+38,1,0,0,1,1,0,1,1,Influenza (Flu)
+70,0,1,0,1,1,1,0,1,Pneumonia
+10,1,0,0,0,1,1,0,1,Asthma
+55,1,0,0,0,0,1,0,0,GERD (Reflux)
+31,0,1,0,0,1,0,0,0,Common Cold
+27,1,0,0,1,1,0,1,1,Influenza (Flu)
+71,0,1,0,1,1,1,0,1,Pneumonia
+67,1,0,0,1,1,1,0,1,Pneumonia
+76,1,0,0,0,0,1,0,0,Angina
+37,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+14,0,1,0,0,1,0,0,0,Asthma
+6,1,0,0,0,1,1,0,1,Asthma
+40,0,1,0,1,1,1,0,1,COVID-19
+17,0,1,0,1,0,0,0,1,Food Poisoning
+37,0,1,0,0,1,0,0,0,Common Cold
+24,1,0,0,0,0,0,0,0,Food Poisoning
+25,1,0,0,0,1,0,0,0,Common Cold
+46,0,0,1,1,1,1,0,1,COVID-19
+27,1,0,0,0,0,0,1,1,Migraine
+42,0,1,0,0,1,0,0,1,Bronchitis
+39,0,0,1,0,0,0,0,1,Chronic Fatigue Syndrome
+33,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+36,0,1,0,1,1,0,1,1,Influenza (Flu)
+54,0,1,0,1,1,0,1,1,Influenza (Flu)
+75,1,0,0,0,0,1,0,0,Angina
+32,0,0,1,0,0,0,1,1,Tension Headache
+10,0,1,0,0,1,1,0,1,Asthma
+36,1,0,0,0,1,0,0,1,Common Cold
+34,1,0,0,0,0,0,1,1,Migraine
+41,0,1,0,1,1,0,1,1,Influenza (Flu)
+16,0,1,0,1,1,0,1,1,Influenza (Flu)
+66,0,1,0,1,1,0,0,1,COVID-19
+34,1,0,0,0,0,0,0,0,Common Cold
+56,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+35,0,1,0,0,0,0,0,1,Chronic Fatigue Syndrome
+16,1,0,0,1,0,1,0,1,Food Poisoning
+59,1,0,0,1,1,1,0,1,Pneumonia
+29,1,0,0,0,1,0,0,0,Common Cold
+35,1,0,0,0,1,0,0,1,Common Cold
+38,1,0,0,1,0,0,0,0,GERD (Reflux)
+32,1,0,0,0,0,1,1,1,Migraine
+69,0,1,0,0,0,1,0,1,Angina
+35,1,0,0,0,0,0,1,0,Tension Headache
+27,1,0,0,0,0,0,1,0,Migraine
+68,0,1,0,1,1,1,0,1,Pneumonia
+25,1,0,0,0,1,0,0,1,Chronic Fatigue Syndrome
+78,0,1,0,1,1,1,0,1,Pneumonia
+14,1,0,0,1,0,0,0,1,Food Poisoning
+41,0,1,0,1,1,0,1,1,Influenza (Flu)
+40,0,1,0,1,1,0,1,1,Influenza (Flu)
+70,0,1,0,0,0,1,0,1,Angina
+45,0,1,0,0,0,1,0,0,GERD (Reflux)
+46,0,1,0,1,1,1,0,1,COVID-19
+20,1,0,0,1,0,0,0,1,Food Poisoning
+72,0,1,0,0,0,1,0,1,Angina
+33,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+77,0,1,0,0,0,1,0,1,Angina
+13,0,1,0,0,1,1,0,0,Asthma
+20,0,1,0,0,1,1,0,0,Asthma
+25,0,1,0,1,0,0,0,1,Food Poisoning
+66,0,1,0,0,0,1,0,0,Angina
+36,1,0,0,0,1,0,0,1,Chronic Fatigue Syndrome
+55,0,1,0,0,1,0,0,1,Bronchitis
+44,1,0,0,1,1,0,0,0,COVID-19
+42,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+36,0,1,0,1,1,1,1,1,Influenza (Flu)
+30,0,1,0,0,1,0,0,0,Common Cold
+33,0,0,1,0,0,0,1,1,Migraine
+71,1,0,0,0,0,1,0,0,Angina
+40,1,0,0,0,0,0,1,0,Tension Headache
+20,0,1,0,0,0,0,0,1,Food Poisoning
+41,1,0,0,1,0,0,1,1,Influenza (Flu)
+44,0,1,0,0,0,1,0,0,GERD (Reflux)
+54,1,0,0,0,0,1,0,0,GERD (Reflux)
+24,0,1,0,0,1,0,0,0,Common Cold
+22,1,0,0,1,0,0,0,1,Food Poisoning
+41,0,1,0,0,1,0,0,1,Common Cold
+15,0,1,0,0,1,1,0,0,Asthma
+46,0,1,0,0,1,0,0,0,Bronchitis
+44,0,1,0,0,0,0,0,1,Chronic Fatigue Syndrome
+38,1,0,0,0,1,0,0,0,Bronchitis
+52,0,1,0,1,1,1,1,1,COVID-19
+32,1,0,0,1,1,0,0,1,Bronchitis
+50,0,1,0,1,1,1,1,1,COVID-19
+32,0,1,0,1,1,0,1,1,Influenza (Flu)
+43,1,0,0,1,1,0,0,1,COVID-19
+24,0,1,0,1,0,0,1,1,Food Poisoning
+39,0,1,0,1,1,0,1,1,Influenza (Flu)
+31,0,1,0,0,1,0,0,1,Common Cold
+11,0,1,0,0,1,0,0,0,Common Cold
+59,0,1,0,0,1,0,0,0,Bronchitis
+47,1,0,0,0,0,0,1,1,Chronic Fatigue Syndrome
+33,1,0,0,0,0,0,1,0,Tension Headache
+47,1,0,0,1,1,0,1,1,Influenza (Flu)
+33,1,0,0,0,1,0,0,0,Common Cold
+67,1,0,0,1,0,1,0,1,Pneumonia
+43,1,0,0,0,1,1,0,0,Bronchitis
+15,0,1,0,0,1,1,0,0,Asthma
+17,0,1,0,0,1,1,0,0,Asthma
+47,1,0,0,0,1,0,0,0,Bronchitis
+50,0,1,0,1,1,0,1,1,Influenza (Flu)
+59,0,1,0,1,1,1,1,1,Pneumonia
+71,0,1,0,0,0,1,0,0,Angina
+57,1,0,0,1,1,0,1,0,COVID-19
+36,1,0,0,1,1,0,1,1,Influenza (Flu)
+24,1,0,0,0,0,0,1,0,Migraine
+20,1,0,0,1,0,0,1,1,Food Poisoning
+45,1,0,0,0,0,0,1,0,Tension Headache
+32,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+27,0,1,0,1,0,0,1,1,Food Poisoning
+41,1,0,0,0,0,0,0,0,Chronic Fatigue Syndrome
+68,0,1,0,0,0,1,0,0,Angina
+76,0,1,0,0,0,1,0,0,Angina
+69,0,1,0,0,0,1,0,1,Angina
+12,0,1,0,0,0,1,0,1,Asthma
+29,1,0,0,0,0,0,1,0,Tension Headache
+30,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+48,1,0,0,0,1,0,0,1,Bronchitis
+72,0,1,0,1,1,1,0,1,Pneumonia
+36,1,0,0,1,1,0,0,1,COVID-19
+29,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+42,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+10,0,1,0,0,1,0,0,1,Asthma
+36,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+74,0,1,0,1,0,0,0,1,Pneumonia
+15,0,1,0,0,1,1,0,0,Asthma
+72,1,0,0,1,1,1,0,1,Pneumonia
+18,0,1,0,0,0,0,1,0,Tension Headache
+18,0,1,0,1,0,0,1,1,Food Poisoning
+62,0,0,1,1,1,1,0,1,COVID-19
+17,1,0,0,0,1,1,0,1,Asthma
+48,0,1,0,1,1,1,1,1,COVID-19
+50,0,1,0,0,0,0,1,0,Tension Headache
+62,0,1,0,1,1,0,1,1,COVID-19
+52,0,1,0,0,0,0,1,0,Tension Headache
+74,1,0,0,1,0,1,0,1,Pneumonia
+64,0,0,1,0,1,0,0,0,Bronchitis
+31,0,1,0,1,0,0,0,1,Food Poisoning
+18,0,1,0,0,1,1,0,1,Asthma
+27,1,0,0,0,0,0,1,0,Tension Headache
+32,1,0,0,0,1,0,0,0,Common Cold
+46,0,1,0,0,1,1,0,0,Bronchitis
+37,0,1,0,1,1,0,1,1,Influenza (Flu)
+37,0,1,0,1,1,0,1,1,Influenza (Flu)
+25,0,1,0,0,0,0,1,0,Tension Headache
+44,1,0,0,1,1,0,1,1,Influenza (Flu)
+52,1,0,0,0,1,0,0,1,Bronchitis
+10,1,0,0,0,1,1,0,0,Asthma
+22,1,0,0,1,0,0,1,1,Food Poisoning
+47,1,0,0,0,1,1,0,1,Bronchitis
+48,0,1,0,1,1,1,1,1,COVID-19
+55,1,0,0,0,0,1,0,0,GERD (Reflux)
+51,0,1,0,0,0,0,0,1,Chronic Fatigue Syndrome
+15,0,1,0,0,1,0,0,1,Asthma
+41,1,0,0,0,0,0,1,0,Tension Headache
+34,1,0,0,0,0,0,1,1,Migraine
+34,0,1,0,0,0,0,1,0,Tension Headache
+23,1,0,0,0,0,0,1,1,Migraine
+17,0,0,1,0,1,0,0,1,Common Cold
+13,0,1,0,0,1,0,0,0,Asthma
+67,0,1,0,1,1,1,0,1,Pneumonia
+72,0,1,0,1,1,1,0,1,Pneumonia
+24,1,0,0,1,1,0,1,1,Influenza (Flu)
+16,1,0,0,0,1,1,0,0,Asthma
+23,1,0,0,1,1,0,1,1,Influenza (Flu)
+27,1,0,0,0,0,0,1,1,Migraine
+33,0,1,0,0,0,0,1,0,Tension Headache
+47,1,0,0,1,1,0,1,1,Influenza (Flu)
+39,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+15,0,1,0,0,1,1,0,0,Asthma
+24,0,1,0,1,0,0,1,1,Food Poisoning
+49,1,0,0,0,1,0,0,1,Bronchitis
+39,1,0,0,1,1,1,0,0,COVID-19
+52,0,1,0,0,0,1,0,0,GERD (Reflux)
+50,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+22,0,1,0,0,0,0,1,1,Food Poisoning
+29,0,1,0,1,1,0,1,1,Influenza (Flu)
+32,1,0,0,0,1,0,0,0,Bronchitis
+32,0,1,0,1,1,0,1,1,Influenza (Flu)
+33,0,0,1,1,0,0,1,1,Influenza (Flu)
+17,0,1,0,0,1,0,0,1,Asthma
+28,1,0,0,0,1,0,1,0,Common Cold
+29,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+37,0,0,1,0,0,0,0,0,Tension Headache
+19,1,0,0,0,1,0,0,0,Asthma
+25,0,1,0,1,1,0,0,1,Influenza (Flu)
+32,1,0,0,0,0,0,1,1,Migraine
+62,0,1,0,1,1,0,0,1,Pneumonia
+51,1,0,0,1,1,0,1,1,COVID-19
+28,1,0,0,0,0,0,1,0,Migraine
+76,0,1,0,0,0,1,0,1,Angina
+26,1,0,0,0,0,0,1,1,Migraine
+50,0,1,0,0,1,1,0,1,Bronchitis
+23,1,0,0,0,0,0,1,1,Migraine
+37,0,1,0,1,1,0,0,1,Bronchitis
+41,1,0,0,0,1,0,0,1,Bronchitis
+50,0,1,0,0,0,0,1,0,Tension Headache
+21,1,0,0,0,0,0,0,1,Food Poisoning
+34,1,0,0,0,0,0,1,0,Tension Headache
+77,0,1,0,1,1,1,0,0,Pneumonia
+45,1,0,0,0,1,0,1,0,Common Cold
+17,1,0,0,0,1,1,0,0,Asthma
+47,1,0,0,0,1,0,0,0,Bronchitis
+46,0,1,0,1,1,0,0,1,COVID-19
+48,0,1,0,0,0,1,0,0,GERD (Reflux)
+38,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+17,0,0,1,1,0,0,0,1,Food Poisoning
+37,0,1,0,0,1,0,0,0,Common Cold
+30,1,0,0,0,0,0,1,1,Migraine
+36,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+32,0,1,0,0,0,0,1,0,Tension Headache
+34,0,1,0,0,0,0,1,0,Tension Headache
+39,1,0,0,0,0,0,1,1,Migraine
+47,1,0,0,0,1,1,0,1,Bronchitis
+12,1,0,0,0,1,1,0,1,Asthma
+42,1,0,0,0,0,0,1,0,Tension Headache
+44,0,1,0,0,0,0,1,0,Tension Headache
+18,1,0,0,0,1,0,0,0,Common Cold
+77,0,1,0,0,0,1,0,1,Angina
+61,0,1,0,0,0,0,1,0,Tension Headache
+78,0,1,0,1,1,1,0,1,Pneumonia
+58,1,0,0,0,1,1,0,0,Bronchitis
+28,1,0,0,0,0,0,1,1,Migraine
+77,0,1,0,0,0,1,0,0,Angina
+46,1,0,0,0,1,0,0,1,Bronchitis
+7,0,1,0,0,0,0,1,0,Food Poisoning
+45,1,0,0,0,0,1,0,0,GERD (Reflux)
+76,1,0,0,0,0,1,0,0,Angina
+30,1,0,0,0,0,0,1,1,Migraine
+61,0,1,0,0,0,1,0,0,GERD (Reflux)
+11,1,0,0,0,1,1,0,0,Asthma
+10,0,0,1,0,1,1,1,0,Asthma
+68,0,1,0,0,0,1,0,1,Angina
+40,1,0,0,0,1,1,0,0,Bronchitis
+38,1,0,0,0,0,0,1,1,Chronic Fatigue Syndrome
+64,0,1,0,1,1,1,0,0,Pneumonia
+25,0,1,0,1,1,0,1,1,Influenza (Flu)
+20,0,1,0,1,0,0,1,1,Food Poisoning
+74,1,0,0,0,0,1,0,1,Angina
+20,0,1,0,1,0,0,0,1,Food Poisoning
+43,1,0,0,0,0,0,1,0,Tension Headache
+52,0,1,0,0,0,1,0,0,GERD (Reflux)
+68,0,1,0,0,0,1,0,1,Angina
+29,0,1,0,0,1,0,0,0,Common Cold
+79,1,0,0,1,1,0,0,1,Pneumonia
+21,1,0,0,0,1,0,0,0,Asthma
+74,0,0,1,1,1,1,0,1,Pneumonia
+37,1,0,0,0,1,1,0,1,Bronchitis
+29,1,0,0,0,0,0,1,1,Migraine
+60,0,1,0,1,1,0,0,0,COVID-19
+35,0,1,0,0,0,0,0,1,Chronic Fatigue Syndrome
+19,1,0,0,1,0,0,0,1,Food Poisoning
+52,1,0,0,0,0,0,1,0,Tension Headache
+47,0,1,0,1,1,1,1,1,Influenza (Flu)
+9,1,0,0,0,1,0,1,1,Influenza (Flu)
+43,0,1,0,0,0,0,0,1,Chronic Fatigue Syndrome
+61,0,0,1,1,1,1,0,1,Pneumonia
+72,0,0,1,0,0,1,0,1,Angina
+42,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+44,0,1,0,1,1,0,1,1,Influenza (Flu)
+72,0,1,0,0,0,1,0,1,Angina
+33,0,1,0,1,1,0,0,1,COVID-19
+19,1,0,0,1,0,0,0,1,Food Poisoning
+25,1,0,0,1,1,0,1,0,Influenza (Flu)
+35,0,1,0,0,1,0,1,1,Common Cold
+43,0,1,0,0,0,1,0,0,GERD (Reflux)
+77,1,0,0,0,0,1,0,0,Angina
+53,0,1,0,1,1,1,0,1,COVID-19
+30,0,1,0,0,1,0,0,1,Common Cold
+53,0,1,0,0,0,0,0,1,Chronic Fatigue Syndrome
+13,1,0,0,0,1,1,0,1,Asthma
+27,0,1,0,1,0,0,0,1,Food Poisoning
+46,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+72,0,1,0,1,1,1,0,1,Pneumonia
+35,1,0,0,0,1,0,0,0,Bronchitis
+74,1,0,0,0,0,1,0,1,Angina
+22,0,1,0,1,0,0,1,1,Food Poisoning
+39,1,0,0,0,1,1,0,1,Bronchitis
+32,0,1,0,0,0,0,1,0,Tension Headache
+24,0,1,0,1,0,0,1,0,Food Poisoning
+70,0,1,0,1,1,1,0,0,Pneumonia
+47,1,0,0,0,1,0,1,1,Influenza (Flu)
+20,0,0,1,1,0,0,1,1,Food Poisoning
+21,0,1,0,0,1,0,0,0,Asthma
+40,1,0,0,1,0,0,1,1,Influenza (Flu)
+12,0,1,0,0,1,1,0,0,Asthma
+26,0,1,0,1,0,0,0,1,Food Poisoning
+17,0,1,0,0,1,1,0,0,Asthma
+72,1,0,0,1,1,0,0,1,Pneumonia
+43,0,1,0,0,0,0,0,1,Chronic Fatigue Syndrome
+34,1,0,0,0,0,0,1,0,Tension Headache
+57,1,0,0,1,1,1,0,0,COVID-19
+41,1,0,0,0,0,1,0,0,GERD (Reflux)
+21,0,1,0,0,1,0,0,1,Asthma
+30,0,1,0,0,0,0,1,1,Chronic Fatigue Syndrome
+15,0,1,0,0,0,0,0,1,Food Poisoning
+21,0,1,0,0,0,0,1,0,Tension Headache
+26,1,0,0,1,0,0,1,1,Food Poisoning
+26,1,0,0,1,0,0,1,1,Food Poisoning
+28,1,0,0,0,0,0,1,0,Tension Headache
+59,1,0,0,1,1,0,0,1,COVID-19
+33,0,1,0,1,0,1,1,1,Influenza (Flu)
+34,1,0,0,0,0,0,1,0,Tension Headache
+48,0,1,0,0,0,0,0,1,Chronic Fatigue Syndrome
+71,0,1,0,0,0,1,0,1,Angina
+83,0,1,0,1,1,1,0,1,Pneumonia
+64,0,1,0,1,1,1,0,1,Pneumonia
+75,0,1,0,0,0,1,0,1,Angina
+19,1,0,0,0,1,1,0,0,Asthma
+50,0,1,0,0,0,0,1,0,Tension Headache
+54,1,0,0,0,1,1,0,0,Bronchitis
+51,1,0,0,0,0,1,0,0,GERD (Reflux)
+56,0,1,0,1,1,1,0,0,Bronchitis
+83,1,0,0,1,1,1,0,1,Pneumonia
+47,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+42,1,0,0,0,0,1,0,0,GERD (Reflux)
+22,1,0,0,0,0,0,1,0,Tension Headache
+78,1,0,0,0,0,1,0,1,Angina
+27,0,1,0,0,1,0,0,0,Common Cold
+45,0,1,0,0,0,0,1,0,Tension Headache
+75,0,1,0,0,0,1,0,1,Angina
+72,1,0,0,1,1,1,0,1,Pneumonia
+41,0,1,0,0,0,1,0,0,GERD (Reflux)
+76,1,0,0,0,0,1,0,0,Angina
+32,1,0,0,0,1,0,0,0,Common Cold
+24,1,0,0,0,0,0,1,1,Migraine
+30,0,1,0,0,1,0,0,0,Common Cold
+51,1,0,0,0,0,1,0,0,GERD (Reflux)
+79,0,1,0,0,0,1,0,0,Angina
+26,1,0,0,0,0,0,1,0,Migraine
+70,1,0,0,1,1,1,0,0,Pneumonia
+29,1,0,0,0,0,0,1,0,Migraine
+30,1,0,0,0,0,0,1,1,Migraine
+35,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+46,1,0,0,0,1,1,0,1,Bronchitis
+21,0,1,0,1,0,0,0,1,Food Poisoning
+34,0,1,0,0,0,0,1,1,Tension Headache
+17,1,0,0,0,1,0,0,0,Asthma
+66,1,0,0,1,1,1,0,1,Pneumonia
+32,1,0,0,1,0,0,0,1,Food Poisoning
+36,1,0,0,0,0,0,1,0,Migraine
+78,0,1,0,1,1,1,0,1,Pneumonia
+45,1,0,0,1,1,0,1,1,Influenza (Flu)
+69,1,0,0,1,1,1,0,1,COVID-19
+38,1,0,0,0,1,0,0,0,Common Cold
+63,1,0,0,0,0,1,0,0,GERD (Reflux)
+12,0,1,0,0,1,1,0,0,Asthma
+76,1,0,0,0,0,1,0,1,Angina
+22,0,1,0,0,1,0,0,0,Common Cold
+74,0,1,0,1,1,1,0,1,Pneumonia
+45,1,0,0,0,1,0,0,0,Bronchitis
+49,0,1,0,0,1,0,0,0,Bronchitis
+78,0,1,0,0,0,1,0,1,Angina
+23,1,0,0,0,1,1,0,1,Common Cold
+71,0,1,0,0,0,1,0,1,Angina
+44,1,0,0,0,0,0,1,0,Tension Headache
+73,0,1,0,0,0,1,0,1,Angina
+35,0,1,0,1,1,1,0,0,COVID-19
+13,1,0,0,0,1,1,0,0,Asthma
+43,0,1,0,0,1,0,0,0,Bronchitis
+17,0,1,0,1,0,0,0,1,Food Poisoning
+42,1,0,0,0,1,1,0,0,Bronchitis
+9,0,0,1,1,1,0,1,1,Influenza (Flu)
+34,1,0,0,0,0,0,1,0,Migraine
+44,0,1,0,1,1,0,1,1,COVID-19
+36,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+35,1,0,0,1,1,0,1,1,Influenza (Flu)
+28,1,0,0,0,0,0,1,0,Migraine
+42,1,0,0,0,0,0,1,0,Tension Headache
+34,1,0,0,0,0,0,1,1,Migraine
+59,0,1,0,1,1,1,0,1,COVID-19
+59,0,0,1,0,0,0,0,1,Chronic Fatigue Syndrome
+11,1,0,0,0,1,1,0,0,Asthma
+60,0,1,0,0,0,1,0,0,GERD (Reflux)
+3,1,0,0,0,1,0,0,0,Asthma
+35,0,1,0,0,0,1,0,0,GERD (Reflux)
+51,0,1,0,0,0,1,0,0,GERD (Reflux)
+37,0,1,0,0,1,1,1,1,Bronchitis
+30,1,0,0,0,0,0,1,1,Migraine
+45,0,1,0,0,0,1,0,0,GERD (Reflux)
+75,0,1,0,0,0,1,0,1,Angina
+44,0,1,0,0,1,0,0,1,Bronchitis
+59,0,1,0,0,1,0,0,0,Bronchitis
+52,1,0,0,0,0,1,0,0,GERD (Reflux)
+72,1,0,0,1,0,1,0,1,Pneumonia
+73,1,0,0,1,1,1,1,1,COVID-19
+41,0,1,0,1,1,0,1,1,Influenza (Flu)
+57,0,1,0,0,0,1,0,0,GERD (Reflux)
+30,1,0,0,0,0,0,1,1,Migraine
+67,1,0,0,1,1,0,0,1,Pneumonia
+52,1,0,0,0,0,0,1,1,Chronic Fatigue Syndrome
+33,1,0,0,0,0,0,1,1,Migraine
+68,1,0,0,1,1,1,0,1,Pneumonia
+41,1,0,0,0,1,0,0,0,GERD (Reflux)
+38,0,1,0,1,1,1,0,1,COVID-19
+53,0,0,1,0,1,0,0,0,Bronchitis
+25,0,1,0,1,1,1,1,1,Influenza (Flu)
+69,1,0,0,1,1,1,0,1,COVID-19
+37,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+24,1,0,0,0,0,0,1,1,Migraine
+17,1,0,0,0,0,0,1,0,Tension Headache
+24,1,0,0,0,0,0,1,1,Migraine
+40,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+45,1,0,0,0,1,1,0,0,Bronchitis
+20,1,0,0,0,0,0,1,1,Migraine
+35,1,0,0,0,1,0,1,1,Tension Headache
+26,0,1,0,1,1,0,1,1,Influenza (Flu)
+47,0,1,0,0,1,0,0,1,Bronchitis
+42,1,0,0,0,1,0,0,1,COVID-19
+20,0,1,0,1,0,0,1,1,Food Poisoning
+51,1,0,0,0,0,1,0,1,GERD (Reflux)
+49,1,0,0,0,0,1,0,0,GERD (Reflux)
+29,1,0,0,0,0,0,1,0,Tension Headache
+42,0,1,0,0,0,1,0,0,GERD (Reflux)
+16,1,0,0,0,1,0,0,1,Asthma
+28,0,1,0,0,1,0,1,0,Common Cold
+19,0,1,0,0,1,1,0,1,Asthma
+42,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+67,0,1,0,0,0,1,0,1,Angina
+31,1,0,0,0,1,0,0,1,Bronchitis
+25,1,0,0,0,0,0,1,1,Chronic Fatigue Syndrome
+44,0,1,0,0,0,1,0,0,GERD (Reflux)
+51,0,1,0,0,0,1,0,0,GERD (Reflux)
+47,0,0,1,0,0,0,0,0,Tension Headache
+27,1,0,0,0,0,0,1,1,Migraine
+44,0,1,0,0,1,1,0,0,GERD (Reflux)
+62,0,1,0,0,1,1,0,1,Bronchitis
+37,0,1,0,1,1,1,1,0,Influenza (Flu)
+53,0,0,1,1,1,1,0,0,COVID-19
+26,0,1,0,1,0,0,0,1,Food Poisoning
+43,1,0,0,1,1,0,0,1,Influenza (Flu)
+68,0,1,0,1,1,1,1,1,Pneumonia
+50,0,1,0,1,1,0,1,1,COVID-19
+29,1,0,0,0,1,0,0,0,Common Cold
+17,1,0,0,0,1,1,0,0,Asthma
+21,1,0,0,0,0,0,1,1,Migraine
+52,1,0,0,0,1,1,0,1,Bronchitis
+64,1,0,0,1,1,1,0,1,Pneumonia
+66,0,1,0,1,1,1,1,1,COVID-19
+40,0,0,1,0,0,0,1,0,Tension Headache
+45,0,1,0,0,0,0,1,0,Tension Headache
+31,0,1,0,1,1,0,1,1,Influenza (Flu)
+24,1,0,0,0,0,0,1,1,Migraine
+34,1,0,0,0,0,0,1,1,Migraine
+44,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+76,0,1,0,0,0,1,0,0,Angina
+51,0,1,0,0,0,0,0,0,GERD (Reflux)
+69,0,1,0,0,1,1,0,1,Pneumonia
+33,1,0,0,0,0,0,1,1,Migraine
+37,1,0,0,0,0,0,1,0,Tension Headache
+32,0,1,0,0,0,0,1,0,Tension Headache
+39,0,1,0,0,0,0,0,1,Chronic Fatigue Syndrome
+39,1,0,0,0,0,0,1,0,Tension Headache
+23,0,0,1,0,1,0,0,0,Asthma
+33,0,1,0,0,0,0,1,0,Tension Headache
+76,1,0,0,0,0,1,0,0,Angina
+24,0,1,0,1,1,0,1,1,Influenza (Flu)
+30,0,1,0,1,1,0,1,1,Influenza (Flu)
+69,1,0,0,1,1,1,0,1,Pneumonia
+18,0,1,0,1,1,0,1,0,Influenza (Flu)
+18,1,0,0,0,0,0,1,1,Migraine
+70,1,0,0,1,1,0,0,1,COVID-19
+25,1,0,0,0,0,0,1,1,Chronic Fatigue Syndrome
+38,1,0,0,0,0,0,0,1,Tension Headache
+18,1,0,0,0,1,0,1,1,Asthma
+34,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+24,1,0,0,0,0,0,1,1,Migraine
+48,1,0,0,1,1,0,1,1,COVID-19
+74,1,0,0,1,1,1,0,1,COVID-19
+37,1,0,0,0,0,0,1,0,Tension Headache
+50,1,0,0,0,1,0,0,1,Bronchitis
+52,0,1,0,0,1,1,0,1,Bronchitis
+36,0,1,0,1,1,0,1,1,Influenza (Flu)
+34,1,0,0,0,1,0,1,1,Migraine
+47,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+22,1,0,0,0,0,0,1,1,Migraine
+75,0,1,0,0,0,1,0,1,Angina
+18,1,0,0,1,0,0,0,1,Food Poisoning
+49,0,1,0,0,0,1,0,0,GERD (Reflux)
+40,0,1,0,1,1,0,1,1,COVID-19
+55,1,0,0,0,1,1,0,1,Bronchitis
+79,1,0,0,1,1,0,0,1,Pneumonia
+11,1,0,0,0,1,0,0,0,Asthma
+16,0,1,0,1,0,0,1,1,Influenza (Flu)
+70,1,0,0,0,0,1,0,1,Angina
+30,0,1,0,0,1,0,0,0,Common Cold
+35,0,1,0,0,0,0,0,1,Chronic Fatigue Syndrome
+58,1,0,0,1,1,1,0,1,COVID-19
+37,0,1,0,1,1,1,0,0,Bronchitis
+76,1,0,0,1,1,1,0,1,Pneumonia
+45,1,0,0,1,1,0,1,1,COVID-19
+32,0,1,0,0,0,0,1,1,Tension Headache
+60,1,0,0,0,0,1,0,0,GERD (Reflux)
+79,1,0,0,0,0,1,0,1,Angina
+28,1,0,0,1,0,0,0,1,Food Poisoning
+20,1,0,0,0,1,1,0,0,Asthma
+19,1,0,0,0,1,0,0,0,Asthma
+18,0,1,0,0,0,0,1,0,Tension Headache
+71,0,1,0,0,0,1,0,0,Angina
+24,1,0,0,0,0,0,1,1,Migraine
+21,1,0,0,0,0,0,1,0,Tension Headache
+33,0,1,0,0,0,0,0,1,Chronic Fatigue Syndrome
+79,0,1,0,0,0,1,0,1,Angina
+27,0,0,1,0,0,0,1,1,Migraine
+45,0,1,0,0,1,1,0,1,Bronchitis
+34,0,1,0,0,0,0,1,0,Tension Headache
+75,0,1,0,0,0,1,0,1,Angina
+41,0,1,0,0,1,0,1,0,Bronchitis
+49,0,0,1,0,1,1,0,1,Bronchitis
+64,1,0,0,1,1,1,0,1,Pneumonia
+18,1,0,0,0,1,1,0,0,Asthma
+66,0,1,0,0,0,1,0,1,Angina
+40,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+76,1,0,0,0,0,1,0,1,Angina
+39,1,0,0,0,1,0,0,1,Common Cold
+30,1,0,0,0,0,0,1,1,Migraine
+43,1,0,0,0,1,1,0,0,Bronchitis
+17,0,1,0,0,1,1,0,0,Asthma
+78,0,1,0,1,1,0,0,1,Pneumonia
+23,1,0,0,0,0,0,1,1,Migraine
+24,1,0,0,0,0,0,1,1,Migraine
+34,0,1,0,0,0,0,1,0,Tension Headache
+7,1,0,0,1,0,0,0,1,Food Poisoning
+22,0,1,0,0,1,1,0,1,Bronchitis
+38,0,1,0,0,1,1,0,1,Bronchitis
+36,1,0,0,1,1,0,1,0,Influenza (Flu)
+44,1,0,0,0,1,1,0,1,Bronchitis
+43,0,1,0,0,0,1,0,0,GERD (Reflux)
+39,1,0,0,1,1,0,0,0,COVID-19
+34,1,0,0,1,0,0,0,1,Chronic Fatigue Syndrome
+25,1,0,0,0,0,0,1,0,Migraine
+52,0,1,0,1,1,0,1,1,COVID-19
+37,0,1,0,0,0,1,0,0,GERD (Reflux)
+31,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+13,1,0,0,0,1,1,0,1,Asthma
+80,1,0,0,1,1,0,0,1,Pneumonia
+59,1,0,0,0,0,1,0,0,GERD (Reflux)
+23,1,0,0,0,0,0,0,1,Food Poisoning
+27,1,0,0,1,0,0,1,1,Food Poisoning
+25,1,0,0,0,0,0,1,0,Tension Headache
+72,0,1,0,0,0,1,0,0,Angina
+63,1,0,0,0,1,0,0,0,Bronchitis
+38,0,1,0,1,1,1,0,1,COVID-19
+50,1,0,0,0,0,0,1,1,Chronic Fatigue Syndrome
+21,0,1,0,0,1,0,0,0,Common Cold
+35,1,0,0,1,1,1,1,1,COVID-19
+43,0,1,0,1,1,0,0,1,Influenza (Flu)
+76,0,1,0,0,0,1,0,1,Angina
+36,0,1,0,1,1,0,0,0,COVID-19
+76,1,0,0,0,0,1,0,1,Angina
+13,0,1,0,0,1,1,0,0,Asthma
+19,0,1,0,0,1,1,0,0,Asthma
+32,1,0,0,0,0,0,1,1,Migraine
+42,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+43,1,0,0,0,0,1,0,0,GERD (Reflux)
+67,1,0,0,1,1,1,1,1,COVID-19
+45,0,1,0,1,1,0,1,1,Influenza (Flu)
+38,1,0,0,0,0,0,1,1,Migraine
+25,1,0,0,0,0,0,1,0,Migraine
+19,1,0,0,1,0,0,1,0,Food Poisoning
+31,1,0,0,0,0,0,1,1,Migraine
+16,0,1,0,0,1,1,0,0,Asthma
+51,1,0,0,1,1,0,1,1,Influenza (Flu)
+45,0,1,0,0,0,0,1,0,Tension Headache
+37,0,1,0,1,1,0,1,1,Influenza (Flu)
+53,1,0,0,0,0,1,0,1,GERD (Reflux)
+39,1,0,0,0,0,0,1,1,Chronic Fatigue Syndrome
+44,0,1,0,1,0,1,0,1,COVID-19
+51,0,1,0,0,1,1,0,0,Bronchitis
+55,1,0,0,0,0,1,0,0,GERD (Reflux)
+76,1,0,0,0,0,1,0,0,Angina
+36,0,1,0,1,1,0,1,1,Influenza (Flu)
+18,1,0,0,1,0,0,1,0,Food Poisoning
+72,0,1,0,0,0,1,0,1,Angina
+33,0,1,0,1,1,1,0,1,COVID-19
+67,1,0,0,1,1,1,0,1,Pneumonia
+66,1,0,0,0,1,1,0,1,Bronchitis
+49,0,1,0,0,0,0,0,1,Chronic Fatigue Syndrome
+75,1,0,0,0,0,0,0,1,Angina
+31,0,1,0,1,0,0,0,1,Food Poisoning
+42,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+33,0,1,0,0,0,1,0,0,GERD (Reflux)
+45,1,0,0,0,1,0,0,0,Common Cold
+72,0,1,0,0,0,1,0,0,Angina
+63,0,1,0,1,1,1,0,1,Pneumonia
+81,0,1,0,0,1,1,0,1,Pneumonia
+30,1,0,0,1,1,0,1,0,COVID-19
+43,1,0,0,0,0,0,1,0,Tension Headache
+10,1,0,0,1,0,0,0,1,Food Poisoning
+42,1,0,0,0,0,0,1,0,Tension Headache
+44,1,0,0,0,0,0,1,1,Tension Headache
+26,0,1,0,0,0,0,1,0,Tension Headache
+30,1,0,0,0,1,0,0,0,Common Cold
+59,1,0,0,0,0,1,0,0,GERD (Reflux)
+41,1,0,0,0,0,0,1,1,Migraine
+44,1,0,0,0,0,0,1,1,Chronic Fatigue Syndrome
+14,1,0,0,1,1,1,1,1,COVID-19
+18,0,1,0,1,0,0,0,1,Food Poisoning
+65,0,1,0,1,1,1,0,1,Pneumonia
+21,1,0,0,0,0,0,1,0,Tension Headache
+67,0,1,0,0,0,1,0,1,Angina
+70,0,1,0,1,1,1,0,1,Pneumonia
+85,0,1,0,1,1,1,0,1,Pneumonia
+31,1,0,0,1,0,0,0,1,Food Poisoning
+26,1,0,0,0,0,0,1,0,Tension Headache
+52,0,1,0,1,1,0,0,1,COVID-19
+40,1,0,0,0,0,0,1,1,Tension Headache
+11,0,1,0,0,1,0,0,0,Asthma
+32,1,0,0,1,0,0,1,1,Food Poisoning
+17,0,1,0,1,0,0,0,1,Food Poisoning
+51,1,0,0,0,1,1,0,1,Bronchitis
+77,0,1,0,1,1,0,0,1,Pneumonia
+14,1,0,0,0,1,1,0,0,Asthma
+47,0,1,0,0,0,0,1,0,Tension Headache
+49,1,0,0,0,1,0,0,1,Bronchitis
+18,1,0,0,0,1,0,0,0,Common Cold
+28,1,0,0,1,1,0,1,1,Influenza (Flu)
+71,0,1,0,1,1,0,0,1,Pneumonia
+30,1,0,0,0,1,1,0,1,Bronchitis
+36,1,0,0,0,0,0,1,1,Chronic Fatigue Syndrome
+25,1,0,0,0,0,0,1,1,Migraine
+50,0,1,0,0,0,1,0,0,GERD (Reflux)
+41,1,0,0,0,0,0,0,0,GERD (Reflux)
+23,1,0,0,1,0,0,0,1,Food Poisoning
+21,0,1,0,1,1,0,1,1,Influenza (Flu)
+55,0,1,0,0,0,1,0,0,GERD (Reflux)
+55,0,0,1,1,1,0,1,0,COVID-19
+35,1,0,0,0,1,1,0,0,GERD (Reflux)
+56,1,0,0,0,0,1,0,0,GERD (Reflux)
+71,0,1,0,0,0,1,0,1,Angina
+37,0,0,1,0,0,0,1,0,Tension Headache
+64,1,0,0,1,1,1,0,1,Pneumonia
+16,0,1,0,1,0,0,0,1,Food Poisoning
+29,0,1,0,1,1,0,1,1,Influenza (Flu)
+9,1,0,0,0,1,1,0,1,Asthma
+35,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+39,0,1,0,0,0,1,0,0,GERD (Reflux)
+47,1,0,0,0,1,1,0,1,Bronchitis
+36,1,0,0,0,0,0,1,1,Migraine
+17,0,1,0,1,0,0,0,1,Food Poisoning
+13,1,0,0,0,0,0,1,0,Tension Headache
+42,0,1,0,0,0,1,0,1,GERD (Reflux)
+46,0,1,0,1,1,0,1,1,Influenza (Flu)
+73,0,1,0,1,1,1,0,1,Pneumonia
+43,0,1,0,0,0,0,1,1,Tension Headache
+36,1,0,0,1,1,0,0,1,COVID-19
+47,0,1,0,0,0,0,1,0,Tension Headache
+31,1,0,0,0,0,0,1,0,Migraine
+38,1,0,0,0,1,0,0,0,Common Cold
+50,1,0,0,0,1,1,0,1,Bronchitis
+31,1,0,0,0,0,0,1,1,Migraine
+55,0,1,0,0,1,1,0,1,Bronchitis
+81,1,0,0,1,1,1,0,1,Pneumonia
+47,0,1,0,0,0,1,0,0,GERD (Reflux)
+56,1,0,0,0,1,1,0,1,Bronchitis
+65,1,0,0,1,1,1,0,1,Pneumonia
+30,1,0,0,0,1,0,0,1,Common Cold
+15,1,0,0,0,0,0,1,0,Tension Headache
+70,1,0,0,0,0,1,0,1,Angina
+40,1,0,0,0,1,1,0,0,Bronchitis
+28,1,0,0,0,0,0,1,1,Migraine
+49,0,1,0,1,1,1,1,0,COVID-19
+71,0,1,0,1,1,1,0,1,Pneumonia
+31,0,0,1,0,1,0,1,0,Common Cold
+38,0,1,0,1,1,1,0,1,Bronchitis
+18,0,1,0,0,0,0,1,1,Food Poisoning
+31,0,1,0,0,0,0,1,1,Migraine
+77,1,0,0,1,1,1,0,1,COVID-19
+38,1,0,0,0,0,1,0,0,GERD (Reflux)
+43,0,1,0,0,1,0,0,0,Bronchitis
+45,1,0,0,1,1,0,1,1,Influenza (Flu)
+36,0,1,0,1,1,0,1,1,Influenza (Flu)
+25,0,1,0,0,1,0,0,0,Common Cold
+41,1,0,0,0,1,1,0,1,Bronchitis
+36,0,1,0,0,1,0,0,1,Bronchitis
+31,1,0,0,0,0,0,1,0,Migraine
+50,0,1,0,0,0,1,0,0,GERD (Reflux)
+45,1,0,0,1,1,0,1,0,Influenza (Flu)
+34,0,1,0,1,1,0,1,1,Influenza (Flu)
+43,0,1,0,0,1,1,0,1,Bronchitis
+31,0,1,0,0,0,0,0,0,Tension Headache
+45,0,1,0,0,0,1,0,0,GERD (Reflux)
+35,1,0,0,0,1,0,0,1,Bronchitis
+29,1,0,0,1,0,0,1,1,Food Poisoning
+26,0,1,0,1,0,0,1,1,Food Poisoning
+68,0,1,0,0,0,1,0,1,Angina
+20,1,0,0,0,0,0,1,1,Migraine
+49,1,0,0,0,1,0,0,1,Bronchitis
+13,0,1,0,0,0,0,0,1,Food Poisoning
+30,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+26,0,1,0,0,1,0,0,1,Common Cold
+31,1,0,0,1,1,0,1,1,Influenza (Flu)
+54,1,0,0,0,0,1,0,0,GERD (Reflux)
+30,0,1,0,0,1,0,0,0,Bronchitis
+56,0,1,0,1,1,1,1,1,COVID-19
+39,1,0,0,0,0,0,1,0,Tension Headache
+71,1,0,0,0,0,1,0,1,Angina
+74,0,1,0,0,0,1,0,0,Angina
+19,1,0,0,0,0,0,1,0,Migraine
+79,0,1,0,0,0,1,0,1,Angina
+9,0,1,0,0,1,1,0,0,Asthma
+77,0,1,0,1,1,1,0,1,Pneumonia
+24,0,1,0,0,1,0,0,0,Common Cold
+76,0,1,0,1,1,1,0,1,Pneumonia
+26,0,1,0,0,0,0,1,1,Tension Headache
+19,1,0,0,0,1,0,0,1,Common Cold
+52,1,0,0,0,0,1,0,0,GERD (Reflux)
+53,1,0,0,0,1,0,0,1,Bronchitis
+19,1,0,0,1,0,0,0,1,Food Poisoning
+67,1,0,0,1,1,1,0,1,Pneumonia
+25,1,0,0,0,0,0,1,1,Migraine
+13,0,1,0,0,0,1,0,1,Asthma
+74,1,0,0,0,0,1,0,0,Angina
+72,1,0,0,1,1,1,1,1,COVID-19
+43,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+46,1,0,0,0,1,0,0,0,Common Cold
+15,0,1,0,0,1,0,0,1,Asthma
+78,1,0,0,0,0,1,0,0,Angina
+13,0,0,1,1,1,1,1,1,Influenza (Flu)
+44,1,0,0,0,0,1,0,0,GERD (Reflux)
+19,0,1,0,0,0,0,0,1,Chronic Fatigue Syndrome
+27,0,1,0,0,0,0,1,0,Tension Headache
+22,1,0,0,0,1,1,0,0,Asthma
+73,0,1,0,0,0,1,0,1,Angina
+42,0,1,0,0,1,0,0,1,Bronchitis
+9,1,0,0,0,1,1,0,0,Asthma
+40,1,0,0,1,1,0,1,0,Influenza (Flu)
+72,1,0,0,0,0,1,0,1,Angina
+36,0,1,0,0,0,0,0,1,Chronic Fatigue Syndrome
+40,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+44,1,0,0,0,1,0,0,0,Bronchitis
+25,1,0,0,0,1,0,0,0,Common Cold
+76,0,1,0,0,0,1,0,1,Angina
+14,0,1,0,1,0,0,0,0,Food Poisoning
+31,1,0,0,0,0,0,1,1,Migraine
+47,0,1,0,1,1,0,0,1,COVID-19
+46,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+30,0,1,0,0,0,0,1,0,Tension Headache
+28,0,0,1,0,1,0,0,0,Common Cold
+32,0,1,0,1,1,0,1,1,COVID-19
+78,1,0,0,1,1,1,0,1,Pneumonia
+33,0,1,0,0,0,0,1,0,Tension Headache
+32,0,1,0,0,1,0,0,0,Common Cold
+54,0,1,0,0,1,0,0,1,Bronchitis
+74,0,1,0,0,0,1,0,1,Angina
+30,1,0,0,1,1,0,1,1,Influenza (Flu)
+47,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+51,1,0,0,1,1,1,0,1,Bronchitis
+40,0,1,0,0,1,1,1,0,Bronchitis
+74,1,0,0,0,0,1,0,0,Angina
+38,0,1,0,0,0,1,0,0,GERD (Reflux)
+54,0,1,0,0,0,1,0,0,GERD (Reflux)
+26,0,1,0,0,1,0,0,0,Common Cold
+72,0,1,0,0,1,0,0,0,Angina
+61,0,0,1,1,1,1,0,0,COVID-19
+15,0,1,0,0,0,0,1,1,Food Poisoning
+46,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+14,0,1,0,0,1,1,0,0,Asthma
+36,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+24,1,0,0,0,1,0,0,0,Common Cold
+25,1,0,0,1,1,0,1,1,Influenza (Flu)
+80,1,0,0,0,0,1,1,1,Angina
+26,1,0,0,1,0,0,1,1,Food Poisoning
+76,1,0,0,0,0,0,0,0,Angina
+25,0,1,0,0,0,0,1,1,Migraine
+50,0,1,0,0,0,0,1,0,Tension Headache
+34,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+69,0,1,0,1,1,0,0,1,Pneumonia
+36,0,1,0,1,1,1,0,1,COVID-19
+44,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+39,1,0,0,1,1,0,1,1,Influenza (Flu)
+44,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+68,0,1,0,1,0,1,0,1,Angina
+16,0,1,0,0,1,1,0,1,Asthma
+78,0,0,1,1,1,1,0,1,Pneumonia
+60,1,0,0,0,1,1,0,1,Bronchitis
+70,0,1,0,0,0,1,0,1,Angina
+75,0,1,0,0,0,1,0,1,Angina
+31,0,1,0,1,1,1,0,0,COVID-19
+20,0,1,0,0,1,0,0,1,Common Cold
+31,1,0,0,0,0,0,1,1,Migraine
+52,0,1,0,0,0,1,0,0,GERD (Reflux)
+57,1,0,0,1,1,0,1,1,COVID-19
+75,0,1,0,1,1,0,0,1,Pneumonia
+29,0,1,0,0,1,0,1,1,Tension Headache
+32,1,0,0,0,0,0,1,1,Migraine
+21,0,1,0,1,1,0,1,1,Influenza (Flu)
+50,1,0,0,0,1,0,0,0,Bronchitis
+32,1,0,0,0,0,0,1,0,Migraine
+51,0,1,0,0,0,0,0,0,GERD (Reflux)
+40,0,1,0,1,1,0,0,1,COVID-19
+33,0,1,0,0,1,1,0,0,Bronchitis
+16,0,0,1,1,1,0,0,0,Common Cold
+74,0,1,0,0,0,1,0,0,Angina
+26,1,0,0,0,0,0,1,1,Migraine
+37,0,1,0,0,0,1,0,0,GERD (Reflux)
+75,1,0,0,1,1,0,0,0,Pneumonia
+40,1,0,0,0,1,0,0,0,Bronchitis
+30,0,1,0,0,0,0,1,0,Tension Headache
+18,0,1,0,1,0,0,1,1,Food Poisoning
+31,1,0,0,0,0,0,1,0,Migraine
+43,1,0,0,0,0,0,1,1,Tension Headache
+13,1,0,0,1,0,0,0,1,Food Poisoning
+39,1,0,0,0,1,1,0,0,Bronchitis
+48,1,0,0,0,0,0,1,1,Chronic Fatigue Syndrome
+29,0,1,0,0,0,0,1,0,Tension Headache
+33,1,0,0,1,1,1,1,1,COVID-19
+41,1,0,0,0,0,0,1,0,Tension Headache
+29,0,0,1,0,0,0,1,0,Tension Headache
+25,0,0,1,0,1,0,0,1,Common Cold
+43,0,1,0,0,0,0,1,0,Tension Headache
+79,0,1,0,0,0,1,0,0,Angina
+28,0,1,0,0,0,0,0,1,Chronic Fatigue Syndrome
+45,1,0,0,0,0,1,0,0,GERD (Reflux)
+53,1,0,0,1,1,0,0,1,COVID-19
+48,0,1,0,0,0,0,1,0,Tension Headache
+60,1,0,0,0,0,1,0,0,GERD (Reflux)
+34,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+18,1,0,0,0,1,0,0,1,Common Cold
+32,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+38,0,1,0,0,1,0,0,1,Common Cold
+65,0,1,0,1,1,0,0,1,COVID-19
+29,1,0,0,0,0,0,1,1,Tension Headache
+77,0,1,0,1,1,1,0,1,Pneumonia
+34,1,0,0,1,1,0,1,1,Influenza (Flu)
+51,0,1,0,0,1,1,0,0,Bronchitis
+26,1,0,0,1,0,0,0,1,Food Poisoning
+40,1,0,0,1,1,1,1,1,Influenza (Flu)
+17,1,0,0,0,1,1,0,0,Asthma
+49,1,0,0,1,1,1,0,1,COVID-19
+76,0,1,0,1,1,1,0,1,Pneumonia
+26,1,0,0,0,0,0,1,1,Migraine
+14,0,1,0,0,1,1,0,0,Asthma
+71,0,1,0,0,0,1,0,0,Angina
+46,0,1,0,1,1,0,1,1,Influenza (Flu)
+49,0,1,0,0,1,1,0,1,Bronchitis
+35,1,0,0,1,1,1,1,1,Influenza (Flu)
+27,0,1,0,1,0,0,1,1,Food Poisoning
+79,0,1,0,0,0,1,0,0,Angina
+33,0,1,0,1,0,0,0,1,Food Poisoning
+25,0,1,0,1,1,0,1,1,Influenza (Flu)
+27,1,0,0,0,1,0,0,0,Common Cold
+54,0,1,0,1,1,0,0,1,COVID-19
+24,0,1,0,1,0,0,1,1,Influenza (Flu)
+80,0,0,1,0,0,1,0,0,Angina
+22,0,1,0,1,0,0,1,1,Food Poisoning
+65,0,1,0,0,0,1,0,1,Angina
+52,1,0,0,1,1,0,1,1,COVID-19
+23,1,0,0,0,0,0,1,1,Migraine
+64,0,1,0,1,1,1,0,0,Pneumonia
+28,1,0,0,1,0,0,1,1,Food Poisoning
+42,1,0,0,0,1,0,0,1,Bronchitis
+38,1,0,0,0,0,0,1,0,Tension Headache
+32,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+73,0,1,0,1,1,1,0,0,Pneumonia
+69,1,0,0,0,0,1,0,1,Angina
+27,0,1,0,0,1,0,1,1,Common Cold
+40,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+75,0,1,0,0,0,1,0,1,Angina
+22,0,1,0,0,0,0,0,1,Food Poisoning
+71,1,0,0,0,1,1,0,1,Pneumonia
+38,0,1,0,0,1,0,1,0,Common Cold
+60,0,1,0,1,1,1,1,1,COVID-19
+30,1,0,0,0,0,0,1,0,Migraine
+50,1,0,0,1,1,1,0,1,COVID-19
+27,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+44,0,1,0,1,1,0,1,1,Influenza (Flu)
+34,0,1,0,1,0,0,0,1,Food Poisoning
+39,0,1,0,1,1,0,0,1,Influenza (Flu)
+17,0,1,0,1,0,0,0,1,Food Poisoning
+30,1,0,0,0,1,1,0,1,Bronchitis
+50,0,1,0,0,1,1,0,1,Bronchitis
+30,1,0,0,1,0,0,0,1,Food Poisoning
+22,1,0,0,0,0,1,1,0,Tension Headache
+43,0,1,0,1,0,1,0,0,GERD (Reflux)
+13,1,0,0,0,1,1,0,1,Asthma
+36,1,0,0,0,1,0,0,0,Common Cold
+31,1,0,0,1,1,0,1,0,Influenza (Flu)
+16,1,0,0,0,1,0,0,0,Asthma
+78,0,1,0,0,0,1,0,1,Angina
+16,1,0,0,0,1,1,1,0,Asthma
+37,0,0,1,0,0,0,1,0,Tension Headache
+59,0,1,0,0,0,1,0,0,GERD (Reflux)
+30,1,0,0,0,0,0,1,1,Migraine
+67,1,0,0,0,0,1,0,1,Angina
+72,0,1,0,0,0,1,0,0,Angina
+61,0,1,0,0,1,1,0,0,Bronchitis
+5,1,0,0,1,1,0,1,1,Influenza (Flu)
+16,0,1,0,0,1,1,0,1,Asthma
+43,1,0,0,0,1,0,0,0,Common Cold
+53,1,0,0,0,1,0,0,0,Bronchitis
+75,0,1,0,1,1,1,0,1,Pneumonia
+45,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+29,1,0,0,0,1,0,0,0,Common Cold
+57,0,1,0,1,1,0,0,1,COVID-19
+20,0,1,0,1,1,0,1,1,Influenza (Flu)
+38,1,0,0,1,1,0,0,1,Bronchitis
+46,1,0,0,1,1,0,0,1,Influenza (Flu)
+24,0,0,1,1,0,0,1,0,Food Poisoning
+39,1,0,0,0,1,0,1,0,Common Cold
+34,1,0,0,0,0,0,1,0,Tension Headache
+31,1,0,0,0,1,0,0,0,Common Cold
+44,1,0,0,0,1,0,0,1,Common Cold
+72,1,0,0,0,0,1,0,1,Angina
+37,1,0,0,0,0,0,1,1,Chronic Fatigue Syndrome
+14,0,1,0,0,1,1,0,0,Asthma
+73,0,1,0,1,1,0,0,0,Pneumonia
+26,0,1,0,0,0,1,0,1,Chronic Fatigue Syndrome
+38,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+55,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+31,1,0,0,0,0,0,1,1,Migraine
+43,0,1,0,0,1,0,1,0,Common Cold
+21,0,1,0,1,0,0,0,1,Food Poisoning
+48,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+34,1,0,0,0,0,0,1,0,Tension Headache
+78,1,0,0,0,0,1,0,0,Angina
+8,0,1,0,0,1,0,0,0,Asthma
+15,0,1,0,0,1,1,0,0,Asthma
+68,1,0,0,0,0,1,0,1,Angina
+67,0,1,0,0,0,0,0,0,Angina
+63,1,0,0,1,1,1,1,0,COVID-19
+71,0,1,0,0,0,1,0,0,Angina
+23,0,1,0,0,1,0,0,1,Common Cold
+71,0,1,0,1,1,1,0,1,Pneumonia
+43,0,1,0,0,0,1,0,0,GERD (Reflux)
+23,1,0,0,1,1,0,1,1,Influenza (Flu)
+40,0,1,0,0,0,0,1,0,Tension Headache
+19,0,0,1,0,1,0,0,0,Asthma
+27,0,1,0,0,0,0,0,1,Tension Headache
+57,0,1,0,1,1,1,0,1,COVID-19
+49,0,1,0,0,0,1,1,0,GERD (Reflux)
+33,0,1,0,0,0,0,1,0,Tension Headache
+27,1,0,0,0,0,0,1,1,Migraine
+48,1,0,0,1,0,1,0,0,GERD (Reflux)
+25,1,0,0,0,0,0,1,1,Migraine
+34,0,1,0,0,1,0,0,0,Common Cold
+36,0,1,0,1,1,0,0,1,COVID-19
+67,0,1,0,0,0,1,0,1,Angina
+64,1,0,0,1,1,1,0,1,Bronchitis
+39,0,1,0,0,0,1,0,0,GERD (Reflux)
+42,1,0,0,1,1,1,0,0,COVID-19
+22,0,1,0,1,0,0,1,0,Food Poisoning
+14,1,0,0,0,1,1,0,0,Asthma
+55,0,1,0,0,0,1,0,0,GERD (Reflux)
+27,1,0,0,0,0,0,1,0,Migraine
+48,1,0,0,0,0,0,1,1,Chronic Fatigue Syndrome
+29,1,0,0,0,0,0,1,1,Chronic Fatigue Syndrome
+30,1,0,0,0,0,0,1,0,Migraine
+66,0,1,0,0,1,1,0,0,GERD (Reflux)
+32,1,0,0,0,0,0,0,0,Chronic Fatigue Syndrome
+37,1,0,0,0,1,1,0,1,Bronchitis
+28,1,0,0,0,1,0,0,0,Common Cold
+36,0,1,0,0,0,0,1,1,Tension Headache
+44,0,0,1,0,1,0,0,0,Common Cold
+39,0,1,0,1,1,1,0,1,COVID-19
+28,1,0,0,0,0,0,1,1,Migraine
+71,1,0,0,1,1,0,0,1,Pneumonia
+35,1,0,0,1,1,0,1,1,Influenza (Flu)
+39,0,1,0,1,1,0,1,1,Influenza (Flu)
+19,0,1,0,0,1,0,0,0,Asthma
+78,1,0,0,0,0,1,0,1,Angina
+75,0,1,0,0,0,1,0,0,Angina
+23,1,0,0,1,1,0,1,1,Influenza (Flu)
+70,1,0,0,0,0,1,0,1,Angina
+83,0,1,0,0,0,1,0,0,Angina
+41,0,1,0,0,0,1,0,0,GERD (Reflux)
+22,1,0,0,0,1,0,0,1,Asthma
+32,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+44,0,1,0,0,0,1,0,0,GERD (Reflux)
+24,1,0,0,0,1,0,0,0,Asthma
+24,1,0,0,0,0,0,1,1,Migraine
+37,0,1,0,0,1,0,0,1,Bronchitis
+43,0,1,0,0,0,1,0,1,GERD (Reflux)
+45,1,0,0,0,0,1,0,0,GERD (Reflux)
+18,1,0,0,0,1,0,0,0,Common Cold
+36,1,0,0,1,1,1,1,1,COVID-19
+65,0,1,0,1,1,1,0,1,Pneumonia
+15,1,0,0,1,1,0,1,1,Influenza (Flu)
+19,1,0,0,1,0,0,0,0,Food Poisoning
+48,0,1,0,0,1,0,0,0,GERD (Reflux)
+46,1,0,0,1,1,0,0,1,COVID-19
+35,1,0,0,1,1,0,1,1,Influenza (Flu)
+73,1,0,0,0,0,1,0,1,Angina
+30,1,0,0,0,0,0,1,1,Migraine
+24,1,0,0,1,0,0,0,1,Food Poisoning
+32,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+41,1,0,0,1,1,0,1,1,Influenza (Flu)
+19,1,0,0,1,1,0,0,1,Influenza (Flu)
+25,0,1,0,0,1,0,0,0,Common Cold
+12,0,0,1,0,1,1,0,1,Asthma
+29,1,0,0,0,0,0,0,1,Migraine
+66,0,1,0,1,1,1,0,1,Pneumonia
+34,0,1,0,1,1,0,1,1,Influenza (Flu)
+32,1,0,0,1,1,0,1,1,Influenza (Flu)
+76,1,0,0,0,0,1,0,1,Angina
+33,1,0,0,0,0,0,1,1,Migraine
+15,1,0,0,1,0,0,0,1,Food Poisoning
+69,0,0,1,0,0,1,0,1,Angina
+33,0,1,0,1,1,0,1,1,Influenza (Flu)
+74,1,0,0,1,1,1,0,1,Pneumonia
+72,0,1,0,0,0,1,0,0,Angina
+50,0,1,0,0,0,0,0,1,Chronic Fatigue Syndrome
+27,0,1,0,0,1,0,0,0,Common Cold
+17,1,0,0,1,1,0,1,1,Influenza (Flu)
+47,1,0,0,0,0,0,1,0,Tension Headache
+25,0,1,0,0,0,1,1,1,Tension Headache
+47,1,0,0,0,0,0,1,0,Tension Headache
+12,0,1,0,0,1,1,0,0,Asthma
+56,0,1,0,0,0,0,1,1,COVID-19
+20,1,0,0,1,0,0,1,1,Food Poisoning
+74,1,0,0,0,0,1,0,1,Angina
+60,0,1,0,1,1,1,0,1,Pneumonia
+63,1,0,0,1,1,1,0,1,Pneumonia
+30,1,0,0,0,0,0,1,0,Migraine
+44,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+42,0,0,1,0,0,0,1,0,Tension Headache
+22,0,1,0,1,0,0,0,0,Food Poisoning
+16,1,0,0,0,1,1,0,1,Asthma
+38,0,1,0,0,0,0,1,1,Migraine
+46,0,1,0,0,1,1,0,1,Bronchitis
+44,0,1,0,0,1,1,0,0,Bronchitis
+13,1,0,0,1,0,0,1,1,Food Poisoning
+35,1,0,0,0,0,0,1,1,Migraine
+37,1,0,0,0,1,0,0,0,Common Cold
+22,1,0,0,1,0,0,1,1,Food Poisoning
+71,1,0,0,0,0,1,0,1,Angina
+30,1,0,0,0,1,0,0,0,Common Cold
+52,0,1,0,0,0,1,0,0,GERD (Reflux)
+32,1,0,0,0,0,0,1,1,Migraine
+52,0,1,0,0,0,1,0,0,GERD (Reflux)
+76,1,0,0,0,0,1,0,1,Angina
+37,1,0,0,1,1,1,0,0,Bronchitis
+15,1,0,0,0,1,1,0,0,Asthma
+29,1,0,0,0,0,0,1,1,Migraine
+23,1,0,0,0,0,0,1,1,Migraine
+19,0,1,0,0,1,1,0,0,Asthma
+42,1,0,0,0,0,0,1,0,Chronic Fatigue Syndrome
+57,0,1,0,0,0,1,0,0,GERD (Reflux)
+74,0,1,0,1,1,1,0,1,Pneumonia
+32,1,0,0,0,0,0,1,1,Migraine
+14,1,0,0,0,1,0,0,0,Asthma
+33,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+41,0,1,0,1,0,1,0,1,COVID-19
+65,0,1,0,1,1,1,0,1,Pneumonia
+50,0,1,0,0,1,0,0,0,Common Cold
+28,0,1,0,1,0,0,0,1,Food Poisoning
+46,1,0,0,1,1,0,0,1,COVID-19
+24,0,1,0,0,1,0,0,1,Asthma
+48,0,1,0,0,0,1,0,0,GERD (Reflux)
+36,1,0,0,0,0,0,1,1,Migraine
+22,1,0,0,1,0,0,0,0,Food Poisoning
+44,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+44,0,1,0,0,0,0,0,1,Chronic Fatigue Syndrome
+69,0,1,0,0,0,1,0,1,Angina
+44,1,0,0,0,1,1,0,1,COVID-19
+41,0,1,0,1,1,1,0,1,Bronchitis
+24,1,0,0,0,0,0,1,1,Migraine
+54,1,0,0,0,0,0,1,1,Chronic Fatigue Syndrome
+33,0,1,0,0,0,0,0,1,Chronic Fatigue Syndrome
+41,1,0,0,1,1,0,1,1,Influenza (Flu)
+15,1,0,0,0,1,0,0,1,Asthma
+47,1,0,0,0,0,0,1,0,Tension Headache
+20,0,1,0,0,1,0,0,0,Common Cold
+14,1,0,0,0,1,1,0,1,Asthma
+72,0,1,0,0,0,1,0,1,Angina
+62,1,0,0,1,1,1,0,1,Pneumonia
+67,1,0,0,1,1,1,0,1,Pneumonia
+54,0,1,0,0,0,1,0,0,GERD (Reflux)
+72,0,1,0,0,0,1,0,1,Angina
+41,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+47,0,1,0,1,1,0,1,1,Influenza (Flu)
+58,1,0,0,1,1,1,0,1,Pneumonia
+19,0,1,0,0,0,1,0,1,Asthma
+73,1,0,0,0,0,1,0,1,Angina
+17,0,0,1,1,0,0,0,1,Food Poisoning
+67,1,0,0,1,1,1,0,1,COVID-19
+62,1,0,0,0,0,1,0,0,GERD (Reflux)
+61,0,1,0,1,1,0,0,1,COVID-19
+46,0,1,0,0,0,0,0,1,Chronic Fatigue Syndrome
+47,1,0,0,0,1,0,0,1,Bronchitis
+43,1,0,0,1,1,0,1,1,Influenza (Flu)
+32,1,0,0,0,1,0,0,0,Common Cold
+77,0,1,0,1,1,1,0,0,Pneumonia
+76,0,1,0,0,0,1,0,1,Angina
+16,0,1,0,0,1,1,0,0,Asthma
+20,0,1,0,0,1,0,0,0,Asthma
+47,1,0,0,1,1,0,1,1,COVID-19
+46,0,1,0,0,0,0,1,0,Tension Headache
+56,0,1,0,0,0,1,0,0,GERD (Reflux)
+70,1,0,0,1,1,1,0,1,Pneumonia
+18,1,0,0,0,1,1,0,1,Asthma
+51,0,1,0,0,0,1,0,0,GERD (Reflux)
+39,1,0,0,0,1,0,0,1,Common Cold
+54,0,1,0,0,0,1,0,0,GERD (Reflux)
+14,0,1,0,0,1,0,0,0,Asthma
+69,0,1,0,0,1,0,0,1,Bronchitis
+27,1,0,0,1,1,0,0,1,Influenza (Flu)
+20,1,0,0,1,0,0,0,1,Food Poisoning
+64,0,1,0,1,1,1,0,1,Pneumonia
+19,1,0,0,0,1,1,0,0,Asthma
+32,1,0,0,0,1,0,0,0,Common Cold
+69,0,0,1,1,1,1,0,1,Pneumonia
+20,1,0,0,0,1,0,0,0,Asthma
+44,1,0,0,0,1,0,0,0,Bronchitis
+53,1,0,0,0,0,1,0,0,GERD (Reflux)
+27,0,1,0,1,1,0,1,1,Influenza (Flu)
+45,0,0,1,0,1,0,0,1,Bronchitis
+68,0,1,0,0,0,1,0,1,Angina
+63,0,1,0,1,1,1,0,1,Pneumonia
+28,0,1,0,0,0,0,1,0,Tension Headache
+34,1,0,0,0,0,1,0,1,Chronic Fatigue Syndrome
+33,1,0,0,1,1,0,1,1,Influenza (Flu)
+8,0,1,0,0,1,1,0,0,Asthma
+35,0,1,0,1,1,0,1,1,Influenza (Flu)
+11,0,1,0,0,1,1,0,1,Asthma
+34,0,1,0,0,0,1,0,1,Bronchitis
+72,0,1,0,1,1,1,0,1,Pneumonia
+33,1,0,0,1,1,1,1,0,COVID-19
+41,0,1,0,0,0,1,0,0,GERD (Reflux)
+61,0,1,0,1,1,0,1,1,COVID-19
+22,1,0,0,1,1,0,1,1,Influenza (Flu)
+75,0,1,0,0,0,1,0,1,Angina
+63,0,1,0,1,0,1,0,1,COVID-19
+79,0,1,0,0,0,1,0,1,Angina
+12,0,1,0,1,0,0,1,1,Food Poisoning
+38,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+15,1,0,0,0,0,0,0,1,Food Poisoning
+40,0,1,0,0,1,1,0,1,GERD (Reflux)
+25,1,0,0,0,0,0,1,1,Migraine
+46,0,1,0,0,0,0,0,1,Chronic Fatigue Syndrome
+35,1,0,0,0,0,0,1,1,Chronic Fatigue Syndrome
+43,1,0,0,0,1,0,0,0,Bronchitis
+51,0,1,0,0,0,0,0,0,Tension Headache
+28,1,0,0,1,1,0,0,0,Common Cold
+30,1,0,0,0,0,0,1,1,Migraine
+43,0,1,0,0,0,0,1,0,Tension Headache
+23,1,0,0,1,1,0,1,1,Influenza (Flu)
+24,1,0,0,0,0,0,1,1,Migraine
+38,1,0,0,0,1,1,0,0,Bronchitis
+42,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+37,0,1,0,0,0,1,0,0,GERD (Reflux)
+40,0,1,0,0,0,0,1,1,Tension Headache
+5,1,0,0,0,1,0,0,0,Asthma
+31,1,0,0,0,0,0,1,1,Chronic Fatigue Syndrome
+76,0,1,0,0,0,1,0,0,Angina
+38,0,1,0,0,0,0,1,0,Tension Headache
+19,0,1,0,1,0,0,1,1,Food Poisoning
+66,0,1,0,1,1,1,0,1,Bronchitis
+50,1,0,0,1,1,0,1,1,Influenza (Flu)
+73,0,1,0,1,1,0,0,1,Pneumonia
+25,0,1,0,1,0,0,1,1,Food Poisoning
+44,0,1,0,1,1,0,1,1,Influenza (Flu)
+50,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+54,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+41,0,0,1,0,1,0,0,1,Chronic Fatigue Syndrome
+80,0,1,0,1,1,1,0,1,Pneumonia
+23,1,0,0,0,0,0,1,1,Migraine
+72,0,1,0,0,0,1,0,1,Angina
+54,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+18,0,1,0,1,0,0,1,1,Food Poisoning
+47,0,1,0,0,1,0,0,1,Bronchitis
+54,0,1,0,0,0,1,0,0,GERD (Reflux)
+42,1,0,0,0,0,1,0,0,GERD (Reflux)
+22,0,1,0,1,0,0,0,1,Food Poisoning
+41,1,0,0,0,0,0,1,1,Tension Headache
+26,1,0,0,0,0,0,1,1,Migraine
+16,1,0,0,0,1,1,0,0,Asthma
+81,0,1,0,0,0,1,0,0,Angina
+19,1,0,0,1,0,0,0,1,Food Poisoning
+70,1,0,0,1,1,1,0,1,Pneumonia
+47,0,1,0,0,0,1,0,0,GERD (Reflux)
+13,0,1,0,0,0,1,0,0,Asthma
+15,1,0,0,0,1,1,0,0,Asthma
+29,1,0,0,0,0,0,1,1,Migraine
+18,0,1,0,0,1,1,0,0,Asthma
+44,0,1,0,1,1,0,1,1,Influenza (Flu)
+68,0,1,0,1,1,1,0,1,Pneumonia
+65,0,1,0,0,0,1,0,1,Angina
+72,1,0,0,1,1,1,0,1,Pneumonia
+52,1,0,0,0,1,1,0,1,Bronchitis
+34,0,1,0,0,1,0,0,0,Common Cold
+71,0,1,0,1,1,1,0,0,Pneumonia
+77,0,1,0,1,1,1,0,1,Pneumonia
+74,0,1,0,0,0,1,0,1,Angina
+35,0,0,1,1,1,1,0,0,Bronchitis
+21,1,0,0,0,0,0,1,1,Migraine
+35,1,0,0,0,1,0,1,1,Common Cold
+30,1,0,0,0,1,0,0,1,Bronchitis
+37,1,0,0,0,0,1,0,0,GERD (Reflux)
+24,0,1,0,0,1,0,0,1,Common Cold
+38,1,0,0,0,1,0,0,0,Bronchitis
+14,0,1,0,0,1,1,0,0,Asthma
+36,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+56,1,0,0,0,0,1,0,0,GERD (Reflux)
+61,1,0,0,0,0,1,0,0,GERD (Reflux)
+25,1,0,0,0,0,0,1,1,Migraine
+48,0,1,0,0,1,0,0,0,Bronchitis
+29,1,0,0,0,1,0,0,0,Bronchitis
+34,0,1,0,0,0,0,1,1,Tension Headache
+24,0,1,0,1,1,0,1,1,Influenza (Flu)
+42,0,1,0,0,0,0,1,0,Tension Headache
+48,1,0,0,1,1,1,0,1,COVID-19
+60,0,0,1,1,1,1,0,1,COVID-19
+39,0,1,0,0,1,0,0,0,Common Cold
+26,1,0,0,0,1,0,0,1,Common Cold
+43,0,1,0,1,1,1,1,1,COVID-19
+47,1,0,0,0,0,1,0,0,GERD (Reflux)
+27,1,0,0,0,1,0,1,1,Migraine
+29,1,0,0,0,0,0,1,0,Migraine
+40,1,0,0,0,0,0,1,0,Tension Headache
+72,0,1,0,1,1,1,0,1,Pneumonia
+32,1,0,0,0,0,0,1,1,Migraine
+35,0,0,1,0,0,0,0,1,Chronic Fatigue Syndrome
+36,1,0,0,0,1,0,0,0,Common Cold
+6,1,0,0,0,0,0,0,0,Asthma
+34,0,1,0,0,0,0,1,1,Tension Headache
+76,0,1,0,0,0,0,0,1,Angina
+54,1,0,0,0,1,1,0,1,COVID-19
+31,0,1,0,0,0,1,0,1,Chronic Fatigue Syndrome
+55,0,1,0,0,1,1,0,1,Bronchitis
+16,0,1,0,1,0,0,0,1,Food Poisoning
+47,1,0,0,0,0,1,0,0,GERD (Reflux)
+20,1,0,0,0,0,0,1,1,Migraine
+31,1,0,0,0,0,0,1,1,Migraine
+20,1,0,0,1,1,0,0,1,COVID-19
+23,1,0,0,0,0,0,1,1,Tension Headache
+83,1,0,0,1,1,1,0,1,Pneumonia
+71,1,0,0,0,0,1,1,1,Angina
+45,1,0,0,0,1,0,0,1,Bronchitis
+51,0,1,0,0,1,1,0,0,Bronchitis
+45,1,0,0,1,1,1,1,0,COVID-19
+60,0,1,0,0,0,0,0,1,GERD (Reflux)
+47,1,0,0,0,1,0,0,0,GERD (Reflux)
+48,0,1,0,0,0,1,0,0,GERD (Reflux)
+69,1,0,0,0,0,1,0,1,Angina
+15,0,1,0,0,1,1,0,1,Asthma
+69,1,0,0,1,1,1,0,1,Pneumonia
+8,0,1,0,1,1,0,1,1,Influenza (Flu)
+13,0,1,0,0,0,1,0,0,Asthma
+69,1,0,0,1,1,1,0,1,COVID-19
+37,1,0,0,1,1,0,1,1,Influenza (Flu)
+22,1,0,0,0,1,0,0,0,Common Cold
+15,1,0,0,0,1,0,0,0,Asthma
+38,1,0,0,0,1,0,0,0,Common Cold
+19,1,0,0,0,0,0,1,1,Tension Headache
+74,1,0,0,0,0,1,0,0,Angina
+64,0,1,0,1,1,1,0,1,Pneumonia
+32,0,1,0,0,0,0,1,1,Tension Headache
+15,1,0,0,1,0,0,0,1,Food Poisoning
+29,0,1,0,1,1,0,1,1,Influenza (Flu)
+61,1,0,0,0,0,1,0,0,GERD (Reflux)
+15,0,1,0,0,1,0,0,0,Common Cold
+26,1,0,0,1,0,0,0,1,Food Poisoning
+23,1,0,0,0,0,0,1,0,Migraine
+22,1,0,0,1,1,0,0,0,Common Cold
+73,1,0,0,1,1,1,0,0,COVID-19
+12,0,1,0,0,1,1,0,0,Asthma
+24,0,1,0,0,1,0,1,0,Common Cold
+13,1,0,0,0,1,1,0,0,Asthma
+29,1,0,0,1,1,0,0,1,Influenza (Flu)
+59,1,0,0,0,0,0,1,0,Tension Headache
+42,0,1,0,0,0,0,0,1,Chronic Fatigue Syndrome
+69,1,0,0,0,0,1,0,1,Angina
+51,1,0,0,1,1,1,0,1,COVID-19
+44,1,0,0,0,0,0,1,1,Tension Headache
+35,0,1,0,1,0,0,0,1,Chronic Fatigue Syndrome
+17,0,1,0,0,0,1,0,0,Asthma
+33,1,0,0,0,0,0,1,0,Tension Headache
+76,0,1,0,0,0,1,0,1,Angina
+37,0,1,0,0,1,0,0,0,Common Cold
+16,1,0,0,1,1,1,1,1,Influenza (Flu)
+72,0,1,0,0,1,1,0,1,COVID-19
+35,1,0,0,1,1,0,1,1,Influenza (Flu)
+69,1,0,0,1,1,1,0,1,Pneumonia
+51,0,1,0,0,1,0,0,1,Bronchitis
+11,1,0,0,0,1,1,0,0,Asthma
+14,1,0,0,0,1,0,0,0,Common Cold
+23,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+83,0,0,1,0,0,1,0,0,Angina
+13,1,0,0,0,1,1,0,0,Asthma
+31,1,0,0,1,1,0,1,1,Influenza (Flu)
+34,0,1,0,0,1,0,0,0,Common Cold
+69,1,0,0,1,1,1,0,1,Pneumonia
+67,1,0,0,0,0,1,0,0,GERD (Reflux)
+76,0,1,0,1,1,1,0,1,Pneumonia
+72,0,1,0,1,1,0,0,1,Pneumonia
+72,0,1,0,0,0,1,0,0,Angina
+70,0,1,0,1,1,1,0,1,COVID-19
+51,0,0,1,0,1,0,0,1,Bronchitis
+30,1,0,0,1,1,1,1,0,Influenza (Flu)
+67,1,0,0,1,1,0,0,1,Pneumonia
+44,0,1,0,0,0,1,0,0,GERD (Reflux)
+72,0,0,1,0,0,1,0,0,Angina
+61,1,0,0,1,1,1,0,1,COVID-19
+58,0,1,0,1,1,1,0,1,COVID-19
+29,1,0,0,0,0,0,1,1,Migraine
+35,1,0,0,0,1,0,0,1,Common Cold
+77,0,1,0,1,1,0,0,1,COVID-19
+30,1,0,0,1,1,1,1,1,Influenza (Flu)
+22,1,0,0,1,1,0,1,1,Influenza (Flu)
+24,1,0,0,0,0,0,0,0,Food Poisoning
+38,1,0,0,0,0,0,0,0,Tension Headache
+44,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+35,1,0,0,1,1,1,0,1,COVID-19
+74,0,1,0,1,1,1,0,1,Pneumonia
+55,1,0,0,0,0,1,0,0,GERD (Reflux)
+42,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+26,1,0,0,0,0,0,1,0,Migraine
+14,1,0,0,0,1,0,0,1,Asthma
+43,1,0,0,0,0,0,1,1,Chronic Fatigue Syndrome
+71,0,0,1,1,1,1,0,1,Pneumonia
+44,0,1,0,0,1,0,0,1,Bronchitis
+73,1,0,0,0,0,1,0,0,Angina
+26,1,0,0,0,0,0,1,1,Migraine
+32,1,0,0,0,0,0,1,1,Migraine
+18,0,1,0,0,0,1,0,0,Asthma
+16,1,0,0,1,1,0,1,0,Influenza (Flu)
+24,0,1,0,0,1,0,0,0,Common Cold
+50,1,0,0,0,1,1,0,1,Bronchitis
+47,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+18,0,1,0,0,1,1,0,0,Asthma
+45,0,1,0,0,0,1,0,0,GERD (Reflux)
+48,1,0,0,0,0,1,0,0,GERD (Reflux)
+30,0,1,0,1,0,0,1,1,Food Poisoning
+28,1,0,0,0,1,0,0,0,Common Cold
+74,0,1,0,0,0,1,0,0,Angina
+33,0,1,0,0,1,0,0,1,Common Cold
+32,0,1,0,0,1,0,0,0,Common Cold
+75,0,1,0,0,0,1,0,1,Angina
+8,1,0,0,0,1,1,0,0,Asthma
+72,1,0,0,0,0,1,0,1,Angina
+73,1,0,0,0,0,1,0,1,Angina
+46,0,1,0,0,0,1,0,0,GERD (Reflux)
+69,0,1,0,0,0,1,0,1,Angina
+74,0,1,0,0,0,1,0,1,Angina
+25,1,0,0,1,0,0,0,1,Food Poisoning
+27,0,1,0,1,0,0,0,1,Food Poisoning
+40,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+64,1,0,0,1,1,1,0,1,Pneumonia
+43,0,1,0,0,0,1,0,0,GERD (Reflux)
+27,1,0,0,0,0,0,1,0,Migraine
+14,0,1,0,0,1,1,0,1,Asthma
+40,0,1,0,1,1,0,1,1,Influenza (Flu)
+70,1,0,0,0,0,1,0,0,Angina
+75,0,1,0,0,0,1,0,1,Angina
+17,1,0,0,0,0,0,1,0,Migraine
+40,0,1,0,0,0,0,0,1,Chronic Fatigue Syndrome
+46,1,0,0,0,0,0,1,1,Chronic Fatigue Syndrome
+80,1,0,0,0,0,1,0,0,Angina
+73,0,0,1,0,0,1,0,0,Angina
+49,0,1,0,1,0,1,1,1,Influenza (Flu)
+52,0,1,0,1,1,0,0,1,COVID-19
+60,0,1,0,0,0,1,0,0,GERD (Reflux)
+22,1,0,0,0,1,0,0,0,Common Cold
+56,0,1,0,0,1,1,0,0,Bronchitis
+23,0,1,0,1,0,0,0,1,Food Poisoning
+10,1,0,0,0,1,1,0,1,Asthma
+45,1,0,0,0,1,1,1,0,GERD (Reflux)
+51,1,0,0,0,0,0,1,0,Tension Headache
+71,1,0,0,0,0,1,0,1,Angina
+37,0,1,0,0,1,0,0,1,Common Cold
+32,1,0,0,0,1,0,0,1,Common Cold
+81,0,1,0,0,0,1,0,1,Angina
+47,1,0,0,0,0,1,0,0,GERD (Reflux)
+50,1,0,0,1,1,1,0,1,COVID-19
+34,0,1,0,0,1,1,0,1,Bronchitis
+42,1,0,0,0,0,0,1,1,Tension Headache
+80,0,1,0,0,0,1,0,1,Angina
+29,1,0,0,0,0,0,1,1,Migraine
+33,0,1,0,1,1,1,0,1,COVID-19
+32,1,0,0,0,0,0,1,1,Migraine
+26,1,0,0,1,0,0,1,1,Influenza (Flu)
+39,1,0,0,0,0,0,1,0,Tension Headache
+41,0,1,0,0,0,0,0,1,Chronic Fatigue Syndrome
+24,1,0,0,1,1,1,1,0,COVID-19
+25,0,1,0,0,1,0,0,0,Common Cold
+54,1,0,0,1,1,1,0,0,COVID-19
+76,0,0,1,0,0,1,0,0,Angina
+37,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+62,0,1,0,0,0,1,0,1,GERD (Reflux)
+33,1,0,0,0,0,0,1,0,Migraine
+50,1,0,0,1,1,0,1,1,Influenza (Flu)
+38,0,1,0,0,1,0,0,1,Bronchitis
+24,1,0,0,0,0,0,1,1,Migraine
+72,0,1,0,0,0,1,0,0,Angina
+21,0,0,1,0,0,0,1,1,Food Poisoning
+44,0,1,0,0,1,1,0,0,Bronchitis
+42,1,0,0,0,0,0,1,0,Tension Headache
+55,0,1,0,0,0,1,0,0,GERD (Reflux)
+67,1,0,0,0,0,1,0,1,Angina
+55,1,0,0,0,0,1,0,0,GERD (Reflux)
+24,1,0,0,1,0,0,1,1,Food Poisoning
+26,1,0,0,1,0,0,1,1,Influenza (Flu)
+43,0,1,0,0,0,0,1,0,Tension Headache
+47,0,1,0,0,1,1,0,0,Bronchitis
+32,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+40,1,0,0,1,1,0,0,1,Bronchitis
+31,0,0,1,0,1,0,0,1,Common Cold
+16,1,0,0,1,1,0,1,1,Influenza (Flu)
+43,0,1,0,1,1,1,0,1,COVID-19
+37,1,0,0,0,0,0,1,1,Chronic Fatigue Syndrome
+49,0,1,0,0,0,1,0,0,GERD (Reflux)
+37,1,0,0,1,1,0,1,1,Influenza (Flu)
+41,1,0,0,0,1,1,1,0,Bronchitis
+55,1,0,0,0,1,0,0,1,Bronchitis
+56,0,1,0,0,0,1,0,0,GERD (Reflux)
+74,0,1,0,0,0,1,0,1,Angina
+19,1,0,0,0,1,1,0,0,Asthma
+66,0,1,0,1,1,1,0,1,Pneumonia
+43,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+53,0,1,0,0,1,1,0,1,Bronchitis
+14,0,0,1,1,0,0,0,1,Food Poisoning
+16,0,1,0,0,1,1,0,0,Asthma
+45,0,1,0,0,0,1,0,0,GERD (Reflux)
+15,0,1,0,0,0,0,0,0,Food Poisoning
+19,1,0,0,1,0,0,0,1,Food Poisoning
+26,1,0,0,1,0,0,0,1,Food Poisoning
+30,1,0,0,1,1,1,1,1,COVID-19
+35,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+46,0,1,0,1,1,1,0,1,COVID-19
+36,1,0,0,0,0,0,1,0,Tension Headache
+46,0,1,0,0,0,0,1,1,Chronic Fatigue Syndrome
+44,0,0,1,1,1,0,1,1,Influenza (Flu)
+29,1,0,0,0,1,0,0,0,Common Cold
+60,0,1,0,0,1,0,0,0,Bronchitis
+19,1,0,0,1,0,0,0,1,Food Poisoning
+68,0,1,0,1,1,1,0,1,Pneumonia
+19,1,0,0,0,1,0,0,0,Asthma
+35,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+64,0,1,0,1,1,1,1,0,COVID-19
+44,0,1,0,1,1,0,1,1,Influenza (Flu)
+40,0,1,0,0,0,0,1,0,Tension Headache
+41,0,1,0,0,0,0,1,0,Tension Headache
+76,1,0,0,1,1,1,0,1,Pneumonia
+57,1,0,0,1,1,0,0,0,COVID-19
+69,0,1,0,1,1,1,0,1,Pneumonia
+31,1,0,0,0,1,0,0,0,Common Cold
+25,0,1,0,1,1,0,0,0,Common Cold
+25,1,0,0,0,0,0,1,1,Migraine
+30,1,0,0,1,1,0,1,1,Influenza (Flu)
+51,1,0,0,0,1,1,0,1,Bronchitis
+70,0,0,1,1,1,1,0,1,Pneumonia
+23,0,1,0,0,0,0,0,1,Food Poisoning
+34,0,1,0,0,1,0,0,1,Bronchitis
+32,1,0,0,1,1,0,1,1,Influenza (Flu)
+30,1,0,0,0,0,0,1,1,Migraine
+53,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+36,0,1,0,0,0,0,0,0,Tension Headache
+35,1,0,0,0,0,0,1,1,Tension Headache
+28,0,1,0,1,1,0,1,1,Influenza (Flu)
+43,0,1,0,1,1,1,0,1,COVID-19
+48,1,0,0,0,1,0,0,1,Bronchitis
+22,1,0,0,1,0,0,1,1,Food Poisoning
+64,1,0,0,0,0,1,0,1,Angina
+60,0,1,0,0,0,1,0,0,GERD (Reflux)
+61,0,1,0,0,0,1,0,0,GERD (Reflux)
+14,1,0,0,0,1,1,0,0,Asthma
+57,0,1,0,0,1,1,0,1,Bronchitis
+51,0,1,0,1,1,1,0,1,COVID-19
+43,0,1,0,1,1,0,0,1,COVID-19
+40,1,0,0,0,1,0,0,0,Common Cold
+26,0,1,0,0,0,0,1,0,Tension Headache
+41,0,1,0,0,0,0,0,1,Chronic Fatigue Syndrome
+70,0,1,0,0,0,1,0,0,Angina
+26,1,0,0,0,0,0,1,1,Migraine
+36,0,1,0,0,0,1,0,0,GERD (Reflux)
+17,0,1,0,0,1,0,0,0,Asthma
+77,0,1,0,1,1,1,0,1,Pneumonia
+71,1,0,0,0,0,1,0,1,Angina
+41,0,1,0,0,1,1,0,0,Bronchitis
+55,0,1,0,1,1,0,0,1,COVID-19
+30,1,0,0,0,1,0,0,1,Chronic Fatigue Syndrome
+46,1,0,0,0,1,0,0,0,Common Cold
+42,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+34,1,0,0,1,0,0,1,1,Influenza (Flu)
+42,0,1,0,0,0,0,0,0,GERD (Reflux)
+30,0,1,0,0,0,0,1,0,Tension Headache
+57,0,1,0,1,1,1,0,0,COVID-19
+77,1,0,0,1,1,1,0,0,Pneumonia
+40,1,0,0,0,0,1,0,0,GERD (Reflux)
+73,1,0,0,1,1,1,0,1,Pneumonia
+8,1,0,0,0,1,1,0,0,Asthma
+19,0,0,1,0,1,1,0,1,Asthma
+34,1,0,0,1,1,1,1,1,Influenza (Flu)
+44,0,1,0,0,1,1,1,1,Bronchitis
+28,1,0,0,0,0,0,1,1,Migraine
+55,1,0,0,1,1,1,0,1,Pneumonia
+32,1,0,0,1,1,0,1,0,Influenza (Flu)
+25,1,0,0,1,0,0,0,0,Common Cold
+23,0,1,0,1,0,0,0,1,Food Poisoning
+77,0,1,0,1,1,1,0,1,Pneumonia
+23,1,0,0,1,1,1,0,1,COVID-19
+72,0,1,0,1,1,1,0,1,Pneumonia
+17,0,1,0,0,1,1,0,0,Asthma
+52,0,1,0,0,0,1,0,0,GERD (Reflux)
+46,1,0,0,1,1,1,0,1,COVID-19
+74,1,0,0,1,1,1,0,1,Pneumonia
+17,0,1,0,1,0,0,0,1,Food Poisoning
+33,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+22,0,1,0,1,0,0,0,1,Food Poisoning
+31,0,1,0,0,0,0,0,1,Chronic Fatigue Syndrome
+54,0,1,0,0,0,0,1,0,Tension Headache
+15,0,1,0,0,1,1,0,0,Asthma
+42,0,1,0,0,1,1,0,0,Bronchitis
+42,1,0,0,0,0,0,1,0,Tension Headache
+21,0,1,0,0,1,0,0,1,Common Cold
+19,0,1,0,0,1,0,0,1,Asthma
+18,0,1,0,0,1,1,0,0,Asthma
+72,0,1,0,0,0,1,0,1,Angina
+23,1,0,0,1,0,0,0,1,Food Poisoning
+56,1,0,0,1,1,1,0,1,COVID-19
+33,0,1,0,0,0,0,0,1,Chronic Fatigue Syndrome
+73,0,1,0,1,1,1,0,1,Pneumonia
+40,1,0,0,0,1,1,0,0,GERD (Reflux)
+24,0,1,0,1,0,0,1,1,Food Poisoning
+20,0,1,0,0,1,1,0,0,Asthma
+48,1,0,0,1,0,0,1,1,Influenza (Flu)
+15,0,1,0,0,0,0,1,1,Food Poisoning
+13,0,1,0,0,1,1,0,1,Asthma
+76,1,0,0,0,0,1,0,1,Angina
+52,0,1,0,0,0,1,0,0,GERD (Reflux)
+72,1,0,0,0,0,1,0,0,Angina
+61,0,1,0,1,0,1,0,1,Pneumonia
+40,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+71,1,0,0,0,0,1,0,0,GERD (Reflux)
+15,0,1,0,0,1,1,0,0,Asthma
+46,0,1,0,0,1,1,0,1,Bronchitis
+32,1,0,0,0,0,0,1,0,Tension Headache
+69,0,1,0,1,1,0,0,1,Pneumonia
+73,0,1,0,0,0,0,0,0,Angina
+24,0,1,0,1,1,0,0,1,Influenza (Flu)
+50,0,1,0,0,0,0,1,0,Tension Headache
+34,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+25,1,0,0,0,0,0,1,1,Migraine
+53,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+26,1,0,0,0,0,0,1,1,Migraine
+41,0,1,0,0,1,0,0,1,Bronchitis
+17,1,0,0,0,1,0,0,1,Asthma
+66,1,0,0,1,1,1,0,1,Pneumonia
+37,1,0,0,0,0,0,1,0,Tension Headache
+70,0,1,0,0,0,1,0,1,Angina
+31,0,1,0,0,1,0,0,0,Common Cold
+76,1,0,0,0,0,1,0,1,Angina
+36,1,0,0,0,1,1,0,0,Bronchitis
+26,1,0,0,1,1,0,1,1,Influenza (Flu)
+51,1,0,0,1,1,0,0,1,COVID-19
+35,1,0,0,0,0,0,1,1,Migraine
+78,1,0,0,1,1,1,0,0,Pneumonia
+50,1,0,0,0,0,1,0,0,GERD (Reflux)
+50,0,1,0,0,0,0,0,1,Chronic Fatigue Syndrome
+71,1,0,0,0,0,1,0,0,Angina
+28,1,0,0,1,1,0,1,1,Influenza (Flu)
+49,1,0,0,0,0,1,0,0,GERD (Reflux)
+34,0,1,0,1,1,0,0,1,Influenza (Flu)
+73,1,0,0,0,0,1,0,1,Angina
+50,0,1,0,0,0,0,0,1,Chronic Fatigue Syndrome
+62,1,0,0,1,1,0,1,1,COVID-19
+66,0,1,0,0,0,1,0,0,Angina
+38,0,1,0,0,1,0,0,0,Common Cold
+17,0,0,1,1,0,0,0,0,Food Poisoning
+36,0,1,0,0,0,1,0,1,GERD (Reflux)
+42,0,1,0,0,0,0,1,0,Tension Headache
+39,1,0,0,1,1,1,0,1,COVID-19
+17,1,0,0,0,1,1,0,0,Asthma
+25,1,0,0,0,1,0,0,1,Common Cold
+28,1,0,0,0,1,0,0,0,Common Cold
+42,1,0,0,0,0,1,0,0,GERD (Reflux)
+77,1,0,0,0,0,1,0,0,Angina
+21,1,0,0,0,1,1,0,1,Asthma
+56,1,0,0,0,0,1,0,0,GERD (Reflux)
+51,0,1,0,0,0,0,1,0,Tension Headache
+75,0,1,0,0,0,1,0,1,Angina
+17,1,0,0,1,0,0,0,0,Food Poisoning
+50,0,1,0,0,0,0,1,0,Tension Headache
+75,0,1,0,0,0,1,0,0,Angina
+35,1,0,0,0,0,0,1,0,Tension Headache
+24,1,0,0,0,0,0,1,1,Migraine
+33,0,1,0,1,1,0,0,1,Influenza (Flu)
+31,0,1,0,0,0,0,1,0,Tension Headache
+38,1,0,0,0,0,1,0,1,GERD (Reflux)
+36,1,0,0,0,1,0,0,1,Bronchitis
+23,1,0,0,0,1,0,0,0,Asthma
+67,0,1,0,1,1,1,0,0,Pneumonia
+77,0,1,0,1,0,1,0,1,Pneumonia
+63,0,1,0,0,1,1,0,1,GERD (Reflux)
+40,1,0,0,1,1,0,1,1,Influenza (Flu)
+63,0,1,0,1,1,1,0,1,Pneumonia
+72,1,0,0,0,0,1,0,1,Angina
+36,0,1,0,1,1,0,1,1,Influenza (Flu)
+39,1,0,0,0,0,0,1,0,Tension Headache
+31,1,0,0,1,0,0,0,1,Food Poisoning
+22,1,0,0,0,0,0,1,1,Migraine
+76,0,1,0,0,0,1,0,0,Angina
+54,1,0,0,1,1,1,0,1,Bronchitis
+46,0,1,0,0,1,1,0,0,Bronchitis
+80,0,1,0,0,0,1,0,0,Angina
+34,1,0,0,0,0,0,1,1,Migraine
+13,0,1,0,0,1,0,0,1,Asthma
+59,1,0,0,0,0,0,1,0,Tension Headache
+44,1,0,0,0,0,1,0,0,GERD (Reflux)
+49,1,0,0,1,1,0,1,1,COVID-19
+53,1,0,0,0,0,0,1,0,Tension Headache
+15,0,1,0,0,1,1,0,0,Asthma
+38,1,0,0,0,1,1,0,1,Bronchitis
+71,0,1,0,0,0,1,0,1,Angina
+40,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+44,0,1,0,0,1,1,0,0,GERD (Reflux)
+32,1,0,0,0,0,0,1,1,Chronic Fatigue Syndrome
+76,1,0,0,1,1,1,0,1,Pneumonia
+22,0,0,1,0,0,0,1,1,Tension Headache
+73,0,1,0,0,0,1,0,0,Angina
+29,1,0,0,1,1,1,0,1,COVID-19
+49,1,0,0,0,1,0,0,0,Bronchitis
+20,1,0,0,0,1,1,0,0,Asthma
+18,0,1,0,0,1,0,0,0,Asthma
+9,1,0,0,0,1,1,0,0,Asthma
+54,0,1,0,0,0,1,0,0,GERD (Reflux)
+27,0,0,1,1,0,0,1,1,Food Poisoning
+15,1,0,0,0,0,0,1,1,Migraine
+14,0,1,0,0,1,0,0,0,Asthma
+37,0,1,0,1,1,0,1,0,Common Cold
+44,0,1,0,0,1,0,0,0,Common Cold
+25,1,0,0,0,0,0,1,0,Tension Headache
+61,1,0,0,1,1,1,0,1,COVID-19
+35,1,0,0,0,1,1,0,0,Bronchitis
+19,1,0,0,0,0,0,1,0,Tension Headache
+12,1,0,0,0,1,1,0,0,Asthma
+25,0,0,1,1,0,0,1,1,Food Poisoning
+20,1,0,0,1,0,0,0,1,Food Poisoning
+39,1,0,0,0,1,0,0,1,Bronchitis
+30,1,0,0,0,0,0,1,1,Tension Headache
+44,1,0,0,0,1,0,0,1,Bronchitis
+16,0,1,0,0,1,1,0,0,Asthma
+76,0,1,0,0,0,1,0,0,Angina
+35,1,0,0,1,1,0,1,1,Influenza (Flu)
+26,1,0,0,0,0,0,1,0,Tension Headache
+26,0,1,0,1,1,1,1,0,Influenza (Flu)
+26,1,0,0,1,0,0,0,1,Food Poisoning
+17,1,0,0,1,0,0,0,1,Food Poisoning
+58,0,1,0,0,0,0,0,0,GERD (Reflux)
+19,1,0,0,0,0,0,1,1,Migraine
+77,1,0,0,1,1,1,0,0,Pneumonia
+15,1,0,0,0,1,1,0,0,Asthma
+46,0,1,0,0,0,0,1,0,Tension Headache
+19,0,1,0,0,0,0,0,1,Food Poisoning
+50,1,0,0,0,0,1,1,0,GERD (Reflux)
+31,1,0,0,0,0,0,0,0,Chronic Fatigue Syndrome
+39,1,0,0,0,1,1,0,0,Bronchitis
+27,1,0,0,1,0,0,1,1,Influenza (Flu)
+26,1,0,0,0,0,0,1,1,Migraine
+34,0,1,0,1,0,0,0,1,Food Poisoning
+31,0,1,0,0,0,0,1,0,Tension Headache
+49,0,1,0,0,1,1,0,0,GERD (Reflux)
+38,1,0,0,0,0,0,1,0,Migraine
+48,1,0,0,0,0,0,1,0,Tension Headache
+28,0,1,0,0,1,0,0,1,Common Cold
+24,0,1,0,1,0,0,1,1,Food Poisoning
+31,1,0,0,0,0,0,1,1,Tension Headache
+40,0,1,0,1,1,0,1,1,COVID-19
+76,1,0,0,0,1,1,0,1,Pneumonia
+55,0,1,0,0,0,1,0,0,GERD (Reflux)
+38,0,1,0,0,0,0,1,1,Tension Headache
+34,0,1,0,0,1,0,0,0,Common Cold
+40,0,1,0,0,0,0,1,0,Tension Headache
+33,1,0,0,0,0,0,1,0,Tension Headache
+28,1,0,0,0,0,0,1,1,Migraine
+36,0,1,0,1,1,0,0,1,Influenza (Flu)
+52,0,1,0,1,1,0,1,1,COVID-19
+48,1,0,0,0,0,1,0,0,GERD (Reflux)
+18,0,1,0,1,0,0,0,1,Food Poisoning
+43,0,1,0,1,1,0,1,1,Influenza (Flu)
+50,0,1,0,0,0,1,0,1,GERD (Reflux)
+30,0,1,0,0,1,0,0,1,Common Cold
+31,1,0,0,1,1,0,0,1,Influenza (Flu)
+38,0,1,0,0,1,0,0,0,Common Cold
+69,0,1,0,1,1,1,1,1,COVID-19
+16,0,1,0,1,0,0,0,1,Food Poisoning
+42,0,1,0,0,0,0,1,1,Chronic Fatigue Syndrome
+52,0,1,0,0,1,0,0,1,Bronchitis
+53,0,1,0,0,1,1,0,0,GERD (Reflux)
+19,1,0,0,1,0,0,0,1,Food Poisoning
+24,0,1,0,1,0,0,1,1,Food Poisoning
+43,0,1,0,0,1,0,0,1,Bronchitis
+54,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+27,1,0,0,1,1,0,0,1,COVID-19
+36,0,1,0,0,1,0,0,1,Common Cold
+49,0,1,0,0,1,1,0,1,Bronchitis
+64,0,1,0,1,1,0,0,1,Pneumonia
+17,1,0,0,0,0,0,1,1,Tension Headache
+79,1,0,0,0,0,1,0,0,Angina
+27,1,0,0,0,0,0,1,1,Migraine
+21,1,0,0,0,1,0,1,0,Common Cold
+53,1,0,0,1,1,1,0,1,COVID-19
+38,1,0,0,0,0,0,1,1,Tension Headache
+26,1,0,0,0,1,0,0,0,Common Cold
+21,0,1,0,0,1,0,0,0,Common Cold
+22,1,0,0,0,0,0,1,1,Migraine
+21,1,0,0,1,1,0,1,1,Influenza (Flu)
+30,1,0,0,0,1,0,0,0,Common Cold
+29,0,1,0,0,1,1,0,1,Bronchitis
+62,1,0,0,1,1,1,0,1,Pneumonia
+73,0,1,0,0,0,1,0,1,Angina
+33,0,1,0,0,0,0,0,0,Common Cold
+70,1,0,0,1,1,1,0,1,Pneumonia
+79,0,1,0,0,0,1,0,0,Angina
+30,1,0,0,0,1,0,0,0,Common Cold
+35,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+76,0,1,0,1,1,1,1,1,Pneumonia
+48,1,0,0,0,1,0,1,1,Chronic Fatigue Syndrome
+13,1,0,0,0,1,0,0,0,Asthma
+76,1,0,0,0,0,1,0,1,Angina
+26,1,0,0,0,0,0,1,1,Migraine
+29,1,0,0,0,0,0,1,0,Migraine
+15,0,0,1,0,1,1,0,0,Asthma
+18,1,0,0,0,1,1,0,0,Asthma
+24,0,1,0,1,0,0,0,1,Food Poisoning
+46,1,0,0,1,0,0,0,1,Chronic Fatigue Syndrome
+55,1,0,0,0,0,0,1,0,Tension Headache
+23,0,1,0,0,0,0,1,1,Food Poisoning
+55,0,1,0,0,0,1,0,0,GERD (Reflux)
+38,0,0,1,0,0,0,1,0,Tension Headache
+22,1,0,0,0,0,0,1,1,Migraine
+34,1,0,0,0,1,1,0,1,Bronchitis
+22,1,0,0,0,0,0,1,1,Migraine
+69,0,1,0,0,0,1,0,0,Angina
+57,1,0,0,1,1,0,0,1,COVID-19
+15,0,1,0,1,0,0,0,1,Food Poisoning
+56,0,1,0,0,1,1,0,1,Bronchitis
+30,0,1,0,0,1,0,0,0,Common Cold
+58,0,1,0,0,0,0,0,0,GERD (Reflux)
+25,1,0,0,1,0,0,1,1,Food Poisoning
+73,1,0,0,1,1,1,0,1,Pneumonia
+22,0,1,0,1,0,0,1,0,Food Poisoning
+41,1,0,0,0,1,0,0,1,Common Cold
+41,1,0,0,0,1,0,1,1,Common Cold
+36,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+32,0,1,0,0,0,0,1,0,Tension Headache
+44,0,1,0,0,0,1,0,0,GERD (Reflux)
+19,0,1,0,1,0,0,1,1,Influenza (Flu)
+19,0,1,0,0,1,0,0,0,Common Cold
+51,0,1,0,0,0,1,0,0,GERD (Reflux)
+41,1,0,0,0,1,1,0,0,Bronchitis
+34,1,0,0,1,0,0,0,1,Food Poisoning
+36,1,0,0,0,0,0,0,0,Tension Headache
+23,0,0,1,0,0,0,0,1,Food Poisoning
+21,0,1,0,1,0,0,0,1,Food Poisoning
+42,1,0,0,0,0,0,1,0,Tension Headache
+37,0,0,1,1,1,0,1,1,Influenza (Flu)
+26,1,0,0,0,0,0,1,1,Migraine
+38,1,0,0,0,0,0,1,1,Chronic Fatigue Syndrome
+22,1,0,0,1,0,1,0,1,Food Poisoning
+29,0,1,0,1,0,0,1,1,Food Poisoning
+35,1,0,0,0,0,0,1,1,Migraine
+77,0,1,0,0,0,1,0,1,Angina
+68,0,1,0,1,1,0,0,1,Pneumonia
+22,1,0,0,0,0,0,1,1,Migraine
+70,0,1,0,1,1,1,0,1,Pneumonia
+63,1,0,0,1,1,1,0,1,Pneumonia
+76,0,1,0,1,1,1,1,1,COVID-19
+48,0,1,0,0,1,0,0,1,Bronchitis
+73,1,0,0,0,0,1,0,0,Angina
+10,0,1,0,1,1,0,1,1,Influenza (Flu)
+56,1,0,0,0,0,1,0,0,GERD (Reflux)
+31,0,1,0,0,1,0,0,1,Common Cold
+48,0,1,0,1,1,0,1,1,Influenza (Flu)
+41,1,0,0,1,1,0,1,0,Influenza (Flu)
+47,1,0,0,1,1,1,1,1,COVID-19
+25,1,0,0,0,1,0,0,0,Common Cold
+51,1,0,0,1,1,0,1,0,COVID-19
+40,0,1,0,1,1,0,1,1,Influenza (Flu)
+26,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+54,0,1,0,0,1,0,0,1,Bronchitis
+12,1,0,0,0,1,1,0,0,Asthma
+52,0,1,0,1,1,0,0,1,COVID-19
+21,0,1,0,0,0,0,1,0,Tension Headache
+41,1,0,0,0,1,1,0,1,Bronchitis
+74,0,1,0,1,1,0,0,1,Pneumonia
+46,0,0,1,1,0,0,1,1,Influenza (Flu)
+36,1,0,0,0,1,0,0,0,Common Cold
+33,1,0,0,0,1,0,0,0,Common Cold
+37,0,1,0,0,0,1,0,0,GERD (Reflux)
+66,0,1,0,1,1,1,0,1,Pneumonia
+59,0,1,0,0,0,1,0,0,GERD (Reflux)
+44,0,1,0,0,0,1,0,0,GERD (Reflux)
+69,0,1,0,1,1,1,0,1,Pneumonia
+26,0,0,1,1,0,0,0,0,Food Poisoning
+52,1,0,0,0,0,1,0,0,GERD (Reflux)
+19,1,0,0,0,0,0,1,0,Tension Headache
+26,1,0,0,0,0,0,1,1,Migraine
+76,1,0,0,1,0,1,0,0,Pneumonia
+30,0,1,0,0,0,0,1,0,Tension Headache
+23,0,1,0,0,0,0,1,1,Food Poisoning
+29,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+47,0,1,0,1,1,0,1,0,Influenza (Flu)
+42,1,0,0,0,0,0,0,0,GERD (Reflux)
+77,0,1,0,0,0,1,0,1,Angina
+51,0,1,0,0,1,0,0,0,Bronchitis
+72,0,0,1,0,0,1,0,1,Angina
+30,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+42,1,0,0,1,1,1,1,1,COVID-19
+49,0,1,0,0,1,1,0,1,Bronchitis
+22,1,0,0,1,0,0,0,1,Food Poisoning
+14,1,0,0,1,0,0,0,1,Food Poisoning
+26,1,0,0,0,1,0,0,0,Common Cold
+35,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+32,1,0,0,1,1,0,0,1,COVID-19
+24,1,0,0,0,1,0,1,0,Common Cold
+34,1,0,0,1,0,0,0,1,COVID-19
+43,0,1,0,0,0,0,1,1,Tension Headache
+32,1,0,0,0,1,0,0,1,Common Cold
+33,1,0,0,0,0,0,1,0,Migraine
+30,1,0,0,1,1,0,1,1,Influenza (Flu)
+49,1,0,0,1,1,0,0,1,COVID-19
+27,0,1,0,0,0,0,1,0,Tension Headache
+39,1,0,0,0,0,0,1,0,Tension Headache
+26,1,0,0,1,0,0,0,1,Food Poisoning
+57,1,0,0,1,1,1,0,1,COVID-19
+31,0,1,0,0,0,1,0,0,GERD (Reflux)
+40,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+13,0,1,0,0,1,0,1,0,Common Cold
+45,0,1,0,0,0,1,0,0,GERD (Reflux)
+21,1,0,0,0,1,0,0,0,Common Cold
+47,0,1,0,0,1,1,0,0,Bronchitis
+50,0,1,0,0,0,1,0,0,GERD (Reflux)
+71,1,0,0,0,0,1,0,1,Angina
+13,0,1,0,0,0,0,0,0,Common Cold
+23,1,0,0,0,0,0,1,0,Tension Headache
+12,1,0,0,0,1,1,0,0,Asthma
+50,0,1,0,0,0,1,0,0,GERD (Reflux)
+37,0,1,0,0,1,0,0,0,Common Cold
+60,1,0,0,1,1,1,0,1,COVID-19
+52,1,0,0,0,0,1,0,0,GERD (Reflux)
+70,0,1,0,0,0,1,0,0,GERD (Reflux)
+49,1,0,0,1,1,1,1,1,COVID-19
+36,0,0,1,1,1,0,1,1,Influenza (Flu)
+80,0,1,0,1,1,1,0,1,Pneumonia
+21,0,0,1,1,0,0,1,1,Food Poisoning
+33,0,1,0,0,1,0,0,0,Common Cold
+19,1,0,0,0,1,0,0,1,Common Cold
+39,1,0,0,0,1,1,0,0,Bronchitis
+41,0,1,0,0,0,0,1,0,Tension Headache
+27,1,0,0,1,1,0,1,1,Influenza (Flu)
+72,1,0,0,0,0,1,0,0,Angina
+52,1,0,0,0,1,1,0,1,Bronchitis
+51,1,0,0,0,0,1,0,0,GERD (Reflux)
+49,0,1,0,0,1,1,0,0,Bronchitis
+18,1,0,0,0,1,1,0,0,Asthma
+43,0,1,0,0,0,1,0,0,GERD (Reflux)
+41,0,1,0,1,1,0,1,1,Influenza (Flu)
+41,0,1,0,0,0,1,0,0,GERD (Reflux)
+10,1,0,0,1,1,0,1,1,Influenza (Flu)
+25,1,0,0,1,0,0,1,1,Food Poisoning
+27,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+66,1,0,0,0,0,1,0,1,Angina
+41,0,1,0,0,0,0,1,0,Tension Headache
+36,0,1,0,1,1,1,1,0,COVID-19
+28,1,0,0,1,1,0,1,1,Influenza (Flu)
+14,1,0,0,0,1,0,1,0,Common Cold
+30,1,0,0,0,0,0,1,1,Chronic Fatigue Syndrome
+35,0,1,0,0,0,0,1,0,Tension Headache
+39,1,0,0,0,1,0,0,0,Common Cold
+37,0,1,0,1,1,1,1,0,COVID-19
+38,1,0,0,0,1,1,0,0,GERD (Reflux)
+27,1,0,0,1,1,0,0,1,Influenza (Flu)
+44,1,0,0,1,1,0,0,1,COVID-19
+22,0,1,0,0,1,0,1,0,Common Cold
+73,0,1,0,0,0,1,0,0,GERD (Reflux)
+26,1,0,0,0,0,0,1,1,Migraine
+56,0,1,0,0,1,1,0,0,GERD (Reflux)
+28,1,0,0,0,0,0,1,0,Tension Headache
+52,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+40,1,0,0,0,0,0,0,0,Chronic Fatigue Syndrome
+55,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+19,0,1,0,1,1,0,1,1,Influenza (Flu)
+42,1,0,0,1,1,0,0,0,Bronchitis
+66,0,0,1,1,1,1,0,1,COVID-19
+50,0,1,0,0,0,0,0,1,Chronic Fatigue Syndrome
+42,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+41,0,1,0,0,0,0,1,0,Tension Headache
+44,0,1,0,0,0,0,1,1,Tension Headache
+22,1,0,0,1,0,0,1,1,Food Poisoning
+71,0,0,1,1,1,1,0,1,Pneumonia
+29,0,1,0,0,1,0,0,1,Common Cold
+21,0,1,0,1,0,0,0,1,Food Poisoning
+22,0,0,1,1,0,0,0,1,Food Poisoning
+45,1,0,0,0,1,1,0,0,Bronchitis
+43,0,1,0,0,0,0,0,0,Tension Headache
+32,1,0,0,0,0,0,1,0,Migraine
+21,0,1,0,1,0,0,1,1,Food Poisoning
+35,1,0,0,0,0,0,1,0,Tension Headache
+50,1,0,0,0,0,0,1,1,Influenza (Flu)
+18,0,1,0,1,1,0,1,1,Influenza (Flu)
+29,0,1,0,1,1,0,1,1,Influenza (Flu)
+33,0,1,0,1,1,0,1,1,Influenza (Flu)
+45,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+59,0,1,0,0,0,1,0,0,GERD (Reflux)
+27,1,0,0,0,0,0,1,1,Migraine
+14,0,1,0,0,1,1,0,0,Asthma
+45,0,1,0,1,1,1,0,1,COVID-19
+50,0,1,0,0,1,0,0,0,Bronchitis
+36,1,0,0,0,1,0,1,1,Common Cold
+51,1,0,0,1,1,1,0,1,COVID-19
+51,1,0,0,0,0,0,1,1,Chronic Fatigue Syndrome
+44,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+34,1,0,0,0,1,1,0,1,Bronchitis
+33,1,0,0,0,1,0,0,0,Common Cold
+43,1,0,0,0,0,1,0,0,GERD (Reflux)
+25,0,0,1,1,1,0,1,1,Influenza (Flu)
+42,0,1,0,0,0,0,1,0,Tension Headache
+43,0,1,0,0,0,0,0,1,Chronic Fatigue Syndrome
+14,1,0,0,0,1,0,0,0,Asthma
+45,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+39,0,1,0,0,0,0,0,1,Chronic Fatigue Syndrome
+27,1,0,0,0,1,0,0,1,Common Cold
+71,1,0,0,0,0,1,0,0,Angina
+28,1,0,0,0,0,0,1,0,Tension Headache
+48,0,1,0,0,0,0,1,0,Tension Headache
+37,0,1,0,1,1,0,0,0,COVID-19
+27,0,1,0,0,1,0,0,0,Common Cold
+19,1,0,0,0,0,0,1,0,Migraine
+39,0,1,0,1,1,1,1,1,Influenza (Flu)
+27,1,0,0,0,0,0,1,1,Migraine
+68,0,1,0,1,1,1,0,1,Pneumonia
+20,1,0,0,0,1,1,0,0,Asthma
+19,0,0,1,1,0,0,0,1,Food Poisoning
+71,0,1,0,0,0,1,0,1,Angina
+43,1,0,0,0,0,0,1,0,Tension Headache
+17,0,1,0,0,1,1,0,0,Asthma
+34,0,1,0,0,1,1,0,1,Bronchitis
+76,0,1,0,0,0,1,0,0,Angina
+25,1,0,0,0,0,0,1,0,Tension Headache
+55,1,0,0,1,1,0,0,1,COVID-19
+26,1,0,0,0,1,0,0,1,Common Cold
+53,0,1,0,1,0,1,1,1,COVID-19
+19,0,1,0,1,0,0,0,1,Food Poisoning
+53,1,0,0,1,0,0,1,1,Influenza (Flu)
+23,1,0,0,1,0,0,1,1,Food Poisoning
+12,1,0,0,0,1,1,0,0,Asthma
+23,0,1,0,1,0,0,0,1,Food Poisoning
+44,0,1,0,0,1,1,0,0,Bronchitis
+76,0,0,1,1,1,1,0,1,Pneumonia
+82,1,0,0,1,1,1,0,1,Pneumonia
+32,1,0,0,1,1,0,1,1,Influenza (Flu)
+28,1,0,0,1,1,1,0,1,COVID-19
+14,1,0,0,1,1,0,1,1,Influenza (Flu)
+76,0,1,0,1,1,1,0,1,Pneumonia
+16,0,0,1,1,0,0,1,1,Food Poisoning
+20,1,0,0,1,0,0,1,1,Food Poisoning
+45,0,1,0,0,1,0,0,1,Bronchitis
+71,0,1,0,1,1,0,0,1,Pneumonia
+42,0,1,0,0,1,1,1,1,Influenza (Flu)
+29,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+37,1,0,0,1,1,1,0,1,Bronchitis
+41,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+24,1,0,0,0,0,0,1,1,Migraine
+53,1,0,0,1,1,1,0,0,Bronchitis
+28,1,0,0,0,0,0,1,0,Tension Headache
+30,1,0,0,0,0,0,1,1,Migraine
+51,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+44,0,1,0,0,1,1,0,1,Bronchitis
+27,1,0,0,0,0,0,1,0,Migraine
+45,1,0,0,0,1,0,0,1,Bronchitis
+13,0,1,0,0,1,0,0,1,Asthma
+18,0,1,0,0,0,1,0,0,Asthma
+13,0,1,0,0,1,0,0,1,Common Cold
+72,1,0,0,1,1,1,0,0,Pneumonia
+58,1,0,0,1,1,0,0,1,COVID-19
+50,0,1,0,0,0,0,1,0,Tension Headache
+48,1,0,0,0,0,1,0,0,GERD (Reflux)
+18,1,0,0,1,0,0,0,1,Food Poisoning
+25,1,0,0,0,0,0,1,1,Chronic Fatigue Syndrome
+49,1,0,0,0,0,0,0,0,GERD (Reflux)
+18,0,1,0,0,1,0,1,1,Common Cold
+78,1,0,0,0,1,1,0,1,Pneumonia
+73,1,0,0,1,1,1,0,1,Pneumonia
+67,0,1,0,1,1,1,0,1,Pneumonia
+56,0,1,0,1,1,0,0,1,COVID-19
+24,1,0,0,0,0,0,1,0,Migraine
+48,1,0,0,0,1,0,0,1,Bronchitis
+29,0,1,0,1,1,0,1,1,Influenza (Flu)
+19,0,1,0,0,1,0,0,0,Asthma
+55,1,0,0,0,0,1,0,0,GERD (Reflux)
+30,0,1,0,0,0,0,1,0,Tension Headache
+78,1,0,0,0,0,1,0,0,Angina
+28,1,0,0,0,0,0,1,0,Tension Headache
+42,1,0,0,1,1,1,0,1,Bronchitis
+52,0,1,0,1,1,1,0,1,COVID-19
+37,0,1,0,1,1,0,0,1,COVID-19
+23,1,0,0,0,1,0,0,0,Asthma
+71,0,1,0,0,0,1,0,0,Angina
+25,1,0,0,0,0,0,1,1,Migraine
+31,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+24,0,1,0,0,0,0,0,1,Chronic Fatigue Syndrome
+34,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+53,1,0,0,1,1,1,0,1,COVID-19
+24,1,0,0,0,1,0,0,0,Common Cold
+37,0,1,0,0,1,0,0,1,Common Cold
+19,1,0,0,0,1,1,0,0,Asthma
+41,0,1,0,1,1,0,0,1,COVID-19
+30,0,1,0,0,1,0,0,0,Common Cold
+13,0,1,0,0,1,1,0,0,Asthma
+34,1,0,0,0,1,1,0,0,Bronchitis
+18,0,1,0,1,0,0,0,1,Food Poisoning
+41,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+30,0,1,0,0,0,0,0,0,Tension Headache
+61,0,1,0,1,1,1,0,1,Pneumonia
+36,0,1,0,0,1,1,0,1,Bronchitis
+28,1,0,0,0,1,0,0,0,Common Cold
+27,1,0,0,1,0,0,0,1,Influenza (Flu)
+13,1,0,0,0,0,0,1,1,Migraine
+43,1,0,0,1,1,0,1,1,Influenza (Flu)
+19,0,1,0,1,0,0,0,0,Food Poisoning
+40,1,0,0,0,0,1,1,1,Tension Headache
+43,0,1,0,0,1,1,0,0,Bronchitis
+19,1,0,0,0,0,0,1,1,Migraine
+64,0,1,0,0,0,1,0,0,GERD (Reflux)
+42,0,1,0,0,0,0,0,1,Chronic Fatigue Syndrome
+40,1,0,0,0,0,0,1,0,Tension Headache
+23,1,0,0,0,0,0,1,1,Migraine
+41,0,1,0,0,1,1,0,1,Bronchitis
+75,0,1,0,0,0,1,0,1,Angina
+18,0,0,1,0,1,1,0,0,Asthma
+45,0,1,0,1,1,0,0,0,Bronchitis
+53,0,1,0,0,0,0,0,0,GERD (Reflux)
+31,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+22,1,0,0,0,0,0,1,1,Migraine
+83,0,1,0,1,1,1,0,1,Pneumonia
+28,1,0,0,0,0,0,1,0,Migraine
+73,0,1,0,0,0,1,0,1,Angina
+75,1,0,0,1,1,1,0,1,Pneumonia
+78,0,1,0,0,0,1,0,1,Angina
+64,0,1,0,1,1,1,1,1,COVID-19
+30,0,1,0,1,0,0,0,1,Food Poisoning
+30,1,0,0,0,1,0,0,0,Common Cold
+52,1,0,0,1,1,0,1,1,COVID-19
+14,1,0,0,0,1,1,0,0,Asthma
+70,1,0,0,1,1,1,0,1,Pneumonia
+40,0,0,1,0,0,0,0,1,Chronic Fatigue Syndrome
+74,1,0,0,0,0,1,0,1,Angina
+48,1,0,0,0,1,0,0,0,Bronchitis
+66,0,1,0,1,1,1,0,1,Pneumonia
+46,1,0,0,0,0,1,0,0,GERD (Reflux)
+73,0,1,0,1,1,1,0,1,Pneumonia
+79,1,0,0,1,0,1,0,1,Angina
+66,0,1,0,1,1,1,0,1,Pneumonia
+48,0,1,0,0,1,0,0,1,Bronchitis
+16,0,1,0,1,0,0,0,1,Food Poisoning
+37,0,1,0,0,0,0,0,1,Chronic Fatigue Syndrome
+63,0,1,0,1,1,0,1,0,COVID-19
+26,1,0,0,0,1,0,0,1,Common Cold
+22,1,0,0,0,1,1,0,1,Asthma
+60,1,0,0,1,1,1,1,1,COVID-19
+28,1,0,0,1,0,0,1,1,Food Poisoning
+60,0,1,0,1,1,0,0,1,COVID-19
+13,1,0,0,0,1,0,0,0,Asthma
+69,1,0,0,0,0,1,0,0,Angina
+18,0,1,0,1,1,0,0,1,Common Cold
+28,1,0,0,0,1,0,0,0,Common Cold
+74,1,0,0,0,0,1,0,1,Angina
+25,0,1,0,1,1,0,1,1,Influenza (Flu)
+36,0,1,0,0,0,0,0,1,Chronic Fatigue Syndrome
+42,0,1,0,0,0,1,0,0,GERD (Reflux)
+16,1,0,0,0,1,1,0,1,Asthma
+26,0,1,0,1,1,0,1,1,Influenza (Flu)
+39,1,0,0,0,1,0,0,0,Bronchitis
+17,1,0,0,1,0,0,0,1,Food Poisoning
+31,0,1,0,0,0,0,1,1,Tension Headache
+49,1,0,0,1,1,0,0,1,Influenza (Flu)
+51,0,1,0,0,0,0,0,0,GERD (Reflux)
+53,0,1,0,0,1,0,0,0,Bronchitis
+32,0,1,0,0,0,0,1,0,Tension Headache
+35,1,0,0,1,1,1,0,1,COVID-19
+38,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+13,0,1,0,0,1,1,0,0,Asthma
+48,1,0,0,0,0,1,0,0,GERD (Reflux)
+37,1,0,0,0,0,0,1,0,Migraine
+32,0,1,0,0,1,0,0,0,Common Cold
+21,0,1,0,1,0,0,0,1,Food Poisoning
+41,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+59,1,0,0,0,0,1,0,0,GERD (Reflux)
+53,1,0,0,0,0,0,1,1,Chronic Fatigue Syndrome
+68,0,1,0,1,1,1,0,1,Pneumonia
+34,1,0,0,0,0,0,1,1,Migraine
+73,1,0,0,1,1,0,0,1,Pneumonia
+27,0,1,0,1,0,0,1,1,Food Poisoning
+50,0,1,0,0,1,1,0,0,GERD (Reflux)
+20,0,1,0,1,0,0,1,1,Food Poisoning
+74,1,0,0,0,0,1,0,1,Angina
+29,0,1,0,0,0,0,1,1,Tension Headache
+57,1,0,0,1,1,1,0,1,COVID-19
+25,0,1,0,0,0,0,0,1,Food Poisoning
+53,1,0,0,1,1,1,0,1,COVID-19
+40,1,0,0,1,1,0,1,1,Influenza (Flu)
+23,1,0,0,0,0,0,1,1,Migraine
+29,1,0,0,0,0,0,1,0,Migraine
+54,0,1,0,1,0,1,1,1,COVID-19
+38,1,0,0,1,1,0,0,0,COVID-19
+27,1,0,0,0,1,0,0,0,Common Cold
+21,1,0,0,1,1,0,1,1,Influenza (Flu)
+23,1,0,0,0,0,0,1,1,Migraine
+76,0,1,0,0,0,1,0,0,Angina
+12,0,1,0,0,1,1,0,0,Asthma
+31,1,0,0,0,1,0,0,0,Common Cold
+22,0,1,0,1,0,0,0,1,Food Poisoning
+47,1,0,0,0,0,0,1,1,Chronic Fatigue Syndrome
+36,0,1,0,0,0,0,1,1,Tension Headache
+58,0,1,0,1,1,1,1,1,COVID-19
+70,1,0,0,0,0,1,0,1,Angina
+25,1,0,0,0,0,0,1,1,Migraine
+37,1,0,0,0,1,0,0,0,Common Cold
+74,1,0,0,0,0,1,0,1,Angina
+34,1,0,0,0,1,0,1,0,Common Cold
+70,1,0,0,0,1,0,0,0,Pneumonia
+72,0,1,0,1,1,1,0,1,Pneumonia
+28,0,1,0,0,1,0,0,0,Bronchitis
+19,1,0,0,0,1,1,0,0,Asthma
+18,0,1,0,0,1,1,0,0,Asthma
+14,1,0,0,1,0,0,1,1,Food Poisoning
+38,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+30,1,0,0,0,0,0,1,1,Migraine
+77,1,0,0,0,0,1,0,1,Angina
+23,0,1,0,1,0,0,1,1,Food Poisoning
+28,1,0,0,0,0,0,1,1,Chronic Fatigue Syndrome
+28,1,0,0,0,0,0,1,0,Migraine
+61,1,0,0,1,1,0,1,1,COVID-19
+47,0,0,1,0,0,1,0,0,GERD (Reflux)
+50,0,1,0,1,1,1,1,1,COVID-19
+54,1,0,0,1,1,0,1,1,Influenza (Flu)
+35,1,0,0,0,0,1,0,0,GERD (Reflux)
+17,1,0,0,0,0,0,1,1,Migraine
+33,1,0,0,1,1,0,1,1,Influenza (Flu)
+16,0,1,0,1,0,0,0,1,Food Poisoning
+30,1,0,0,1,1,0,1,1,Influenza (Flu)
+47,0,1,0,0,1,0,0,1,Bronchitis
+75,0,1,0,1,1,1,0,1,Pneumonia
+18,1,0,0,1,0,0,0,1,Food Poisoning
+10,0,1,0,0,1,1,0,0,Asthma
+14,0,1,0,0,1,1,0,0,Asthma
+14,0,0,1,1,0,0,1,1,Food Poisoning
+43,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+24,1,0,0,0,0,0,1,0,Migraine
+72,1,0,0,0,0,1,0,0,Angina
+28,1,0,0,0,0,0,1,0,Migraine
+38,1,0,0,0,0,0,1,0,Tension Headache
+32,1,0,0,1,0,0,1,1,Influenza (Flu)
+16,0,1,0,0,1,1,0,0,Asthma
+58,0,1,0,0,1,1,0,0,Bronchitis
+27,1,0,0,0,0,0,1,1,Migraine
+43,1,0,0,1,1,0,1,1,Influenza (Flu)
+61,0,1,0,0,0,1,0,0,GERD (Reflux)
+74,0,1,0,0,0,1,0,1,Angina
+78,1,0,0,0,0,1,0,0,Angina
+39,1,0,0,0,0,0,0,0,GERD (Reflux)
+21,0,1,0,1,0,0,1,1,Food Poisoning
+44,1,0,0,0,0,1,1,1,Bronchitis
+42,0,1,0,0,0,0,0,1,Chronic Fatigue Syndrome
+63,1,0,0,1,1,1,0,1,Pneumonia
+30,1,0,0,0,0,0,1,1,Migraine
+44,0,1,0,0,0,1,0,0,GERD (Reflux)
+71,1,0,0,1,1,1,0,1,Pneumonia
+76,1,0,0,0,1,1,0,1,Pneumonia
+34,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+18,1,0,0,1,0,0,0,1,Food Poisoning
+68,1,0,0,1,1,1,0,1,Pneumonia
+33,1,0,0,0,0,0,1,1,Migraine
+35,1,0,0,0,1,0,0,0,Common Cold
+6,1,0,0,0,1,1,0,0,Asthma
+25,1,0,0,1,0,0,1,0,Food Poisoning
+19,0,1,0,1,0,0,0,1,Food Poisoning
+31,1,0,0,1,1,0,1,1,Influenza (Flu)
+46,1,0,0,0,1,0,0,1,Bronchitis
+48,1,0,0,1,1,0,0,0,COVID-19
+39,1,0,0,0,1,0,0,1,Bronchitis
+48,1,0,0,1,1,1,0,1,COVID-19
+19,0,0,1,1,1,0,1,1,Influenza (Flu)
+53,1,0,0,1,1,0,0,1,Influenza (Flu)
+70,0,1,0,1,1,1,0,1,Pneumonia
+72,1,0,0,1,1,1,0,1,Pneumonia
+15,1,0,0,1,0,0,1,1,Food Poisoning
+26,1,0,0,1,1,0,1,1,Influenza (Flu)
+46,1,0,0,1,1,1,0,1,COVID-19
+16,1,0,0,0,1,1,0,0,Asthma
+25,1,0,0,0,0,0,1,0,Migraine
+76,1,0,0,1,1,0,0,1,Pneumonia
+30,0,1,0,0,0,0,1,0,Tension Headache
+71,0,1,0,1,1,1,0,1,Pneumonia
+14,0,1,0,1,0,0,0,1,Food Poisoning
+10,1,0,0,0,1,0,0,0,Asthma
+27,1,0,0,0,1,0,1,0,Common Cold
+27,0,1,0,1,1,1,1,1,COVID-19
+11,1,0,0,0,1,1,0,0,Asthma
+40,1,0,0,0,0,0,1,0,Tension Headache
+66,1,0,0,1,1,1,0,1,Pneumonia
+30,1,0,0,0,0,0,1,0,Tension Headache
+69,1,0,0,1,1,1,0,0,COVID-19
+30,1,0,0,0,1,0,0,1,Common Cold
+40,0,1,0,0,1,1,0,1,COVID-19
+63,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+35,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+17,0,1,0,0,1,1,0,0,Asthma
+42,0,1,0,1,1,1,0,1,COVID-19
+38,0,1,0,1,1,0,1,1,Influenza (Flu)
+20,1,0,0,0,1,0,0,0,Common Cold
+12,0,1,0,1,0,0,0,1,Food Poisoning
+21,0,1,0,1,0,0,0,0,Food Poisoning
+21,0,1,0,1,0,0,1,1,Food Poisoning
+14,0,1,0,1,0,0,1,1,Food Poisoning
+33,1,0,0,0,1,0,0,0,Common Cold
+17,0,1,0,0,1,1,0,0,Asthma
+72,1,0,0,1,1,1,0,1,Pneumonia
+58,0,1,0,1,1,1,1,0,COVID-19
+36,1,0,0,1,1,0,0,1,COVID-19
+50,0,1,0,0,1,1,0,1,Bronchitis
+79,1,0,0,1,1,1,0,1,Pneumonia
+25,0,1,0,0,1,0,0,0,Common Cold
+49,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+28,1,0,0,0,0,0,1,1,Migraine
+39,0,1,0,0,0,1,0,0,GERD (Reflux)
+61,0,1,0,0,0,0,0,1,Chronic Fatigue Syndrome
+16,0,1,0,0,1,1,0,1,Asthma
+76,0,1,0,0,0,1,0,1,Angina
+32,1,0,0,0,0,0,1,1,Chronic Fatigue Syndrome
+76,1,0,0,1,1,1,0,1,Pneumonia
+11,1,0,0,1,1,1,1,1,COVID-19
+60,0,1,0,1,1,0,0,1,COVID-19
+24,1,0,0,0,0,0,1,1,Migraine
+52,0,1,0,0,0,1,0,0,GERD (Reflux)
+77,0,1,0,0,0,1,0,1,Angina
+45,0,1,0,0,0,0,0,0,GERD (Reflux)
+46,1,0,0,0,0,1,0,0,GERD (Reflux)
+61,1,0,0,1,1,1,0,1,Pneumonia
+35,0,1,0,1,1,0,1,1,Influenza (Flu)
+28,0,0,1,0,1,0,0,1,Common Cold
+43,1,0,0,1,1,1,1,0,COVID-19
+71,0,1,0,0,0,0,1,0,Tension Headache
+19,0,1,0,1,0,0,0,1,Food Poisoning
+32,1,0,0,0,0,0,1,1,Tension Headache
+53,0,1,0,1,1,0,0,1,COVID-19
+70,0,1,0,1,1,1,0,1,Pneumonia
+75,0,1,0,1,1,1,0,1,Pneumonia
+72,0,1,0,0,0,1,0,1,Angina
+54,0,0,1,0,0,0,1,0,Tension Headache
+87,0,1,0,1,1,1,0,1,Pneumonia
+31,0,1,0,1,0,0,1,1,Food Poisoning
+36,1,0,0,1,1,0,1,1,Influenza (Flu)
+70,1,0,0,0,0,1,0,1,Angina
+34,1,0,0,0,0,0,1,0,GERD (Reflux)
+26,1,0,0,0,0,0,0,0,Common Cold
+32,0,0,1,1,0,1,0,0,COVID-19
+17,0,1,0,0,1,0,0,0,Common Cold
+22,0,1,0,1,0,1,0,1,Food Poisoning
+19,1,0,0,0,1,0,0,0,Asthma
+26,0,0,1,1,0,0,1,1,Food Poisoning
+50,1,0,0,1,1,0,1,1,Influenza (Flu)
+69,0,0,1,0,0,1,0,1,Angina
+69,0,1,0,1,1,1,0,1,Pneumonia
+45,1,0,0,0,0,0,1,0,Tension Headache
+54,1,0,0,0,0,0,0,0,Tension Headache
+38,0,1,0,1,1,0,1,1,Influenza (Flu)
+24,0,0,1,1,0,0,0,1,Food Poisoning
+29,1,0,0,0,0,0,1,1,Migraine
+10,0,1,0,0,1,1,0,1,Asthma
+49,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+38,1,0,0,0,1,0,0,0,Common Cold
+55,0,1,0,1,1,0,1,1,COVID-19
+51,1,0,0,0,1,1,0,0,Bronchitis
+68,1,0,0,0,0,1,0,1,Angina
+35,1,0,0,0,1,0,0,0,Common Cold
+39,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+29,1,0,0,0,0,0,1,0,Migraine
+17,0,1,0,1,0,0,1,1,Food Poisoning
+60,1,0,0,1,1,1,0,1,COVID-19
+34,0,1,0,0,0,0,0,1,Food Poisoning
+10,0,1,0,0,1,1,0,0,Asthma
+52,0,1,0,0,1,0,0,1,Bronchitis
+45,0,1,0,1,1,0,1,1,Influenza (Flu)
+13,1,0,0,0,1,0,0,0,Asthma
+24,1,0,0,0,0,0,1,1,Migraine
+49,1,0,0,0,0,0,1,0,Tension Headache
+25,0,1,0,0,0,0,1,0,Tension Headache
+29,1,0,0,1,1,0,0,1,Common Cold
+25,0,1,0,0,1,1,0,0,Asthma
+26,0,0,1,0,0,0,1,0,Tension Headache
+24,1,0,0,0,0,0,0,1,Food Poisoning
+78,0,1,0,1,1,0,1,1,Pneumonia
+22,0,1,0,0,0,1,0,0,Asthma
+19,0,1,0,0,0,0,0,1,Common Cold
+79,0,1,0,1,1,0,1,1,Pneumonia
+72,1,0,0,1,1,1,0,0,Pneumonia
+54,0,1,0,1,1,1,0,1,COVID-19
+34,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+52,0,1,0,1,1,0,1,1,COVID-19
+40,1,0,0,0,1,0,1,1,Common Cold
+37,0,1,0,1,1,0,1,1,Influenza (Flu)
+72,0,1,0,0,0,1,0,1,Angina
+10,1,0,0,0,1,1,0,0,Asthma
+74,0,1,0,1,1,1,0,0,Pneumonia
+18,1,0,0,0,1,1,0,0,Asthma
+13,1,0,0,0,1,1,0,0,Asthma
+77,0,1,0,0,0,1,0,1,Angina
+66,1,0,0,1,1,1,0,1,Pneumonia
+68,0,1,0,0,0,0,0,1,Angina
+54,0,0,1,0,0,1,0,0,GERD (Reflux)
+29,0,1,0,0,1,1,0,1,Bronchitis
+25,0,1,0,0,1,0,0,1,Common Cold
+47,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+16,1,0,0,0,1,1,0,1,Asthma
+30,1,0,0,1,0,0,1,1,Influenza (Flu)
+40,1,0,0,1,1,1,0,1,COVID-19
+43,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+35,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+38,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+26,1,0,0,0,0,0,1,1,Migraine
+67,0,1,0,1,1,1,0,1,Pneumonia
+27,1,0,0,1,0,0,0,1,Food Poisoning
+48,1,0,0,0,0,1,0,0,GERD (Reflux)
+38,0,1,0,1,1,1,1,0,COVID-19
+34,0,1,0,0,1,0,1,0,Common Cold
+41,1,0,0,0,0,0,1,0,Tension Headache
+31,1,0,0,0,0,0,1,0,Migraine
+73,0,1,0,0,0,1,0,1,Angina
+16,1,0,0,0,1,1,0,1,Asthma
+45,1,0,0,0,0,1,0,0,GERD (Reflux)
+38,0,1,0,0,0,0,1,1,Tension Headache
+35,1,0,0,0,0,0,1,1,Migraine
+27,0,1,0,1,0,0,0,1,Food Poisoning
+63,0,1,0,1,1,1,0,1,Pneumonia
+19,0,1,0,0,1,0,1,1,Influenza (Flu)
+76,0,1,0,1,1,0,0,1,Pneumonia
+14,0,0,1,0,1,1,0,0,Asthma
+25,0,1,0,1,0,0,1,1,Food Poisoning
+15,1,0,0,0,1,1,0,0,Asthma
+76,1,0,0,1,1,0,0,1,COVID-19
+14,0,1,0,0,1,1,0,1,Asthma
+42,0,1,0,0,1,1,0,1,Bronchitis
+71,0,0,1,1,1,1,0,1,Pneumonia
+46,0,0,1,1,1,1,0,1,Bronchitis
+46,0,0,1,0,0,0,0,1,Chronic Fatigue Syndrome
+28,1,0,0,0,0,0,1,1,Migraine
+19,1,0,0,0,1,0,0,0,Asthma
+41,1,0,0,1,1,1,0,1,Bronchitis
+11,1,0,0,0,1,0,0,0,Asthma
+15,1,0,0,1,0,0,1,1,Food Poisoning
+25,1,0,0,0,0,0,1,1,Migraine
+30,1,0,0,0,1,0,0,1,Common Cold
+22,1,0,0,0,0,0,1,1,Migraine
+73,0,1,0,1,1,1,0,1,Pneumonia
+34,1,0,0,0,0,0,1,1,Chronic Fatigue Syndrome
+18,1,0,0,1,0,0,0,1,Food Poisoning
+11,0,1,0,0,1,1,0,0,Asthma
+34,0,1,0,1,1,1,1,1,COVID-19
+45,1,0,0,0,0,0,1,0,Tension Headache
+17,1,0,0,0,0,0,0,1,Food Poisoning
+18,0,1,0,0,0,0,1,0,Tension Headache
+43,1,0,0,0,0,1,0,0,GERD (Reflux)
+36,0,1,0,0,1,0,0,0,Common Cold
+15,1,0,0,0,1,0,0,0,Asthma
+73,0,1,0,0,0,1,0,0,Angina
+15,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+32,0,1,0,0,1,0,0,0,Common Cold
+26,1,0,0,0,1,0,0,0,Common Cold
+56,1,0,0,1,1,1,0,0,Bronchitis
+55,0,0,1,0,1,1,0,1,Bronchitis
+36,0,1,0,0,0,0,1,0,Migraine
+32,1,0,0,1,1,0,1,0,Influenza (Flu)
+35,1,0,0,1,1,0,0,1,COVID-19
+30,1,0,0,0,0,0,1,1,Migraine
+43,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+51,0,1,0,0,1,1,0,0,GERD (Reflux)
+40,0,1,0,0,0,1,0,0,GERD (Reflux)
+23,0,1,0,1,1,0,1,0,Influenza (Flu)
+73,1,0,0,1,1,1,0,1,Pneumonia
+57,0,1,0,0,0,1,0,0,GERD (Reflux)
+27,1,0,0,1,0,0,1,1,Food Poisoning
+29,1,0,0,0,0,0,1,1,Migraine
+50,1,0,0,0,0,0,1,1,Chronic Fatigue Syndrome
+20,0,1,0,0,0,0,1,0,Tension Headache
+37,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+9,1,0,0,0,1,0,0,1,Asthma
+48,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+49,1,0,0,1,1,0,1,1,Influenza (Flu)
+59,0,1,0,0,0,1,0,0,GERD (Reflux)
+50,0,1,0,0,0,0,0,0,Bronchitis
+22,1,0,0,1,0,0,1,1,Food Poisoning
+30,1,0,0,0,0,0,1,0,Tension Headache
+35,0,1,0,1,1,1,0,1,COVID-19
+19,1,0,0,0,1,1,0,0,Asthma
+51,0,1,0,1,1,1,0,1,COVID-19
+38,0,1,0,0,0,0,0,0,GERD (Reflux)
+16,1,0,0,0,0,1,0,0,Asthma
+30,1,0,0,0,0,0,1,1,Migraine
+23,0,1,0,0,1,0,0,0,Common Cold
+28,1,0,0,0,0,0,1,0,Migraine
+49,1,0,0,0,1,0,0,1,Bronchitis
+40,1,0,0,0,0,1,0,0,GERD (Reflux)
+45,0,1,0,1,0,0,1,0,Tension Headache
+74,1,0,0,0,0,1,0,1,Angina
+30,1,0,0,0,0,1,1,0,Tension Headache
+62,0,1,0,1,1,1,1,1,COVID-19
+12,1,0,0,0,1,1,0,0,Asthma
+51,0,1,0,0,0,1,1,0,GERD (Reflux)
+76,0,0,1,0,0,1,0,1,Angina
+11,0,1,0,0,1,1,0,0,Asthma
+35,1,0,0,0,0,0,1,1,Tension Headache
+22,1,0,0,1,0,0,0,1,Food Poisoning
+30,1,0,0,1,1,0,1,1,Influenza (Flu)
+36,1,0,0,0,0,0,1,0,Tension Headache
+28,1,0,0,0,0,0,1,1,Migraine
+24,1,0,0,1,0,0,0,1,Food Poisoning
+36,1,0,0,0,0,0,1,1,Chronic Fatigue Syndrome
+42,1,0,0,0,1,0,0,1,Common Cold
+28,1,0,0,0,0,0,1,1,Migraine
+31,1,0,0,0,0,0,1,1,Tension Headache
+43,1,0,0,1,1,0,0,0,Bronchitis
+78,0,1,0,0,0,1,0,0,Angina
+23,1,0,0,0,1,1,0,0,Asthma
+39,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+25,1,0,0,1,0,0,1,1,Food Poisoning
+40,0,1,0,1,1,1,1,0,COVID-19
+28,1,0,0,1,0,0,1,1,Migraine
+71,1,0,0,0,0,1,0,1,Angina
+38,0,1,0,0,1,0,0,1,Common Cold
+79,1,0,0,1,1,1,0,1,Pneumonia
+38,0,1,0,0,0,0,0,1,Chronic Fatigue Syndrome
+61,1,0,0,1,1,0,0,1,COVID-19
+37,1,0,0,0,0,1,0,0,GERD (Reflux)
+21,1,0,0,1,0,0,0,0,Food Poisoning
+46,1,0,0,0,0,0,0,1,Tension Headache
+49,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+32,1,0,0,0,1,0,0,1,Common Cold
+25,1,0,0,1,0,0,0,1,Food Poisoning
+43,0,1,0,0,0,1,0,0,GERD (Reflux)
+33,0,0,1,0,0,0,0,1,Common Cold
+60,1,0,0,0,1,1,0,1,COVID-19
+38,1,0,0,1,1,0,0,1,Influenza (Flu)
+20,1,0,0,0,1,0,0,0,Common Cold
+48,1,0,0,0,0,0,1,0,Chronic Fatigue Syndrome
+42,0,1,0,0,1,0,0,0,Common Cold
+46,0,1,0,0,1,1,0,1,COVID-19
+46,1,0,0,0,0,0,0,0,GERD (Reflux)
+48,0,1,0,0,1,1,0,1,Bronchitis
+33,1,0,0,0,0,0,1,1,Migraine
+29,1,0,0,0,0,0,1,1,Migraine
+20,1,0,0,0,1,1,0,0,Asthma
+28,1,0,0,0,0,0,1,0,Migraine
+22,0,1,0,0,1,0,0,1,Asthma
+64,0,1,0,1,1,1,0,1,Pneumonia
+29,1,0,0,0,0,0,1,1,Migraine
+79,1,0,0,0,0,1,0,0,Angina
+12,1,0,0,0,1,1,0,0,Asthma
+22,1,0,0,0,0,0,1,1,Migraine
+41,1,0,0,1,1,0,0,0,COVID-19
+34,1,0,0,0,0,0,1,1,Migraine
+56,0,1,0,0,0,1,0,0,GERD (Reflux)
+60,1,0,0,1,1,1,0,1,COVID-19
+28,0,1,0,0,1,0,0,1,Common Cold
+55,0,1,0,0,0,1,1,0,GERD (Reflux)
+69,0,1,0,1,0,1,0,1,COVID-19
+13,0,1,0,0,1,0,0,1,Asthma
+21,1,0,0,1,0,0,1,0,Food Poisoning
+22,1,0,0,0,0,0,1,1,Migraine
+62,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+60,0,1,0,0,1,1,0,1,Bronchitis
+16,1,0,0,0,1,1,0,0,Asthma
+72,0,1,0,0,0,1,0,0,Angina
+30,1,0,0,0,0,0,1,1,Migraine
+19,1,0,0,0,0,0,0,0,Tension Headache
+66,0,1,0,1,1,1,0,1,Pneumonia
+14,1,0,0,0,1,1,0,0,Asthma
+13,0,1,0,0,1,1,0,0,Asthma
+25,1,0,0,0,0,0,1,1,Migraine
+39,0,1,0,0,0,0,1,0,Tension Headache
+45,0,1,0,1,1,1,1,1,COVID-19
+48,1,0,0,1,1,1,1,1,COVID-19
+45,1,0,0,0,1,1,0,0,Bronchitis
+13,1,0,0,0,0,1,0,0,Asthma
+34,1,0,0,1,1,0,1,1,Influenza (Flu)
+61,1,0,0,1,1,1,0,1,COVID-19
+62,0,1,0,0,1,1,0,1,Bronchitis
+48,1,0,0,0,1,1,0,0,Bronchitis
+52,0,1,0,1,1,1,0,1,COVID-19
+41,0,1,0,0,1,0,0,1,Bronchitis
+22,1,0,0,0,0,0,1,1,Migraine
+84,0,1,0,1,1,1,0,1,Pneumonia
+76,0,1,0,0,0,1,0,1,Angina
+76,0,1,0,0,0,1,0,1,Angina
+52,0,1,0,0,1,1,0,1,Bronchitis
+47,0,1,0,0,1,1,0,1,Bronchitis
+52,1,0,0,0,1,1,0,1,Bronchitis
+37,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+63,1,0,0,0,0,1,0,0,GERD (Reflux)
+13,0,1,0,0,1,1,0,1,Asthma
+42,0,1,0,0,1,1,0,0,Bronchitis
+16,0,1,0,0,0,0,1,0,Tension Headache
+18,1,0,0,0,0,0,1,1,Migraine
+31,0,1,0,0,0,0,1,1,Migraine
+48,0,1,0,0,1,0,0,1,Bronchitis
+18,1,0,0,0,1,1,0,0,Asthma
+18,1,0,0,0,1,1,0,0,Asthma
+29,1,0,0,0,0,0,1,1,Migraine
+75,1,0,0,1,1,1,0,1,Pneumonia
+42,1,0,0,1,1,0,0,1,COVID-19
+77,1,0,0,0,0,1,0,0,Angina
+39,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+33,1,0,0,0,0,0,1,1,Migraine
+86,1,0,0,0,0,1,0,1,Angina
+18,0,1,0,1,0,0,0,1,Food Poisoning
+76,0,1,0,0,0,1,0,1,Angina
+32,0,1,0,0,0,0,1,0,Tension Headache
+31,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+15,0,1,0,0,1,1,0,0,Asthma
+31,1,0,0,0,0,0,1,0,Migraine
+67,0,1,0,1,1,0,0,1,Pneumonia
+76,0,1,0,0,0,1,0,0,Angina
+79,1,0,0,1,1,1,0,1,Pneumonia
+15,0,1,0,1,1,0,1,0,Influenza (Flu)
+40,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+34,1,0,0,0,0,0,1,0,Migraine
+13,1,0,0,1,0,0,0,0,Food Poisoning
+16,0,1,0,0,1,1,0,0,Asthma
+77,0,1,0,0,0,1,0,0,Angina
+30,1,0,0,0,0,0,1,0,Migraine
+38,1,0,0,0,0,0,1,0,Tension Headache
+36,0,1,0,0,1,0,0,1,Common Cold
+65,1,0,0,0,1,1,0,1,Pneumonia
+39,1,0,0,1,1,0,1,1,Influenza (Flu)
+10,1,0,0,0,1,0,0,0,Asthma
+27,0,1,0,1,0,0,0,0,Food Poisoning
+53,1,0,0,1,1,1,0,1,COVID-19
+60,1,0,0,0,1,0,0,0,Bronchitis
+19,0,1,0,1,0,0,1,1,Food Poisoning
+34,1,0,0,0,0,0,1,0,Tension Headache
+79,1,0,0,1,1,1,0,1,Pneumonia
+37,0,1,0,0,1,0,0,0,Common Cold
+28,1,0,0,1,0,0,1,1,Influenza (Flu)
+21,0,0,1,0,0,0,0,1,Food Poisoning
+38,0,1,0,1,1,0,0,1,COVID-19
+21,1,0,0,1,1,0,1,1,Influenza (Flu)
+21,1,0,0,1,0,0,0,1,Food Poisoning
+18,0,1,0,0,1,1,0,0,Asthma
+31,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+68,1,0,0,1,1,1,0,1,Pneumonia
+67,0,0,1,0,0,1,0,1,Angina
+51,1,0,0,0,1,1,0,0,Bronchitis
+75,0,0,1,0,0,1,0,0,Angina
+70,1,0,0,1,1,1,0,1,Pneumonia
+26,1,0,0,0,0,0,1,1,Migraine
+31,1,0,0,1,0,0,0,1,Food Poisoning
+44,1,0,0,0,0,0,1,0,Tension Headache
+24,1,0,0,1,0,0,0,1,Food Poisoning
+52,0,1,0,0,0,1,0,0,GERD (Reflux)
+49,0,1,0,1,1,1,0,1,COVID-19
+32,1,0,0,0,0,0,1,1,Migraine
+82,1,0,0,0,0,1,0,1,Angina
+34,0,1,0,1,1,0,1,1,Influenza (Flu)
+26,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+49,0,1,0,0,0,0,0,1,Chronic Fatigue Syndrome
+23,1,0,0,1,0,0,0,1,Food Poisoning
+34,0,1,0,1,1,1,1,1,COVID-19
+32,0,1,0,0,0,0,1,0,Tension Headache
+38,1,0,0,0,1,0,0,0,Common Cold
+49,0,1,0,0,0,0,0,0,GERD (Reflux)
+57,0,1,0,0,0,0,0,1,Chronic Fatigue Syndrome
+45,0,1,0,0,0,0,1,0,Tension Headache
+46,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+63,0,1,0,0,0,1,0,0,GERD (Reflux)
+16,1,0,0,0,0,0,1,0,Migraine
+33,1,0,0,1,0,0,0,1,Influenza (Flu)
+48,0,0,1,0,0,0,0,0,GERD (Reflux)
+36,0,1,0,1,1,0,1,1,Influenza (Flu)
+30,1,0,0,0,0,0,1,1,Migraine
+41,1,0,0,1,1,0,1,1,Influenza (Flu)
+73,1,0,0,0,0,1,0,0,Angina
+35,1,0,0,0,0,0,1,1,Migraine
+74,0,1,0,1,1,1,0,1,Pneumonia
+23,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+60,1,0,0,0,1,0,0,0,Bronchitis
+71,0,1,0,0,0,1,0,1,Angina
+46,0,1,0,0,0,0,1,0,Tension Headache
+71,0,0,1,1,1,1,0,1,Pneumonia
+46,0,1,0,0,1,0,0,1,Bronchitis
+73,0,0,1,0,0,1,0,0,Angina
+35,1,0,0,0,1,0,1,0,Common Cold
+19,1,0,0,0,0,0,1,0,Tension Headache
+75,1,0,0,1,1,1,0,1,Pneumonia
+49,0,1,0,0,0,0,0,1,Chronic Fatigue Syndrome
+33,1,0,0,1,1,0,1,1,Influenza (Flu)
+51,0,0,1,1,1,0,1,1,Influenza (Flu)
+57,1,0,0,0,0,1,0,0,GERD (Reflux)
+51,0,1,0,1,1,0,0,1,COVID-19
+58,0,1,0,0,0,1,0,0,GERD (Reflux)
+62,1,0,0,1,1,1,0,0,COVID-19
+71,1,0,0,1,1,1,0,1,Pneumonia
+24,0,1,0,1,1,1,1,1,COVID-19
+38,0,1,0,1,1,0,1,1,Influenza (Flu)
+30,1,0,0,1,0,0,0,1,Food Poisoning
+43,0,1,0,0,0,1,0,0,GERD (Reflux)
+75,0,0,1,1,1,0,0,1,Pneumonia
+43,0,1,0,0,1,1,0,0,Bronchitis
+34,1,0,0,1,0,0,1,1,Influenza (Flu)
+14,0,0,1,0,1,1,0,0,Asthma
+75,1,0,0,1,1,0,0,1,COVID-19
+49,0,1,0,0,0,1,0,0,GERD (Reflux)
+72,1,0,0,1,1,1,0,1,Pneumonia
+44,1,0,0,0,1,0,1,0,Tension Headache
+39,0,0,1,1,0,0,0,0,Common Cold
+40,0,1,0,0,1,0,0,0,Common Cold
+22,1,0,0,0,0,0,1,1,Migraine
+24,1,0,0,1,0,0,1,1,Food Poisoning
+80,0,1,0,0,0,1,0,1,Angina
+43,1,0,0,1,1,1,0,1,COVID-19
+16,1,0,0,0,0,0,1,1,Migraine
+63,0,1,0,1,1,1,0,1,Pneumonia
+84,0,1,0,0,0,1,0,1,Angina
+20,0,1,0,0,1,0,0,0,Asthma
+79,0,1,0,1,1,1,0,1,Pneumonia
+50,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+13,0,1,0,0,1,1,0,1,Asthma
+30,1,0,0,0,0,0,1,1,Migraine
+37,1,0,0,0,0,0,1,0,Tension Headache
+41,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+51,1,0,0,0,0,1,0,0,GERD (Reflux)
+23,0,1,0,0,1,0,0,0,Common Cold
+46,0,1,0,1,1,0,0,1,COVID-19
+83,1,0,0,0,0,1,0,1,Angina
+17,1,0,0,0,1,1,0,0,Asthma
+30,0,1,0,0,1,1,0,1,Bronchitis
+44,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+48,0,1,0,0,1,0,0,0,Bronchitis
+45,0,1,0,0,0,1,0,0,GERD (Reflux)
+41,1,0,0,0,1,1,0,1,Bronchitis
+18,0,1,0,0,0,0,1,1,Food Poisoning
+74,0,0,1,0,0,1,0,0,Angina
+12,0,1,0,0,1,1,0,1,Asthma
+24,1,0,0,1,0,0,1,1,Food Poisoning
+30,0,1,0,0,0,0,1,0,Tension Headache
+9,1,0,0,0,0,0,0,0,Common Cold
+49,0,1,0,0,0,0,1,0,Tension Headache
+56,0,1,0,0,0,1,0,0,GERD (Reflux)
+53,0,1,0,1,1,1,0,0,COVID-19
+74,0,1,0,0,0,0,0,1,Angina
+45,1,0,0,0,1,1,1,1,Bronchitis
+54,0,0,1,0,0,1,0,0,GERD (Reflux)
+27,0,1,0,1,0,0,1,1,Food Poisoning
+23,1,0,0,0,0,0,1,0,Tension Headache
+55,1,0,0,1,1,1,0,0,COVID-19
+39,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+29,1,0,0,0,0,0,0,1,Migraine
+25,1,0,0,0,0,0,0,1,Food Poisoning
+47,1,0,0,0,1,0,0,1,Bronchitis
+47,0,1,0,0,0,0,1,0,Tension Headache
+44,1,0,0,1,1,0,1,1,Influenza (Flu)
+17,1,0,0,0,1,1,0,0,Asthma
+22,1,0,0,1,0,0,0,1,Food Poisoning
+37,0,0,1,0,0,0,0,1,Chronic Fatigue Syndrome
+24,1,0,0,0,1,0,0,0,Common Cold
+36,0,1,0,0,0,0,0,0,Tension Headache
+76,0,1,0,1,1,1,0,1,Pneumonia
+16,1,0,0,1,0,0,0,0,Food Poisoning
+23,1,0,0,0,1,1,0,0,Asthma
+53,0,1,0,0,0,0,1,0,Tension Headache
+74,0,1,0,0,0,1,0,1,Angina
+71,0,1,0,1,1,1,0,1,Pneumonia
+26,1,0,0,1,0,0,1,1,Influenza (Flu)
+23,1,0,0,1,0,0,0,1,Food Poisoning
+48,0,0,1,1,1,0,0,1,COVID-19
+42,0,1,0,0,0,1,0,0,GERD (Reflux)
+49,0,0,1,0,1,0,0,0,Common Cold
+20,1,0,0,0,1,0,0,0,Asthma
+23,0,1,0,1,1,0,1,1,Influenza (Flu)
+62,1,0,0,1,1,1,0,1,Pneumonia
+46,1,0,0,0,0,1,0,0,GERD (Reflux)
+68,1,0,0,1,1,0,0,1,Pneumonia
+39,0,1,0,0,1,0,0,0,Bronchitis
+73,1,0,0,0,0,0,0,1,Angina
+29,1,0,0,1,0,0,1,1,Food Poisoning
+11,0,1,0,0,1,1,0,1,Asthma
+27,1,0,0,0,0,0,1,1,Migraine
+58,0,1,0,0,0,1,0,0,GERD (Reflux)
+62,1,0,0,1,1,0,0,1,COVID-19
+5,0,1,0,0,1,1,0,0,Asthma
+27,1,0,0,0,0,0,1,1,Migraine
+32,0,1,0,0,1,0,0,0,Common Cold
+22,0,0,1,1,0,0,0,1,Food Poisoning
+43,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+22,1,0,0,0,1,0,0,0,Asthma
+41,1,0,0,0,0,1,0,0,GERD (Reflux)
+39,1,0,0,0,1,0,0,1,Bronchitis
+45,1,0,0,1,1,0,1,1,Influenza (Flu)
+57,0,1,0,1,1,0,0,1,Bronchitis
+39,1,0,0,1,1,0,1,1,Influenza (Flu)
+55,1,0,0,0,0,1,0,0,GERD (Reflux)
+35,0,1,0,0,0,0,1,0,Migraine
+40,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome
+74,0,1,0,1,1,0,0,1,Pneumonia
+67,1,0,0,1,1,1,0,1,Pneumonia
+39,1,0,0,0,1,1,0,1,Bronchitis
+43,0,1,0,1,1,1,0,1,COVID-19
+12,1,0,0,0,1,0,0,0,Asthma
+42,1,0,0,0,0,0,0,1,Chronic Fatigue Syndrome

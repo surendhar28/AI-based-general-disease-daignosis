@@ -1,0 +1,39 @@
+{
+    "xgboost": {
+        "accuracy": 0.8194,
+        "precision": 0.8255,
+        "recall": 0.8194,
+        "f1_score": 0.8203
+    },
+    "logistic_regression": {
+        "accuracy": 0.8222,
+        "precision": 0.828,
+        "recall": 0.8222,
+        "f1_score": 0.8236
+    },
+    "diseases": [
+        "Common Cold",
+        "Influenza (Flu)",
+        "COVID-19",
+        "Pneumonia",
+        "Bronchitis",
+        "Migraine",
+        "Tension Headache",
+        "GERD (Reflux)",
+        "Angina",
+        "Food Poisoning",
+        "Chronic Fatigue Syndrome",
+        "Asthma"
+    ],
+    "features": [
+        "Age",
+        "Gender_Female",
+        "Gender_Male",
+        "Gender_Other",
+        "Fever",
+        "Cough",
+        "Chest Pain",
+        "Headache",
+        "Fatigue"
+    ]
+}
